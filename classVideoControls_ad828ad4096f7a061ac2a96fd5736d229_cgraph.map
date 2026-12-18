@@ -1,0 +1,9 @@
+<map id="VideoControls.Start" name="VideoControls.Start">
+<area shape="rect" id="Node000001" title="Hooks the video&#39;s start and end events and locks the buttons until the video ends." alt="" coords="5,35,153,60"/>
+<area shape="rect" id="Node000002" href="$classVideoControls.html#afd33eeadf6e39e33d108769384b5d12e" title="Unlocks Restart and Continue when the video finishes." alt="" coords="216,5,413,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,35,202,29,203,35,154,41"/>
+<area shape="rect" id="Node000003" href="$classVideoControls.html#a2733da4ae96f5045429efc4de3a1e419" title="Mutes the background noise when the video starts." alt="" coords="201,55,428,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="154,53,188,58,187,63,153,59"/>
+<area shape="rect" id="Node000004" href="$classBackgroundNoise.html#ad336ae40055b1ae70496bb11e353ad21" title="Sets the background volume immediately." alt="" coords="476,63,687,88"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="428,73,462,73,462,78,428,78"/>
+</map>

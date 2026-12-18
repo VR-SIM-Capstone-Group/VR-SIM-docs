@@ -1,5 +1,0 @@
-<map id="BlockToys::BlockToyInteractables" name="BlockToys::BlockToyInteractables">
-<area shape="rect" id="Node000001" title="Makes every toy ungrabbable while a tutorial runs (if blocking is enabled)." alt="" coords="5,5,244,31"/>
-<area shape="rect" id="Node000002" href="$classBlockToys.html#a46b65a3c9e2ca155704c5ada76e73c17" title="Makes every toy grabbable again." alt="" coords="292,5,547,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,15,278,15,278,21,244,21"/>
-</map>

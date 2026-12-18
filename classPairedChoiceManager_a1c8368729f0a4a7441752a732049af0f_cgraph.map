@@ -1,0 +1,16 @@
+<map id="PairedChoiceManager.AutoStartWhenTableFull" name="PairedChoiceManager.AutoStartWhenTableFull">
+<area shape="rect" id="Node000001" title="Starts the first pair once all six table slots have held a toy for autoStartDelay seconds." alt="" coords="5,55,201,95"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab" title="Checks whether all six slots hold a toy." alt="" coords="285,5,411,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,53,279,31,280,36,190,58"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92" title="Prompts the next of the 15 pairs." alt="" coords="249,55,447,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="201,73,236,73,236,78,201,78"/>
+<area shape="rect" id="Node000008" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="275,120,421,145"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="190,93,280,114,279,119,189,98"/>
+<area shape="rect" id="Node000003" href="$classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7" title="Counts the filled slots." alt="" coords="513,5,678,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="412,15,499,15,499,21,412,21"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="434,53,526,31,527,36,436,58"/>
+<area shape="rect" id="Node000005" href="$classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458" title="Shows a message in the floating prompt above the orbs." alt="" coords="495,55,696,95"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="447,73,481,73,481,78,447,78"/>
+<area shape="rect" id="Node000006" href="$classPairPromptDisplay.html#ae7899564434cb9b4fe78e65120acf0ed" title="Sets the prompt text and shows it." alt="" coords="744,63,923,88"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="696,73,730,73,730,78,696,78"/>
+</map>

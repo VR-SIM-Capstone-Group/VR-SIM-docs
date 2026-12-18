@@ -1,5 +1,0 @@
-<map id="TableSlots::ReturnRoutine" name="TableSlots::ReturnRoutine">
-<area shape="rect" id="Node000001" title="Moves a toy back into its slot with physics frozen, then toggles the socket so it re&#45;grabs the toy." alt="" coords="5,5,195,31"/>
-<area shape="rect" id="Node000002" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="243,5,392,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,15,229,15,229,21,195,21"/>
-</map>

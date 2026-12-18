@@ -1,0 +1,5 @@
+<map id="ResetClipboardPos.resetPos" name="ResetClipboardPos.resetPos">
+<area shape="rect" id="Node000001" title="Moves the clipboard back to its starting position and rotation." alt="" coords="276,5,480,31"/>
+<area shape="rect" id="Node000002" href="$classResetClipboardPos.html#a7e81265f113b672bfb4756649d4b1b54" title="Checks the clipboard&#39;s position against the room bounds each frame." alt="" coords="5,5,228,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="262,21,228,21,228,15,262,15"/>
+</map>

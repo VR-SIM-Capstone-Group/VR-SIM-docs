@@ -1,0 +1,14 @@
+<map id="SimulationManager.Update" name="SimulationManager.Update">
+<area shape="rect" id="Node000001" title="Updates the clipboard timer while a session runs and logs every 10 seconds." alt="" coords="5,77,204,102"/>
+<area shape="rect" id="Node000002" href="$classChildInteractionManager.html#a12f2fbef7fe9581264595c2a2343650c" title="Shows the prompt asking whether to interact with the child." alt="" coords="266,5,451,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,74,264,46,266,51,157,79"/>
+<area shape="rect" id="Node000003" href="$classSimulationManager.html#aba058f5ed037f9a77eee3e922b2bb615" title="Ends the session automatically if the user does not stop it in time." alt="" coords="252,69,465,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,87,238,87,238,92,204,92"/>
+<area shape="rect" id="Node000006" href="$classLogData.html#a0a5ce3c5714fc932c891a90915f9c7e2" title="Writes a timer event." alt="" coords="560,130,713,155"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="155,99,252,119,408,133,546,139,546,144,407,139,252,124,154,105"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#a0491e157a80d5703cc4e8912119a31a2" title="Stops the session, hides the props and opens the calculator." alt="" coords="513,77,760,102"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="466,87,500,87,500,92,466,92"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="464,107,557,125,556,130,463,112"/>
+<area shape="rect" id="Node000005" href="$classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2" title="Writes a simulator event." alt="" coords="808,77,987,102"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="760,87,794,87,794,92,760,92"/>
+</map>

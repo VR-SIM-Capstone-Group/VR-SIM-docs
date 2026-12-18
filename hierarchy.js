@@ -3,8 +3,12 @@ var hierarchy =
     [ "BuildQuest", "classBuildQuest.html", null ],
     [ "ChildChoice", "classChildChoice.html", null ],
     [ "ControlMode", "classControlMode.html", null ],
-    [ "ObservationManager::Entry", "classObservationManager_1_1Entry.html", null ],
-    [ "SimulationManager::Entry", "classSimulationManager_1_1Entry.html", null ],
+    [ "ObservationManager.Entry", "classObservationManager_1_1Entry.html", null ],
+    [ "SimulationManager.Entry", "classSimulationManager_1_1Entry.html", null ],
+    [ "ExtensionsClass", "classExtensionsClass.html", null ],
+    [ "IPostGenerateGradleAndroidProject", null, [
+      [ "Quest3ManifestPatch", "classQuest3ManifestPatch.html", null ]
+    ] ],
     [ "MonoBehaviour", null, [
       [ "BackgroundNoise", "classBackgroundNoise.html", null ],
       [ "BlockToys", "classBlockToys.html", null ],
@@ -58,7 +62,7 @@ var hierarchy =
     ] ],
     [ "PairedChoiceRecord", "classPairedChoiceRecord.html", null ],
     [ "PairUtil", "classPairUtil.html", null ],
-    [ "TableSlots::Slot", "classTableSlots_1_1Slot.html", null ],
+    [ "TableSlots.Slot", "classTableSlots_1_1Slot.html", null ],
     [ "StateMachineBehaviour", null, [
       [ "PickUp", "classPickUp.html", null ],
       [ "PutDown", "classPutDown.html", null ],

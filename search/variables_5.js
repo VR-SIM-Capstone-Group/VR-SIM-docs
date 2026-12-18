@@ -1,18 +1,18 @@
 var searchData=
 [
-  ['fadeduration_0',['fadeDuration',['../classBackgroundNoise.html#aa435b9da2eaa5e1cf55064216b13cd98',1,'BackgroundNoise']]],
-  ['fakecalculatorcanvas_1',['fakeCalculatorCanvas',['../classStageDetect.html#abc71ce0ed0af24cbf3f751ff5668b76a',1,'StageDetect']]],
-  ['fakecalculatormanager_2',['fakeCalculatorManager',['../classStageDetect.html#ad01229045c97d103e660bfc12bb2a05a',1,'StageDetect']]],
-  ['fakeobservercanvas_3',['fakeObserverCanvas',['../classStageDetect.html#a80eecd20d24ee10d1ccaafa09172f5bb',1,'StageDetect']]],
-  ['fakeresultscanvas_4',['fakeResultsCanvas',['../classStageDetect.html#ae8ea10ed75a8980de2151e4066f55813',1,'StageDetect']]],
-  ['feedbackcanvas_5',['feedbackCanvas',['../classChildInteractionManager.html#a9a203a22c7ebbef0758529db4e89464d',1,'ChildInteractionManager']]],
-  ['feedbackpanel_6',['feedbackPanel',['../classStageManager.html#a5897f5c2500a525d91e0ed9d4bd26c68',1,'StageManager']]],
-  ['feedbacksource_7',['feedbackSource',['../classCalculatorManager.html#a61bcd65efff3224c021c719a64e9a99c',1,'CalculatorManager']]],
-  ['feedbacktext_8',['feedbacktext',['../classChildInteractionManager.html#a90692add7e9bd1e20640db63b2ef377b',1,'ChildInteractionManager::feedbackText'],['../classStageManager.html#af9b429dc7b522f40382660cd155158bf',1,'StageManager::feedbackText']]],
-  ['feedbackwhiteboard_9',['feedbackWhiteboard',['../classInterviewManager.html#a6236733005a536e52926f2fe5b2960c5',1,'InterviewManager']]],
-  ['filldatasheetbutton_10',['fillDatasheetButton',['../classDataSheetManager.html#a01d072df504570e1fb234f8719135417',1,'DataSheetManager']]],
-  ['filleddatasheetimage_11',['filledDataSheetImage',['../classDataSheetManager.html#aefb036222f73d8649f64266f20f24ec1',1,'DataSheetManager']]],
-  ['fixedy_12',['fixedY',['../classWalk.html#ab2d6f112439aa12b4f14b911c369bbae',1,'Walk']]],
-  ['freezetoys_13',['freezeToys',['../classToySelectionTable.html#ad3e8377c0a3b55e373ab8b931cb2281e',1,'ToySelectionTable']]],
-  ['fullsince_14',['fullSince',['../classPairedChoiceManager.html#a1ffa3ccf42c5a944b31a2c2776ee7629',1,'PairedChoiceManager']]]
+  ['fadeduration_0',['fadeDuration',['../classBackgroundNoise.html#a3ab86652a38dc69f7e4ac6c0edfe71bb',1,'BackgroundNoise']]],
+  ['fakecalculatorcanvas_1',['fakeCalculatorCanvas',['../classStageDetect.html#ac34f54710616afbf9f4918d9c0e06569',1,'StageDetect']]],
+  ['fakecalculatormanager_2',['fakeCalculatorManager',['../classStageDetect.html#aed72b57e1201105fe7a3f0b117d5401a',1,'StageDetect']]],
+  ['fakeobservercanvas_3',['fakeObserverCanvas',['../classStageDetect.html#a85c1e8e398f903ac103eb98f853953f0',1,'StageDetect']]],
+  ['fakeresultscanvas_4',['fakeResultsCanvas',['../classStageDetect.html#afc73117ce9fbd6dfc1e127b4b002a0f1',1,'StageDetect']]],
+  ['feedbackcanvas_5',['feedbackCanvas',['../classChildInteractionManager.html#ab250e8a1bbe820c4d061d7bda4030c01',1,'ChildInteractionManager']]],
+  ['feedbackpanel_6',['feedbackPanel',['../classStageManager.html#a3da485b594740ee8586d1fb79a2632ee',1,'StageManager']]],
+  ['feedbacksource_7',['feedbackSource',['../classCalculatorManager.html#ace452babe7778834047bb0bb8927ad8e',1,'CalculatorManager']]],
+  ['feedbacktext_8',['feedbacktext',['../classChildInteractionManager.html#af2822c297d4a21f1b9aed8f6ace2c722',1,'ChildInteractionManager.feedbackText'],['../classStageManager.html#ab4e86972d34c0573c20787d5e185e890',1,'StageManager.feedbackText']]],
+  ['feedbackwhiteboard_9',['feedbackWhiteboard',['../classInterviewManager.html#aebe13c6dd6cc14684d87ca2be0de26d2',1,'InterviewManager']]],
+  ['filldatasheetbutton_10',['fillDatasheetButton',['../classDataSheetManager.html#aef6efac509c8a8e7725d7a3a9025a435',1,'DataSheetManager']]],
+  ['filleddatasheetimage_11',['filledDataSheetImage',['../classDataSheetManager.html#a117fab1bc0ce9bdf43a97366547f1d12',1,'DataSheetManager']]],
+  ['fixedy_12',['fixedY',['../classWalk.html#abe4ed56d24cdacdc41b1fa01c41fc3dc',1,'Walk']]],
+  ['freezetoys_13',['freezeToys',['../classToySelectionTable.html#acd0daf54fd8f437cf640012ee7fe9c96',1,'ToySelectionTable']]],
+  ['fullsince_14',['fullSince',['../classPairedChoiceManager.html#a6b8085a9b3d284f8b1f29a59e0d9ce2d',1,'PairedChoiceManager']]]
 ];

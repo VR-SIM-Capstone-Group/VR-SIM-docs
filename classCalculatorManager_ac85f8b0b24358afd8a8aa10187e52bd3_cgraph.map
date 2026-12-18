@@ -1,0 +1,5 @@
+<map id="CalculatorManager.ResetCounts" name="CalculatorManager.ResetCounts">
+<area shape="rect" id="Node000001" title="Sets every counter to zero." alt="" coords="5,5,236,31"/>
+<area shape="rect" id="Node000002" href="$classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b" title="Sets one counter and its label." alt="" coords="284,5,491,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,15,270,15,270,21,236,21"/>
+</map>

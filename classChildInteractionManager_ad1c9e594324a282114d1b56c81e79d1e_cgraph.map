@@ -1,0 +1,5 @@
+<map id="ChildInteractionManager.StartInteraction" name="ChildInteractionManager.StartInteraction">
+<area shape="rect" id="Node000001" title="Replaces the prompt with the list of interaction options." alt="" coords="5,5,191,45"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2" title="Writes a simulator event." alt="" coords="239,13,417,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,23,225,23,225,28,191,28"/>
+</map>

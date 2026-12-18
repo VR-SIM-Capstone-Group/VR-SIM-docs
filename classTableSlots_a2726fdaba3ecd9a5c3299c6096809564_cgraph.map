@@ -1,5 +1,0 @@
-<map id="TableSlots::IsFull" name="TableSlots::IsFull">
-<area shape="rect" id="Node000001" title="Checks whether all six slots hold a toy." alt="" coords="5,5,136,31"/>
-<area shape="rect" id="Node000002" href="$classTableSlots.html#acd52184474648f01f81b508ff822e955" title="Counts the filled slots." alt="" coords="184,5,353,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,15,170,15,170,21,137,21"/>
-</map>

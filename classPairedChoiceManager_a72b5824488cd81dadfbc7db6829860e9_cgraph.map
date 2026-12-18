@@ -1,0 +1,21 @@
+<map id="PairedChoiceManager.Update" name="PairedChoiceManager.Update">
+<area shape="rect" id="Node000001" title="Handles the desktop test keys (T checks numbering, R starts the next pair) and auto&#45;starts the assess..." alt="" coords="5,112,219,137"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f" title="Starts the first pair once all six table slots have held a toy for autoStartDelay seconds." alt="" coords="272,47,468,87"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,109,266,88,267,93,171,115"/>
+<area shape="rect" id="Node000005" href="$classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92" title="Prompts the next of the 15 pairs." alt="" coords="521,105,719,145"/>
+<area shape="poly" id="edge10_Node000001_Node000005" title=" " alt="" coords="219,122,508,122,508,127,219,127"/>
+<area shape="rect" id="Node000010" href="$classPairedChoiceManager.html#a769cc8bfaa7577e6b8850897bc64059b" title="Debug helper: logs which toy and item number each table slot holds." alt="" coords="267,162,473,202"/>
+<area shape="poly" id="edge8_Node000001_Node000010" title=" " alt="" coords="171,135,267,156,266,162,169,140"/>
+<area shape="rect" id="Node000003" href="$classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab" title="Checks whether all six slots hold a toy." alt="" coords="557,5,683,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="467,45,543,30,544,36,469,51"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="458,85,520,99,518,104,457,90"/>
+<area shape="rect" id="Node000009" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="547,55,693,80"/>
+<area shape="poly" id="edge7_Node000002_Node000009" title=" " alt="" coords="468,65,534,65,534,70,468,70"/>
+<area shape="rect" id="Node000004" href="$classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7" title="Counts the filled slots." alt="" coords="785,31,950,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="684,22,771,31,771,36,683,27"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="681,102,814,58,815,63,683,107"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458" title="Shows a message in the floating prompt above the orbs." alt="" coords="767,105,968,145"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="719,122,753,122,753,127,719,127"/>
+<area shape="rect" id="Node000011" href="$classTableSlots.html#ab12b894c90c5f5a0ccecc0c195cfb9ae" title="Gets the toy in a slot." alt="" coords="551,169,689,195"/>
+<area shape="poly" id="edge9_Node000010_Node000011" title=" " alt="" coords="473,179,537,179,537,185,473,185"/>
+</map>

@@ -1,0 +1,17 @@
+<map id="CalculatorManager.SetCount" name="CalculatorManager.SetCount">
+<area shape="rect" id="Node000001" title="Sets one counter and its label." alt="" coords="761,77,968,102"/>
+<area shape="rect" id="Node000002" href="$classCalculatorManager.html#af1aac550f8c5aaf7741c439e88537b13" title="Subtracts one from a counter, down to zero." alt="" coords="488,5,708,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="797,76,682,48,683,43,798,71"/>
+<area shape="rect" id="Node000003" href="$classCalculatorManager.html#aa9f3be8bee361bb5cbfd42713d409a7c" title="Adds one to a counter, up to the limit." alt="" coords="491,69,705,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="748,92,705,92,705,87,748,87"/>
+<area shape="rect" id="Node000004" href="$classCalculatorManager.html#ac85f8b0b24358afd8a8aa10187e52bd3" title="Sets every counter to zero." alt="" coords="483,134,713,159"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="792,108,658,137,657,131,791,102"/>
+<area shape="rect" id="Node000005" href="$classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5" title="Opens the counters for the original free operant assessment." alt="" coords="243,95,435,135"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="481,135,435,129,435,124,482,130"/>
+<area shape="rect" id="Node000007" href="$classCalculatorManager.html#a5cc305284adda9115d2305c210545805" title="Opens the counters for the paired choice assessment after all 15 trials, with a total of 15." alt="" coords="243,159,435,199"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="482,164,435,169,435,164,481,158"/>
+<area shape="rect" id="Node000006" href="$classStageDetect.html#af62cb3710a23b63d5f6a9f955f0c6492" title="This script is only used in the case that data analysis is selected from the main scene." alt="" coords="31,102,169,127"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="229,117,169,117,169,112,229,112"/>
+<area shape="rect" id="Node000008" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="5,166,195,191"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="229,181,195,181,195,176,229,176"/>
+</map>

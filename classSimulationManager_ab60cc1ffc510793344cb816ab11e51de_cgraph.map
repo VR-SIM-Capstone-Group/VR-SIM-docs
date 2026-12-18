@@ -1,0 +1,9 @@
+<map id="SimulationManager.ConfirmStop" name="SimulationManager.ConfirmStop">
+<area shape="rect" id="Node000001" title="Ends the session." alt="" coords="5,31,237,56"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#a0491e157a80d5703cc4e8912119a31a2" title="Stops the session, hides the props and opens the calculator." alt="" coords="285,5,532,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="237,30,271,27,272,33,238,36"/>
+<area shape="rect" id="Node000004" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="336,55,481,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="238,50,322,57,322,63,237,56"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2" title="Writes a simulator event." alt="" coords="580,5,759,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="532,15,566,15,566,21,532,21"/>
+</map>

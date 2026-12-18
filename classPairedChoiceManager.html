@@ -93,7 +93,10 @@ $(document).ready(function(){initNavTree('classPairedChoiceManager.html',''); in
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
-<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
+<a href="#properties">Properties</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
+<a href="#pri-static-attribs">Static Private Attributes</a> &#124;
 <a href="classPairedChoiceManager-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">PairedChoiceManager Class Reference</div></div>
 </div><!--header-->
@@ -109,73 +112,404 @@ Inheritance diagram for PairedChoiceManager:</div>
 <div class="dynheader">
 Collaboration diagram for PairedChoiceManager:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager__coll__graph.svg" width="1155" height="862"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager__coll__graph.svg" width="1086" height="847"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a01d22c9c4359ebf2c29ef62445625608" id="r_a01d22c9c4359ebf2c29ef62445625608"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine</a> (int a, int b)</td></tr>
-<tr class="memdesc:a01d22c9c4359ebf2c29ef62445625608"><td class="mdescLeft">&#160;</td><td class="mdescRight">Waits for the child to put the toy down, returns both toys to their slots, re-enables the orbs and prompts the next pair.  <br /></td></tr>
-<tr class="separator:a01d22c9c4359ebf2c29ef62445625608"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6058d9925a6abb0fe8372c6f01005d29" id="r_a6058d9925a6abb0fe8372c6f01005d29"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">ResetItem</a> (int itemNumber)</td></tr>
-<tr class="memdesc:a6058d9925a6abb0fe8372c6f01005d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases one item from whichever orb holds it and moves it back to its table slot.  <br /></td></tr>
-<tr class="separator:a6058d9925a6abb0fe8372c6f01005d29"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab6ebfd9a11f15be7b8862b71c725f95c" id="r_ab6ebfd9a11f15be7b8862b71c725f95c"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ab6ebfd9a11f15be7b8862b71c725f95c">FindToy</a> (int itemNumber)</td></tr>
-<tr class="memdesc:ab6ebfd9a11f15be7b8862b71c725f95c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the toy whose <a class="el" href="classItemIdentity.html" title="Holds a toy&#39;s item number.">ItemIdentity</a> has the given number.  <br /></td></tr>
-<tr class="separator:ab6ebfd9a11f15be7b8862b71c725f95c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a769cc8bfaa7577e6b8850897bc64059b" id="r_a769cc8bfaa7577e6b8850897bc64059b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a769cc8bfaa7577e6b8850897bc64059b">CheckNumbering</a> ()</td></tr>
+<tr class="memdesc:a769cc8bfaa7577e6b8850897bc64059b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Debug helper: logs which toy and item number each table slot holds.  <br /></td></tr>
+<tr class="separator:a769cc8bfaa7577e6b8850897bc64059b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e12aa5c616736fefac36e27e7184f92" id="r_a8e12aa5c616736fefac36e27e7184f92"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair</a> ()</td></tr>
+<tr class="memdesc:a8e12aa5c616736fefac36e27e7184f92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prompts the next of the 15 pairs.  <br /></td></tr>
+<tr class="separator:a8e12aa5c616736fefac36e27e7184f92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65f0aa49a67336dee78e822657da9e8a" id="r_a65f0aa49a67336dee78e822657da9e8a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged</a> ()</td></tr>
+<tr class="memdesc:a65f0aa49a67336dee78e822657da9e8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by <a class="el" href="classOrbSocket.html" title="Wraps an XR socket so the paired choice assessment knows which item is offered on each side.">OrbSocket</a> when an orb gains or loses a toy.  <br /></td></tr>
+<tr class="separator:a65f0aa49a67336dee78e822657da9e8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d194a82c599597ba4e37ff3fc4adb54" id="r_a2d194a82c599597ba4e37ff3fc4adb54"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54">OnTrialFinished</a> ()</td></tr>
+<tr class="memdesc:a2d194a82c599597ba4e37ff3fc4adb54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by <a class="el" href="classPairedChoiceTrial.html" title="Times each trial, collects the child&#39;s choice and the user&#39;s answer, and shows the results after all ...">PairedChoiceTrial</a> when a trial ends.  <br /></td></tr>
+<tr class="separator:a2d194a82c599597ba4e37ff3fc4adb54"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a1342d72c45bce6d2894811a9e69cadb2" id="r_a1342d72c45bce6d2894811a9e69cadb2"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a1342d72c45bce6d2894811a9e69cadb2">resetDelay</a> = 2f</td></tr>
-<tr class="separator:a1342d72c45bce6d2894811a9e69cadb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8f06723cc96bdf88447e0dccac54cb67" id="r_a8f06723cc96bdf88447e0dccac54cb67"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTableSlots.html">TableSlots</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a8f06723cc96bdf88447e0dccac54cb67">tableSlots</a></td></tr>
-<tr class="separator:a8f06723cc96bdf88447e0dccac54cb67"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8b8a7cb68998e80fd676893e67073e59" id="r_a8b8a7cb68998e80fd676893e67073e59"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classOrbSocket.html">OrbSocket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a8b8a7cb68998e80fd676893e67073e59">orbA</a></td></tr>
-<tr class="separator:a8b8a7cb68998e80fd676893e67073e59"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa8c819d49c7e8ee2efe927d1ea2511b9" id="r_aa8c819d49c7e8ee2efe927d1ea2511b9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classOrbSocket.html">OrbSocket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#aa8c819d49c7e8ee2efe927d1ea2511b9">orbB</a></td></tr>
-<tr class="separator:aa8c819d49c7e8ee2efe927d1ea2511b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a375f6f7f01078c636b4113266f27de63" id="r_a375f6f7f01078c636b4113266f27de63"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a375f6f7f01078c636b4113266f27de63">trial</a></td></tr>
-<tr class="separator:a375f6f7f01078c636b4113266f27de63"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5783e9bb028776835396ae544f84141a" id="r_a5783e9bb028776835396ae544f84141a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a5783e9bb028776835396ae544f84141a">pairValidated</a> = false</td></tr>
-<tr class="separator:a5783e9bb028776835396ae544f84141a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c48628d02fa2717a26a269ea900ce02" id="r_a8c48628d02fa2717a26a269ea900ce02"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a8c48628d02fa2717a26a269ea900ce02">ItemCount</a> = 6</td></tr>
-<tr class="separator:a8c48628d02fa2717a26a269ea900ce02"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a14d774e39d23aa5422514957366d73cb" id="r_a14d774e39d23aa5422514957366d73cb"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a14d774e39d23aa5422514957366d73cb">autoStartDelay</a> = 1.5f</td></tr>
-<tr class="separator:a14d774e39d23aa5422514957366d73cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae4e438fec63dd9dea17f456280292f54" id="r_ae4e438fec63dd9dea17f456280292f54"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ae4e438fec63dd9dea17f456280292f54">nextPairIndex</a> = 0</td></tr>
-<tr class="separator:ae4e438fec63dd9dea17f456280292f54"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7c995159dd278c7884d53a7cad045e4b" id="r_a7c995159dd278c7884d53a7cad045e4b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a7c995159dd278c7884d53a7cad045e4b">pairActive</a> = false</td></tr>
-<tr class="separator:a7c995159dd278c7884d53a7cad045e4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a00864a5b968e8cc8d52cf901248deec9" id="r_a00864a5b968e8cc8d52cf901248deec9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a00864a5b968e8cc8d52cf901248deec9">targetA</a></td></tr>
-<tr class="separator:a00864a5b968e8cc8d52cf901248deec9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:addf22061978028e5fe20355d7d22f444" id="r_addf22061978028e5fe20355d7d22f444"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#addf22061978028e5fe20355d7d22f444">targetB</a></td></tr>
-<tr class="separator:addf22061978028e5fe20355d7d22f444"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad404fb1f2f71d3f9a93510a93e9f9089" id="r_ad404fb1f2f71d3f9a93510a93e9f9089"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ad404fb1f2f71d3f9a93510a93e9f9089">autoStarted</a> = false</td></tr>
-<tr class="separator:ad404fb1f2f71d3f9a93510a93e9f9089"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1ffa3ccf42c5a944b31a2c2776ee7629" id="r_a1ffa3ccf42c5a944b31a2c2776ee7629"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a1ffa3ccf42c5a944b31a2c2776ee7629">fullSince</a> = -1f</td></tr>
-<tr class="separator:a1ffa3ccf42c5a944b31a2c2776ee7629"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad03b443a8cf1c992405a296038310b0f" id="r_ad03b443a8cf1c992405a296038310b0f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairPromptDisplay.html">PairPromptDisplay</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ad03b443a8cf1c992405a296038310b0f">prompt</a></td></tr>
-<tr class="separator:ad03b443a8cf1c992405a296038310b0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af0e59a92329fec137a24d593dc359e9e" id="r_af0e59a92329fec137a24d593dc359e9e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#af0e59a92329fec137a24d593dc359e9e">AssessmentStarted</a></td></tr>
-<tr class="memdesc:af0e59a92329fec137a24d593dc359e9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">True once the first pair has been prompted.  <br /></td></tr>
-<tr class="separator:af0e59a92329fec137a24d593dc359e9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b2c7ca4c232df108044ad7a982a1ae5" id="r_a5b2c7ca4c232df108044ad7a982a1ae5"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a5b2c7ca4c232df108044ad7a982a1ae5">resetDelay</a> = 2f</td></tr>
+<tr class="separator:a5b2c7ca4c232df108044ad7a982a1ae5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab256bb405baf43cb7bdadf4dfbb4146a" id="r_ab256bb405baf43cb7bdadf4dfbb4146a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTableSlots.html">TableSlots</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ab256bb405baf43cb7bdadf4dfbb4146a">tableSlots</a></td></tr>
+<tr class="separator:ab256bb405baf43cb7bdadf4dfbb4146a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4791ac183179867c1bd14e50d3e9522d" id="r_a4791ac183179867c1bd14e50d3e9522d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classOrbSocket.html">OrbSocket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a4791ac183179867c1bd14e50d3e9522d">orbA</a></td></tr>
+<tr class="separator:a4791ac183179867c1bd14e50d3e9522d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b76c39384a514140dd2ea17fd26fe00" id="r_a7b76c39384a514140dd2ea17fd26fe00"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classOrbSocket.html">OrbSocket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a7b76c39384a514140dd2ea17fd26fe00">orbB</a></td></tr>
+<tr class="separator:a7b76c39384a514140dd2ea17fd26fe00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16f658603efd8f745af8d06b1c0f5c7e" id="r_a16f658603efd8f745af8d06b1c0f5c7e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a16f658603efd8f745af8d06b1c0f5c7e">trial</a></td></tr>
+<tr class="separator:a16f658603efd8f745af8d06b1c0f5c7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada0f0ca102bf22578c181540a96631fa" id="r_ada0f0ca102bf22578c181540a96631fa"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ada0f0ca102bf22578c181540a96631fa">pairValidated</a> = false</td></tr>
+<tr class="separator:ada0f0ca102bf22578c181540a96631fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1954da64a6d1372f5c56edc198e4e3f7" id="r_a1954da64a6d1372f5c56edc198e4e3f7"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a1954da64a6d1372f5c56edc198e4e3f7">autoStartDelay</a> = 1.5f</td></tr>
+<tr class="separator:a1954da64a6d1372f5c56edc198e4e3f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb479ca194563cd251ee9bdce5042f5e" id="r_afb479ca194563cd251ee9bdce5042f5e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#afb479ca194563cd251ee9bdce5042f5e">childFinishTimeout</a> = 10f</td></tr>
+<tr class="separator:afb479ca194563cd251ee9bdce5042f5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
-Static Public Attributes</h2></td></tr>
-<tr class="memitem:abe2d0a43bcd315ddeae2215346e0ccf5" id="r_abe2d0a43bcd315ddeae2215346e0ccf5"><td class="memItemLeft" align="right" valign="top">static readonly int[,]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#abe2d0a43bcd315ddeae2215346e0ccf5">PairOrder</a></td></tr>
-<tr class="separator:abe2d0a43bcd315ddeae2215346e0ccf5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="properties" name="properties"></a>
+Properties</h2></td></tr>
+<tr class="memitem:aee1d21e5391099a69111453ced877717" id="r_aee1d21e5391099a69111453ced877717"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#aee1d21e5391099a69111453ced877717">AssessmentStarted</a><code> [get]</code></td></tr>
+<tr class="memdesc:aee1d21e5391099a69111453ced877717"><td class="mdescLeft">&#160;</td><td class="mdescRight">True once the first pair has been prompted.  <br /></td></tr>
+<tr class="separator:aee1d21e5391099a69111453ced877717"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a1be1377788975529b5f705c81e86f265" id="r_a1be1377788975529b5f705c81e86f265"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a1be1377788975529b5f705c81e86f265">Start</a> ()</td></tr>
+<tr class="memdesc:a1be1377788975529b5f705c81e86f265"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates the floating prompt text above the two orbs.  <br /></td></tr>
+<tr class="separator:a1be1377788975529b5f705c81e86f265"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72b5824488cd81dadfbc7db6829860e9" id="r_a72b5824488cd81dadfbc7db6829860e9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9">Update</a> ()</td></tr>
+<tr class="memdesc:a72b5824488cd81dadfbc7db6829860e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles the desktop test keys (T checks numbering, R starts the next pair) and auto-starts the assessment in VR.  <br /></td></tr>
+<tr class="separator:a72b5824488cd81dadfbc7db6829860e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c8368729f0a4a7441752a732049af0f" id="r_a1c8368729f0a4a7441752a732049af0f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull</a> ()</td></tr>
+<tr class="memdesc:a1c8368729f0a4a7441752a732049af0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the first pair once all six table slots have held a toy for autoStartDelay seconds.  <br /></td></tr>
+<tr class="separator:a1c8368729f0a4a7441752a732049af0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea817c3f2d1f8e4c5a71d82b9d35f458" id="r_aea817c3f2d1f8e4c5a71d82b9d35f458"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458">ShowPrompt</a> (string message)</td></tr>
+<tr class="memdesc:aea817c3f2d1f8e4c5a71d82b9d35f458"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows a message in the floating prompt above the orbs.  <br /></td></tr>
+<tr class="separator:aea817c3f2d1f8e4c5a71d82b9d35f458"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97c944f2405a6ba4b4fb1f0aa18570f2" id="r_a97c944f2405a6ba4b4fb1f0aa18570f2"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine</a> (int a, int b)</td></tr>
+<tr class="memdesc:a97c944f2405a6ba4b4fb1f0aa18570f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Waits for the child to put the toy down, returns both toys to their slots, re-enables the orbs and prompts the next pair.  <br /></td></tr>
+<tr class="separator:a97c944f2405a6ba4b4fb1f0aa18570f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9fef87c1c0557a13b7159381a530b37" id="r_ad9fef87c1c0557a13b7159381a530b37"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">ResetItem</a> (int itemNumber)</td></tr>
+<tr class="memdesc:ad9fef87c1c0557a13b7159381a530b37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases one item from whichever orb holds it and moves it back to its table slot.  <br /></td></tr>
+<tr class="separator:ad9fef87c1c0557a13b7159381a530b37"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa71fe06a85d98c8493912d60762307f8" id="r_aa71fe06a85d98c8493912d60762307f8"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#aa71fe06a85d98c8493912d60762307f8">FindToy</a> (int itemNumber)</td></tr>
+<tr class="memdesc:aa71fe06a85d98c8493912d60762307f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the toy whose <a class="el" href="classItemIdentity.html" title="Holds a toy&#39;s item number.">ItemIdentity</a> has the given number.  <br /></td></tr>
+<tr class="separator:aa71fe06a85d98c8493912d60762307f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:a16ad50c7b6e3e424e54c96c102d9750a" id="r_a16ad50c7b6e3e424e54c96c102d9750a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a16ad50c7b6e3e424e54c96c102d9750a">nextPairIndex</a> = 0</td></tr>
+<tr class="separator:a16ad50c7b6e3e424e54c96c102d9750a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada2b75e2ac2653c393863fdd5adfcc6b" id="r_ada2b75e2ac2653c393863fdd5adfcc6b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ada2b75e2ac2653c393863fdd5adfcc6b">pairActive</a> = false</td></tr>
+<tr class="separator:ada2b75e2ac2653c393863fdd5adfcc6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c119212edd824bc237d072a25b98d3b" id="r_a4c119212edd824bc237d072a25b98d3b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a4c119212edd824bc237d072a25b98d3b">targetA</a></td></tr>
+<tr class="separator:a4c119212edd824bc237d072a25b98d3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a590a4c8ead9c8e34ad5d3be64e755719" id="r_a590a4c8ead9c8e34ad5d3be64e755719"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a590a4c8ead9c8e34ad5d3be64e755719">targetB</a></td></tr>
+<tr class="separator:a590a4c8ead9c8e34ad5d3be64e755719"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40f40bccbec1b1b9c73e8205f71d19c2" id="r_a40f40bccbec1b1b9c73e8205f71d19c2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a40f40bccbec1b1b9c73e8205f71d19c2">autoStarted</a> = false</td></tr>
+<tr class="separator:a40f40bccbec1b1b9c73e8205f71d19c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b8085a9b3d284f8b1f29a59e0d9ce2d" id="r_a6b8085a9b3d284f8b1f29a59e0d9ce2d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a6b8085a9b3d284f8b1f29a59e0d9ce2d">fullSince</a> = -1f</td></tr>
+<tr class="separator:a6b8085a9b3d284f8b1f29a59e0d9ce2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a359315048e994b29e3ac956661ec58f0" id="r_a359315048e994b29e3ac956661ec58f0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairPromptDisplay.html">PairPromptDisplay</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a359315048e994b29e3ac956661ec58f0">prompt</a></td></tr>
+<tr class="separator:a359315048e994b29e3ac956661ec58f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Static Private Attributes</h2></td></tr>
+<tr class="memitem:ad52e3534eef02e600bc27235ff9ac01d" id="r_ad52e3534eef02e600bc27235ff9ac01d"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#ad52e3534eef02e600bc27235ff9ac01d">ItemCount</a> = 6</td></tr>
+<tr class="separator:ad52e3534eef02e600bc27235ff9ac01d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5def21bd54ecc0a4f09257a24511086c" id="r_a5def21bd54ecc0a4f09257a24511086c"><td class="memItemLeft" align="right" valign="top">static readonly int[,]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceManager.html#a5def21bd54ecc0a4f09257a24511086c">PairOrder</a></td></tr>
+<tr class="separator:a5def21bd54ecc0a4f09257a24511086c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Central controller for the paired stimulus assessment: pair order, prompts, validation and reset. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a01d22c9c4359ebf2c29ef62445625608" name="a01d22c9c4359ebf2c29ef62445625608"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a01d22c9c4359ebf2c29ef62445625608">&#9670;&#160;</a></span>ResetRoutine()</h2>
+<a id="a1be1377788975529b5f705c81e86f265" name="a1be1377788975529b5f705c81e86f265"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1be1377788975529b5f705c81e86f265">&#9670;&#160;</a></span>Start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PairedChoiceManager.Start </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates the floating prompt text above the two orbs. </p>
+
+<p class="reference">References <a class="el" href="classPairPromptDisplay.html#a805a2d9197e21dc231ab9e1e35f6dc73">PairPromptDisplay.Create()</a>, <a class="el" href="classPairedChoiceManager.html#a4791ac183179867c1bd14e50d3e9522d">orbA</a>, <a class="el" href="classPairedChoiceManager.html#a7b76c39384a514140dd2ea17fd26fe00">orbB</a>, and <a class="el" href="classPairedChoiceManager.html#a359315048e994b29e3ac956661ec58f0">prompt</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a1be1377788975529b5f705c81e86f265_cgraph.svg" width="443" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a72b5824488cd81dadfbc7db6829860e9" name="a72b5824488cd81dadfbc7db6829860e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72b5824488cd81dadfbc7db6829860e9">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PairedChoiceManager.Update </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Handles the desktop test keys (T checks numbering, R starts the next pair) and auto-starts the assessment in VR. </p>
+
+<p class="reference">References <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>, <a class="el" href="classPairedChoiceManager.html#a769cc8bfaa7577e6b8850897bc64059b">CheckNumbering()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a72b5824488cd81dadfbc7db6829860e9_cgraph.svg" width="974" height="208"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a1c8368729f0a4a7441752a732049af0f" name="a1c8368729f0a4a7441752a732049af0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c8368729f0a4a7441752a732049af0f">&#9670;&#160;</a></span>AutoStartWhenTableFull()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PairedChoiceManager.AutoStartWhenTableFull </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Starts the first pair once all six table slots have held a toy for autoStartDelay seconds. </p>
+<p>VR has no keyboard, so this replaces the R key. </p>
+
+<p class="reference">References <a class="el" href="classPairedChoiceManager.html#aee1d21e5391099a69111453ced877717">AssessmentStarted</a>, <a class="el" href="classPairedChoiceManager.html#a1954da64a6d1372f5c56edc198e4e3f7">autoStartDelay</a>, <a class="el" href="classPairedChoiceManager.html#a40f40bccbec1b1b9c73e8205f71d19c2">autoStarted</a>, <a class="el" href="classPairedChoiceManager.html#a6b8085a9b3d284f8b1f29a59e0d9ce2d">fullSince</a>, <a class="el" href="classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab">TableSlots.IsFull()</a>, <a class="el" href="classPairedChoiceManager.html#ad52e3534eef02e600bc27235ff9ac01d">ItemCount</a>, <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>, <a class="el" href="classPairedChoiceManager.html#ab256bb405baf43cb7bdadf4dfbb4146a">tableSlots</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9">Update()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a1c8368729f0a4a7441752a732049af0f_cgraph.svg" width="928" height="151"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a1c8368729f0a4a7441752a732049af0f_icgraph.svg" width="468" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a769cc8bfaa7577e6b8850897bc64059b" name="a769cc8bfaa7577e6b8850897bc64059b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a769cc8bfaa7577e6b8850897bc64059b">&#9670;&#160;</a></span>CheckNumbering()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator PairedChoiceManager::ResetRoutine </td>
+          <td class="memname">void PairedChoiceManager.CheckNumbering </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Debug helper: logs which toy and item number each table slot holds. </p>
+
+<p class="reference">References <a class="el" href="classTableSlots.html#ab12b894c90c5f5a0ccecc0c195cfb9ae">TableSlots.GetToy()</a>, <a class="el" href="classPairedChoiceManager.html#ad52e3534eef02e600bc27235ff9ac01d">ItemCount</a>, <a class="el" href="classItemIdentity.html#a19a1a21c78e9b056113681ef9c8c3f62">ItemIdentity.itemNumber</a>, and <a class="el" href="classPairedChoiceManager.html#ab256bb405baf43cb7bdadf4dfbb4146a">tableSlots</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9">Update()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a769cc8bfaa7577e6b8850897bc64059b_cgraph.svg" width="403" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a769cc8bfaa7577e6b8850897bc64059b_icgraph.svg" width="479" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a8e12aa5c616736fefac36e27e7184f92" name="a8e12aa5c616736fefac36e27e7184f92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e12aa5c616736fefac36e27e7184f92">&#9670;&#160;</a></span>StartNextPair()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PairedChoiceManager.StartNextPair </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Prompts the next of the 15 pairs. </p>
+<p>Does nothing while a trial is running, a pair is already active, or fewer than six toys are on the table. </p>
+
+<p class="reference">References <a class="el" href="classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7">TableSlots.FilledCount()</a>, <a class="el" href="classPairedChoiceTrial.html#afac4ae80b79efe94ad8af8f88e375418">PairedChoiceTrial.IsRunning</a>, <a class="el" href="classPairedChoiceManager.html#ad52e3534eef02e600bc27235ff9ac01d">ItemCount</a>, <a class="el" href="classPairedChoiceManager.html#a16ad50c7b6e3e424e54c96c102d9750a">nextPairIndex</a>, <a class="el" href="classPairedChoiceManager.html#ada2b75e2ac2653c393863fdd5adfcc6b">pairActive</a>, <a class="el" href="classPairedChoiceManager.html#a5def21bd54ecc0a4f09257a24511086c">PairOrder</a>, <a class="el" href="classPairedChoiceManager.html#ada0f0ca102bf22578c181540a96631fa">pairValidated</a>, <a class="el" href="classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458">ShowPrompt()</a>, <a class="el" href="classPairedChoiceManager.html#ab256bb405baf43cb7bdadf4dfbb4146a">tableSlots</a>, <a class="el" href="classPairedChoiceManager.html#a4c119212edd824bc237d072a25b98d3b">targetA</a>, <a class="el" href="classPairedChoiceManager.html#a590a4c8ead9c8e34ad5d3be64e755719">targetB</a>, and <a class="el" href="classPairedChoiceManager.html#a16f658603efd8f745af8d06b1c0f5c7e">trial</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, and <a class="el" href="classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9">Update()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a8e12aa5c616736fefac36e27e7184f92_cgraph.svg" width="911" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a8e12aa5c616736fefac36e27e7184f92_icgraph.svg" width="958" height="166"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aea817c3f2d1f8e4c5a71d82b9d35f458" name="aea817c3f2d1f8e4c5a71d82b9d35f458"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea817c3f2d1f8e4c5a71d82b9d35f458">&#9670;&#160;</a></span>ShowPrompt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PairedChoiceManager.ShowPrompt </td>
+          <td>(</td>
+          <td class="paramtype">string&#160;</td>
+          <td class="paramname"><em>message</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shows a message in the floating prompt above the orbs. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">message</td><td>Text to display.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="reference">References <a class="el" href="classPairedChoiceManager.html#a359315048e994b29e3ac956661ec58f0">prompt</a>, and <a class="el" href="classPairPromptDisplay.html#ae7899564434cb9b4fe78e65120acf0ed">PairPromptDisplay.Show()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_aea817c3f2d1f8e4c5a71d82b9d35f458_cgraph.svg" width="666" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_aea817c3f2d1f8e4c5a71d82b9d35f458_icgraph.svg" width="1256" height="266"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a65f0aa49a67336dee78e822657da9e8a" name="a65f0aa49a67336dee78e822657da9e8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65f0aa49a67336dee78e822657da9e8a">&#9670;&#160;</a></span>OrbChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PairedChoiceManager.OrbChanged </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called by <a class="el" href="classOrbSocket.html" title="Wraps an XR socket so the paired choice assessment knows which item is offered on each side.">OrbSocket</a> when an orb gains or loses a toy. </p>
+<p>When both orbs hold the prompted pair, starts the trial; otherwise tells the user which toys are wrong. </p>
+
+<p class="reference">References <a class="el" href="classOrbSocket.html#a8136f0f203c3f415f70c61c23b6c9c9c">OrbSocket.currentItem</a>, <a class="el" href="classPairedChoiceManager.html#a16ad50c7b6e3e424e54c96c102d9750a">nextPairIndex</a>, <a class="el" href="classPairedChoiceManager.html#a4791ac183179867c1bd14e50d3e9522d">orbA</a>, <a class="el" href="classPairedChoiceManager.html#a7b76c39384a514140dd2ea17fd26fe00">orbB</a>, <a class="el" href="classPairedChoiceManager.html#ada2b75e2ac2653c393863fdd5adfcc6b">pairActive</a>, <a class="el" href="classPairedChoiceManager.html#ada0f0ca102bf22578c181540a96631fa">pairValidated</a>, <a class="el" href="classPairUtil.html#a7139cfe65fcc39fa4eaa8edd5220ea1a">PairUtil.SameItems()</a>, <a class="el" href="classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458">ShowPrompt()</a>, <a class="el" href="classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55">PairedChoiceTrial.StartTrial()</a>, <a class="el" href="classPairedChoiceManager.html#a4c119212edd824bc237d072a25b98d3b">targetA</a>, <a class="el" href="classPairedChoiceManager.html#a590a4c8ead9c8e34ad5d3be64e755719">targetB</a>, and <a class="el" href="classPairedChoiceManager.html#a16f658603efd8f745af8d06b1c0f5c7e">trial</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83">OrbSocket.OnItemEntered()</a>, and <a class="el" href="classOrbSocket.html#a37c98368c9d703a3713f3143ec588637">OrbSocket.OnItemExited()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a65f0aa49a67336dee78e822657da9e8a_cgraph.svg" width="1247" height="544"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a65f0aa49a67336dee78e822657da9e8a_icgraph.svg" width="703" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a2d194a82c599597ba4e37ff3fc4adb54" name="a2d194a82c599597ba4e37ff3fc4adb54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d194a82c599597ba4e37ff3fc4adb54">&#9670;&#160;</a></span>OnTrialFinished()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PairedChoiceManager.OnTrialFinished </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called by <a class="el" href="classPairedChoiceTrial.html" title="Times each trial, collects the child&#39;s choice and the user&#39;s answer, and shows the results after all ...">PairedChoiceTrial</a> when a trial ends. </p>
+<p>Starts the toy reset and then the next pair. </p>
+
+<p class="reference">References <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, <a class="el" href="classPairedChoiceManager.html#a4c119212edd824bc237d072a25b98d3b">targetA</a>, and <a class="el" href="classPairedChoiceManager.html#a590a4c8ead9c8e34ad5d3be64e755719">targetB</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">PairedChoiceTrial.RunTrial()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a2d194a82c599597ba4e37ff3fc4adb54_cgraph.svg" width="1243" height="383"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a2d194a82c599597ba4e37ff3fc4adb54_icgraph.svg" width="996" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a97c944f2405a6ba4b4fb1f0aa18570f2" name="a97c944f2405a6ba4b4fb1f0aa18570f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97c944f2405a6ba4b4fb1f0aa18570f2">&#9670;&#160;</a></span>ResetRoutine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator PairedChoiceManager.ResetRoutine </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>a</em>, </td>
@@ -192,6 +526,11 @@ Static Public Attributes</h2></td></tr>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Waits for the child to put the toy down, returns both toys to their slots, re-enables the orbs and prompts the next pair. </p>
@@ -204,29 +543,44 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a4769a5454f9de69587a0ddac785e4f3b">PairedChoiceTrial::child</a>, <a class="el" href="classOrbSocket.html#ab6d6f35e3596b8d844b6029dd6925885">OrbSocket::currentItem</a>, <a class="el" href="classOrbSocket.html#ade27dd59e6398226386ed08c28843820">OrbSocket::EnableSocket()</a>, <a class="el" href="classTableSlots.html#a50ea0ad04a637be5d1d4ca21906ba3c6">TableSlots::GetToy()</a>, <a class="el" href="classTableSlots.html#a2726fdaba3ecd9a5c3299c6096809564">TableSlots::IsFull()</a>, <a class="el" href="classPairedChoiceManager.html#a8c48628d02fa2717a26a269ea900ce02">ItemCount</a>, <a class="el" href="classPairedChoiceManager.html#a8b8a7cb68998e80fd676893e67073e59">orbA</a>, <a class="el" href="classPairedChoiceManager.html#aa8c819d49c7e8ee2efe927d1ea2511b9">orbB</a>, <a class="el" href="classPairedChoiceManager.html#a1342d72c45bce6d2894811a9e69cadb2">resetDelay</a>, <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">ResetItem()</a>, <a class="el" href="classPairedChoiceManager.html#a8f06723cc96bdf88447e0dccac54cb67">tableSlots</a>, <a class="el" href="classPairedChoiceManager.html#a375f6f7f01078c636b4113266f27de63">trial</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a8fa43f1788c2b79eb93d5e55ef6d5baa">PairedChoiceTrial.child</a>, <a class="el" href="classPairedChoiceManager.html#afb479ca194563cd251ee9bdce5042f5e">childFinishTimeout</a>, <a class="el" href="classOrbSocket.html#a8136f0f203c3f415f70c61c23b6c9c9c">OrbSocket.currentItem</a>, <a class="el" href="classOrbSocket.html#a7f2b97cc2a040b157dbf75bc7f101c1d">OrbSocket.EnableSocket()</a>, <a class="el" href="classTableSlots.html#ab12b894c90c5f5a0ccecc0c195cfb9ae">TableSlots.GetToy()</a>, <a class="el" href="classPairedChoiceChild.html#a029b194a783faf64d65851ddb57394e1">PairedChoiceChild.IsBusy</a>, <a class="el" href="classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab">TableSlots.IsFull()</a>, <a class="el" href="classPairedChoiceManager.html#ad52e3534eef02e600bc27235ff9ac01d">ItemCount</a>, <a class="el" href="classPairedChoiceManager.html#a4791ac183179867c1bd14e50d3e9522d">orbA</a>, <a class="el" href="classPairedChoiceManager.html#a7b76c39384a514140dd2ea17fd26fe00">orbB</a>, <a class="el" href="classPairedChoiceManager.html#a5b2c7ca4c232df108044ad7a982a1ae5">resetDelay</a>, <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">ResetItem()</a>, <a class="el" href="classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458">ShowPrompt()</a>, <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>, <a class="el" href="classPairedChoiceManager.html#ab256bb405baf43cb7bdadf4dfbb4146a">tableSlots</a>, <a class="el" href="classPairedChoiceManager.html#a16f658603efd8f745af8d06b1c0f5c7e">trial</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54">OnTrialFinished()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a01d22c9c4359ebf2c29ef62445625608_cgraph.svg" width="848" height="292"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a97c944f2405a6ba4b4fb1f0aa18570f2_cgraph.svg" width="1211" height="383"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a97c944f2405a6ba4b4fb1f0aa18570f2_icgraph.svg" width="952" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a6058d9925a6abb0fe8372c6f01005d29" name="a6058d9925a6abb0fe8372c6f01005d29"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6058d9925a6abb0fe8372c6f01005d29">&#9670;&#160;</a></span>ResetItem()</h2>
+<a id="ad9fef87c1c0557a13b7159381a530b37" name="ad9fef87c1c0557a13b7159381a530b37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9fef87c1c0557a13b7159381a530b37">&#9670;&#160;</a></span>ResetItem()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator PairedChoiceManager::ResetItem </td>
+          <td class="memname">IEnumerator PairedChoiceManager.ResetItem </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>itemNumber</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Releases one item from whichever orb holds it and moves it back to its table slot. </p>
@@ -238,36 +592,44 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#ab6d6f35e3596b8d844b6029dd6925885">OrbSocket::currentItem</a>, <a class="el" href="classPairedChoiceManager.html#ab6ebfd9a11f15be7b8862b71c725f95c">FindToy()</a>, <a class="el" href="classPairedChoiceManager.html#a8b8a7cb68998e80fd676893e67073e59">orbA</a>, <a class="el" href="classPairedChoiceManager.html#aa8c819d49c7e8ee2efe927d1ea2511b9">orbB</a>, <a class="el" href="classOrbSocket.html#ae9754959dd15e2278fe2bbcbdc70383a">OrbSocket::ReleaseRoutine()</a>, <a class="el" href="classTableSlots.html#a47ac74a3e66d17401e3dc759d947385a">TableSlots::ReturnRoutine()</a>, <a class="el" href="classPairedChoiceManager.html#a8f06723cc96bdf88447e0dccac54cb67">tableSlots</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#a8136f0f203c3f415f70c61c23b6c9c9c">OrbSocket.currentItem</a>, <a class="el" href="classPairedChoiceManager.html#aa71fe06a85d98c8493912d60762307f8">FindToy()</a>, <a class="el" href="classPairedChoiceManager.html#a4791ac183179867c1bd14e50d3e9522d">orbA</a>, <a class="el" href="classPairedChoiceManager.html#a7b76c39384a514140dd2ea17fd26fe00">orbB</a>, <a class="el" href="classOrbSocket.html#a2cd6e1830f11714f62ffc5ff7d1668b8">OrbSocket.ReleaseRoutine()</a>, <a class="el" href="classTableSlots.html#a58f0064ff3b64de2a69dd7593b5693b6">TableSlots.ReturnRoutine()</a>, <a class="el" href="classPairedChoiceManager.html#ab256bb405baf43cb7bdadf4dfbb4146a">tableSlots</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a6058d9925a6abb0fe8372c6f01005d29_cgraph.svg" width="618" height="203"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_ad9fef87c1c0557a13b7159381a530b37_cgraph.svg" width="700" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_a6058d9925a6abb0fe8372c6f01005d29_icgraph.svg" width="384" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_ad9fef87c1c0557a13b7159381a530b37_icgraph.svg" width="991" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ab6ebfd9a11f15be7b8862b71c725f95c" name="ab6ebfd9a11f15be7b8862b71c725f95c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab6ebfd9a11f15be7b8862b71c725f95c">&#9670;&#160;</a></span>FindToy()</h2>
+<a id="aa71fe06a85d98c8493912d60762307f8" name="aa71fe06a85d98c8493912d60762307f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa71fe06a85d98c8493912d60762307f8">&#9670;&#160;</a></span>FindToy()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject PairedChoiceManager::FindToy </td>
+          <td class="memname">GameObject PairedChoiceManager.FindToy </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>itemNumber</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Finds the toy whose <a class="el" href="classItemIdentity.html" title="Holds a toy&#39;s item number.">ItemIdentity</a> has the given number. </p>
@@ -279,128 +641,114 @@ Here is the caller graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The toy, or null if none matches.</dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">ResetItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">ResetItem()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_ab6ebfd9a11f15be7b8862b71c725f95c_icgraph.svg" width="595" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceManager_aa71fe06a85d98c8493912d60762307f8_icgraph.svg" width="1016" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a1342d72c45bce6d2894811a9e69cadb2" name="a1342d72c45bce6d2894811a9e69cadb2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1342d72c45bce6d2894811a9e69cadb2">&#9670;&#160;</a></span>resetDelay</h2>
+<a id="a5b2c7ca4c232df108044ad7a982a1ae5" name="a5b2c7ca4c232df108044ad7a982a1ae5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b2c7ca4c232df108044ad7a982a1ae5">&#9670;&#160;</a></span>resetDelay</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float PairedChoiceManager::resetDelay = 2f</td>
+          <td class="memname">float PairedChoiceManager.resetDelay = 2f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>.</p>
 
 </div>
 </div>
-<a id="a8f06723cc96bdf88447e0dccac54cb67" name="a8f06723cc96bdf88447e0dccac54cb67"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8f06723cc96bdf88447e0dccac54cb67">&#9670;&#160;</a></span>tableSlots</h2>
+<a id="ab256bb405baf43cb7bdadf4dfbb4146a" name="ab256bb405baf43cb7bdadf4dfbb4146a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab256bb405baf43cb7bdadf4dfbb4146a">&#9670;&#160;</a></span>tableSlots</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classTableSlots.html">TableSlots</a> PairedChoiceManager::tableSlots</td>
+          <td class="memname"><a class="el" href="classTableSlots.html">TableSlots</a> PairedChoiceManager.tableSlots</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">ResetItem()</a>, and <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>, <a class="el" href="classPairedChoiceManager.html#a769cc8bfaa7577e6b8850897bc64059b">CheckNumbering()</a>, <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">ResetItem()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
 
 </div>
 </div>
-<a id="a8b8a7cb68998e80fd676893e67073e59" name="a8b8a7cb68998e80fd676893e67073e59"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8b8a7cb68998e80fd676893e67073e59">&#9670;&#160;</a></span>orbA</h2>
+<a id="a4791ac183179867c1bd14e50d3e9522d" name="a4791ac183179867c1bd14e50d3e9522d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4791ac183179867c1bd14e50d3e9522d">&#9670;&#160;</a></span>orbA</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classOrbSocket.html">OrbSocket</a> PairedChoiceManager::orbA</td>
+          <td class="memname"><a class="el" href="classOrbSocket.html">OrbSocket</a> PairedChoiceManager.orbA</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">ResetItem()</a>, and <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">ResetItem()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, <a class="el" href="classPairedChoiceManager.html#a1be1377788975529b5f705c81e86f265">Start()</a>, and <a class="el" href="classPairedChoiceChild.html#a3733808d724647367f1dd98125a7608e">PairedChoiceChild.Update()</a>.</p>
 
 </div>
 </div>
-<a id="aa8c819d49c7e8ee2efe927d1ea2511b9" name="aa8c819d49c7e8ee2efe927d1ea2511b9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa8c819d49c7e8ee2efe927d1ea2511b9">&#9670;&#160;</a></span>orbB</h2>
+<a id="a7b76c39384a514140dd2ea17fd26fe00" name="a7b76c39384a514140dd2ea17fd26fe00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b76c39384a514140dd2ea17fd26fe00">&#9670;&#160;</a></span>orbB</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classOrbSocket.html">OrbSocket</a> PairedChoiceManager::orbB</td>
+          <td class="memname"><a class="el" href="classOrbSocket.html">OrbSocket</a> PairedChoiceManager.orbB</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">ResetItem()</a>, and <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">ResetItem()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, <a class="el" href="classPairedChoiceManager.html#a1be1377788975529b5f705c81e86f265">Start()</a>, and <a class="el" href="classPairedChoiceChild.html#a3733808d724647367f1dd98125a7608e">PairedChoiceChild.Update()</a>.</p>
 
 </div>
 </div>
-<a id="a375f6f7f01078c636b4113266f27de63" name="a375f6f7f01078c636b4113266f27de63"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a375f6f7f01078c636b4113266f27de63">&#9670;&#160;</a></span>trial</h2>
+<a id="a16f658603efd8f745af8d06b1c0f5c7e" name="a16f658603efd8f745af8d06b1c0f5c7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16f658603efd8f745af8d06b1c0f5c7e">&#9670;&#160;</a></span>trial</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a> PairedChoiceManager::trial</td>
+          <td class="memname"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a> PairedChoiceManager.trial</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
 
 </div>
 </div>
-<a id="a5783e9bb028776835396ae544f84141a" name="a5783e9bb028776835396ae544f84141a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5783e9bb028776835396ae544f84141a">&#9670;&#160;</a></span>pairValidated</h2>
+<a id="ada0f0ca102bf22578c181540a96631fa" name="ada0f0ca102bf22578c181540a96631fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada0f0ca102bf22578c181540a96631fa">&#9670;&#160;</a></span>pairValidated</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool PairedChoiceManager::pairValidated = false</td>
+          <td class="memname">bool PairedChoiceManager.pairValidated = false</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="a8c48628d02fa2717a26a269ea900ce02" name="a8c48628d02fa2717a26a269ea900ce02"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c48628d02fa2717a26a269ea900ce02">&#9670;&#160;</a></span>ItemCount</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">const int PairedChoiceManager::ItemCount = 6</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>, and <a class="el" href="classPairedChoiceChild.html#a3733808d724647367f1dd98125a7608e">PairedChoiceChild.Update()</a>.</p>
 
 </div>
 </div>
-<a id="abe2d0a43bcd315ddeae2215346e0ccf5" name="abe2d0a43bcd315ddeae2215346e0ccf5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abe2d0a43bcd315ddeae2215346e0ccf5">&#9670;&#160;</a></span>PairOrder</h2>
+<a id="ad52e3534eef02e600bc27235ff9ac01d" name="ad52e3534eef02e600bc27235ff9ac01d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad52e3534eef02e600bc27235ff9ac01d">&#9670;&#160;</a></span>ItemCount</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -409,12 +757,36 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">readonly int [,] PairedChoiceManager::PairOrder</td>
+          <td class="memname">const int PairedChoiceManager.ItemCount = 6</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>, <a class="el" href="classPairedChoiceManager.html#a769cc8bfaa7577e6b8850897bc64059b">CheckNumbering()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+
+</div>
+</div>
+<a id="a5def21bd54ecc0a4f09257a24511086c" name="a5def21bd54ecc0a4f09257a24511086c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5def21bd54ecc0a4f09257a24511086c">&#9670;&#160;</a></span>PairOrder</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int [,] PairedChoiceManager.PairOrder</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -428,133 +800,234 @@ Here is the caller graph for this function:</div>
 <div class="line">        { 5, 6 }</div>
 <div class="line">    }</div>
 </div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+
 </div>
 </div>
-<a id="a14d774e39d23aa5422514957366d73cb" name="a14d774e39d23aa5422514957366d73cb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a14d774e39d23aa5422514957366d73cb">&#9670;&#160;</a></span>autoStartDelay</h2>
+<a id="a1954da64a6d1372f5c56edc198e4e3f7" name="a1954da64a6d1372f5c56edc198e4e3f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1954da64a6d1372f5c56edc198e4e3f7">&#9670;&#160;</a></span>autoStartDelay</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float PairedChoiceManager::autoStartDelay = 1.5f</td>
+          <td class="memname">float PairedChoiceManager.autoStartDelay = 1.5f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>.</p>
+
 </div>
 </div>
-<a id="ae4e438fec63dd9dea17f456280292f54" name="ae4e438fec63dd9dea17f456280292f54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae4e438fec63dd9dea17f456280292f54">&#9670;&#160;</a></span>nextPairIndex</h2>
+<a id="a16ad50c7b6e3e424e54c96c102d9750a" name="a16ad50c7b6e3e424e54c96c102d9750a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16ad50c7b6e3e424e54c96c102d9750a">&#9670;&#160;</a></span>nextPairIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int PairedChoiceManager.nextPairIndex = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+
+</div>
+</div>
+<a id="ada2b75e2ac2653c393863fdd5adfcc6b" name="ada2b75e2ac2653c393863fdd5adfcc6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada2b75e2ac2653c393863fdd5adfcc6b">&#9670;&#160;</a></span>pairActive</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PairedChoiceManager.pairActive = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+
+</div>
+</div>
+<a id="a4c119212edd824bc237d072a25b98d3b" name="a4c119212edd824bc237d072a25b98d3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c119212edd824bc237d072a25b98d3b">&#9670;&#160;</a></span>targetA</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int PairedChoiceManager.targetA</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54">OnTrialFinished()</a>, <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+
+</div>
+</div>
+<a id="a590a4c8ead9c8e34ad5d3be64e755719" name="a590a4c8ead9c8e34ad5d3be64e755719"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a590a4c8ead9c8e34ad5d3be64e755719">&#9670;&#160;</a></span>targetB</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int PairedChoiceManager.targetB</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54">OnTrialFinished()</a>, <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">OrbChanged()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">StartNextPair()</a>.</p>
+
+</div>
+</div>
+<a id="a40f40bccbec1b1b9c73e8205f71d19c2" name="a40f40bccbec1b1b9c73e8205f71d19c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40f40bccbec1b1b9c73e8205f71d19c2">&#9670;&#160;</a></span>autoStarted</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PairedChoiceManager.autoStarted = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>.</p>
+
+</div>
+</div>
+<a id="a6b8085a9b3d284f8b1f29a59e0d9ce2d" name="a6b8085a9b3d284f8b1f29a59e0d9ce2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b8085a9b3d284f8b1f29a59e0d9ce2d">&#9670;&#160;</a></span>fullSince</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PairedChoiceManager.fullSince = -1f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>.</p>
+
+</div>
+</div>
+<a id="a359315048e994b29e3ac956661ec58f0" name="a359315048e994b29e3ac956661ec58f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a359315048e994b29e3ac956661ec58f0">&#9670;&#160;</a></span>prompt</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classPairPromptDisplay.html">PairPromptDisplay</a> PairedChoiceManager.prompt</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458">ShowPrompt()</a>, and <a class="el" href="classPairedChoiceManager.html#a1be1377788975529b5f705c81e86f265">Start()</a>.</p>
+
+</div>
+</div>
+<a id="afb479ca194563cd251ee9bdce5042f5e" name="afb479ca194563cd251ee9bdce5042f5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb479ca194563cd251ee9bdce5042f5e">&#9670;&#160;</a></span>childFinishTimeout</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int PairedChoiceManager::nextPairIndex = 0</td>
+          <td class="memname">float PairedChoiceManager.childFinishTimeout = 10f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">ResetRoutine()</a>.</p>
+
 </div>
 </div>
-<a id="a7c995159dd278c7884d53a7cad045e4b" name="a7c995159dd278c7884d53a7cad045e4b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c995159dd278c7884d53a7cad045e4b">&#9670;&#160;</a></span>pairActive</h2>
+<h2 class="groupheader">Property Documentation</h2>
+<a id="aee1d21e5391099a69111453ced877717" name="aee1d21e5391099a69111453ced877717"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee1d21e5391099a69111453ced877717">&#9670;&#160;</a></span>AssessmentStarted</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool PairedChoiceManager::pairActive = false</td>
+          <td class="memname">bool PairedChoiceManager.AssessmentStarted</td>
         </tr>
       </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a00864a5b968e8cc8d52cf901248deec9" name="a00864a5b968e8cc8d52cf901248deec9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a00864a5b968e8cc8d52cf901248deec9">&#9670;&#160;</a></span>targetA</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int PairedChoiceManager::targetA</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="addf22061978028e5fe20355d7d22f444" name="addf22061978028e5fe20355d7d22f444"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#addf22061978028e5fe20355d7d22f444">&#9670;&#160;</a></span>targetB</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int PairedChoiceManager::targetB</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ad404fb1f2f71d3f9a93510a93e9f9089" name="ad404fb1f2f71d3f9a93510a93e9f9089"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad404fb1f2f71d3f9a93510a93e9f9089">&#9670;&#160;</a></span>autoStarted</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool PairedChoiceManager::autoStarted = false</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a1ffa3ccf42c5a944b31a2c2776ee7629" name="a1ffa3ccf42c5a944b31a2c2776ee7629"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1ffa3ccf42c5a944b31a2c2776ee7629">&#9670;&#160;</a></span>fullSince</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float PairedChoiceManager::fullSince = -1f</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ad03b443a8cf1c992405a296038310b0f" name="ad03b443a8cf1c992405a296038310b0f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad03b443a8cf1c992405a296038310b0f">&#9670;&#160;</a></span>prompt</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classPairPromptDisplay.html">PairPromptDisplay</a> PairedChoiceManager::prompt</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="af0e59a92329fec137a24d593dc359e9e" name="af0e59a92329fec137a24d593dc359e9e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af0e59a92329fec137a24d593dc359e9e">&#9670;&#160;</a></span>AssessmentStarted</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool PairedChoiceManager::AssessmentStarted</td>
-        </tr>
-      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">get</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>True once the first pair has been prompted. </p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">AutoStartWhenTableFull()</a>.</p>
 
 </div>
 </div>

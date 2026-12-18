@@ -1,0 +1,5 @@
+<map id="VideoControls.MuteBackgroundAudio" name="VideoControls.MuteBackgroundAudio">
+<area shape="rect" id="Node000001" title="Mutes the background noise when the video starts." alt="" coords="5,5,232,45"/>
+<area shape="rect" id="Node000002" href="$classBackgroundNoise.html#ad336ae40055b1ae70496bb11e353ad21" title="Sets the background volume immediately." alt="" coords="280,13,491,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,23,266,23,266,28,232,28"/>
+</map>

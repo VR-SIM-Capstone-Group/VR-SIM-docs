@@ -1,0 +1,9 @@
+<map id="OrbSocket.EnableSocket" name="OrbSocket.EnableSocket">
+<area shape="rect" id="Node000001" title="Turns the socket back on after its toy has been moved away." alt="" coords="752,13,931,38"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="501,5,704,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="738,28,704,28,704,23,738,23"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54" title="Called by PairedChoiceTrial when a trial ends." alt="" coords="243,5,453,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="487,28,453,28,453,23,487,23"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="5,13,195,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="229,28,195,28,195,23,229,23"/>
+</map>

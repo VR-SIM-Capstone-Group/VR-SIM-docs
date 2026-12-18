@@ -1,7 +1,0 @@
-<map id="ModeManager::ApplyControlMode" name="ModeManager::ApplyControlMode">
-<area shape="rect" id="Node000001" title="Enables desktop&#45;only or VR&#45;only objects to match the selected control scheme." alt="" coords="287,31,529,56"/>
-<area shape="rect" id="Node000002" href="$classModeManager.html#a9481feb8a462f76072e72c52e115299d" title="Selects desktop or VR controls, shows the matching objects and starts the controller tutorial." alt="" coords="5,5,239,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,34,238,31,239,26,273,29"/>
-<area shape="rect" id="Node000003" href="$classModeManager.html#a4cccde546193cee30300e699979f338b" title="Highlights the current mode button and applies the control mode." alt="" coords="45,55,199,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="273,57,200,64,199,58,273,52"/>
-</map>

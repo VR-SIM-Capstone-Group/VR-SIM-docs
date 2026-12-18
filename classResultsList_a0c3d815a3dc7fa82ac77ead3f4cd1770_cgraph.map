@@ -1,9 +1,0 @@
-<map id="ResultsList::ShowAll" name="ResultsList::ShowAll">
-<area shape="rect" id="Node000001" title="Fills one row per record, in trial order, then shows the screen." alt="" coords="5,31,159,56"/>
-<area shape="rect" id="Node000002" href="$classResultRow.html#a38ea4055eec82463de059a165c9aa4a2" title="Colors the row for one trial." alt="" coords="230,5,363,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,32,216,25,217,30,159,37"/>
-<area shape="rect" id="Node000004" href="$classResultsList.html#a547e03e1a0997537ec2a67d9b9d91836" title="Activates this object and every inactive parent, since a child stays hidden while any parent is off." alt="" coords="207,55,387,80"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="159,49,193,53,193,58,158,55"/>
-<area shape="rect" id="Node000003" href="$classResultRow.html#a8d2a75d4e9fb2d1910a33aa44e8bb16e" title="Turns every cell grey." alt="" coords="435,5,597,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="364,15,421,15,421,21,364,21"/>
-</map>

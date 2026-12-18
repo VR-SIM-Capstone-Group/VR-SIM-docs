@@ -1,0 +1,5 @@
+<map id="InterviewManager.ShowResponse" name="InterviewManager.ShowResponse">
+<area shape="rect" id="Node000001" title="Shows the caregiver&#39;s answers, naming the child&#39;s preferred and non&#45;preferred toys from InterviewData..." alt="" coords="301,5,543,31"/>
+<area shape="rect" id="Node000002" href="$classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff" title="Checks the selected questions." alt="" coords="5,5,253,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="287,21,254,21,254,15,287,15"/>
+</map>

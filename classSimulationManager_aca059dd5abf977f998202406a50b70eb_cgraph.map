@@ -1,0 +1,10 @@
+<map id="SimulationManager.GameCoroutine" name="SimulationManager.GameCoroutine">
+<area shape="rect" id="Node000001" title="Main session loop: each interval, decides whether the child keeps playing or moves to another toy." alt="" coords="5,56,260,81"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#ac3bb66e9d747e3938324207fcdae22f8" title="Picks a toy at random, weighted by selection weight." alt="" coords="308,5,537,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,53,335,31,336,36,207,59"/>
+<area shape="rect" id="Node000003" href="$classSimulationManager.html#ac1997ac48778474dd190731e4c26aaac" title="Sets a child animation trigger unless the child is told to stay at the table." alt="" coords="585,78,792,118"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="260,73,572,89,571,95,260,78"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#a6a69a42abc4bd22540c0ad8c36ff7733" title="Varies the timing of the child&#39;s move to a new toy so it does not line up exactly with the intervals." alt="" coords="320,106,525,146"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="198,79,308,101,307,106,197,84"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="525,113,571,108,572,113,526,118"/>
+</map>

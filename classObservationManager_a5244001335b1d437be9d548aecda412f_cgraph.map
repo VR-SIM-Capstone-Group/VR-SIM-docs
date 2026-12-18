@@ -1,0 +1,5 @@
+<map id="ObservationManager.LogTrialResult" name="ObservationManager.LogTrialResult">
+<area shape="rect" id="Node000001" title="Logs the user&#39;s answer for a paired choice trial and resets the clipboard for the next one." alt="" coords="5,5,216,45"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="264,13,409,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,23,250,23,250,28,216,28"/>
+</map>

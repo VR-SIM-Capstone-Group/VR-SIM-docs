@@ -1,11 +1,11 @@
 var classDesktopLook =
 [
-    [ "Start", "classDesktopLook.html#a0b1baccf9a74b72d763a25210a1844be", null ],
-    [ "Update", "classDesktopLook.html#aeae409c8e5b6ab708480448dee6c438e", null ],
-    [ "rig", "classDesktopLook.html#a46773bde3ab33ff94636264299d461c3", null ],
-    [ "head", "classDesktopLook.html#a124e1e68ff3059a516e5e59491e47d11", null ],
-    [ "moveSpeed", "classDesktopLook.html#a321af86b6aca3f1ad47a4546d58d7523", null ],
-    [ "lookSpeed", "classDesktopLook.html#a4861d59ea78259eef8227890b9f9353c", null ],
-    [ "yaw", "classDesktopLook.html#af880dea7e1a4d3c6314984954a9dfa69", null ],
-    [ "pitch", "classDesktopLook.html#a6e64699a8b211482f40308d54f83468b", null ]
+    [ "Start", "classDesktopLook.html#ab488b5a12d569cc7c083ab612fbcab86", null ],
+    [ "Update", "classDesktopLook.html#ab2b28ad36607ce5bfebcbdef69d85444", null ],
+    [ "rig", "classDesktopLook.html#ac91409a423e81bc2b2750529cc7667ac", null ],
+    [ "head", "classDesktopLook.html#a2f8b9ffbd2087a8081be7f86d0db933e", null ],
+    [ "moveSpeed", "classDesktopLook.html#ac4caa69c19efc74a1910caa74294e4d6", null ],
+    [ "lookSpeed", "classDesktopLook.html#a19d960632b55fddf3c23e9b0be6d57ae", null ],
+    [ "yaw", "classDesktopLook.html#aeec7c06d3927ed45cea1eeae681ddc03", null ],
+    [ "pitch", "classDesktopLook.html#a61ab43daf75e58b2d9acdc3975c1b1ba", null ]
 ];

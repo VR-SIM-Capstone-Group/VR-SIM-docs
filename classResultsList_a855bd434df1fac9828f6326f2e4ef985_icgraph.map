@@ -1,0 +1,11 @@
+<map id="ResultsList.ShowScreen" name="ResultsList.ShowScreen">
+<area shape="rect" id="Node000001" title="Activates this object and every inactive parent, since a child stays hidden while any parent is off." alt="" coords="683,31,859,56"/>
+<area shape="rect" id="Node000002" href="$classResultsList.html#a554a9e0cf5ce25314aaee036f8eb3560" title="Fills one row per record, in trial order, then shows the screen." alt="" coords="485,31,635,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="669,46,635,46,635,41,669,41"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="248,5,437,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="471,36,437,32,438,26,472,30"/>
+<area shape="rect" id="Node000010" href="$classResultsList.html#a474f7ffb8668330ee30bddf7b5ff0694" title="Inspector test: fills all 15 rows with made&#45;up results to check the layout." alt="" coords="271,55,414,80"/>
+<area shape="poly" id="edge4_Node000002_Node000010" title=" " alt="" coords="471,56,414,62,414,57,471,50"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55" title="Starts a trial for the given pair." alt="" coords="5,5,200,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="235,21,200,21,200,15,235,15"/>
+</map>

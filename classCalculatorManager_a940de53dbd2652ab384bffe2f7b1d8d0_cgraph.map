@@ -1,0 +1,7 @@
+<map id="CalculatorManager.Calculate" name="CalculatorManager.Calculate">
+<area shape="rect" id="Node000001" title="Calculate/Submit handler." alt="" coords="5,45,215,70"/>
+<area shape="rect" id="Node000002" href="$classObservationManager.html#a21456a9dcfb430484592c437dea46841" title="Shows each toy&#39;s observed percentage on the ranking screen (free operant assessment)." alt="" coords="265,5,455,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,42,250,37,251,42,210,47"/>
+<area shape="rect" id="Node000003" href="$classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5" title="Compares the user&#39;s six counts with how often the child actually chose each item, then shows COUNTS M..." alt="" coords="263,69,457,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,67,249,72,248,78,209,73"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ModeManager.ShowModeSelect" name="ModeManager.ShowModeSelect">
+<area shape="rect" id="Node000001" title="Shows the guided/explore mode menu." alt="" coords="281,42,511,67"/>
+<area shape="rect" id="Node000002" href="$classControllerTutorial.html#a49939c938f098631d306872ba74b08cc" title="Closes the welcome screen and shows the guided/explore mode menu." alt="" coords="31,5,207,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,44,207,37,208,32,268,38"/>
+<area shape="rect" id="Node000003" href="$classModeManager.html#aa99913ef760048d99520c526734c9e39" title="Selects desktop or VR controls, shows the matching objects and starts the controller tutorial." alt="" coords="5,70,233,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="268,70,234,74,233,68,268,65"/>
+</map>

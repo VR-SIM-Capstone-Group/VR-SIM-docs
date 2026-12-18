@@ -1,0 +1,9 @@
+<map id="PairedChoiceTrial.SetTimer" name="PairedChoiceTrial.SetTimer">
+<area shape="rect" id="Node000001" title="Writes elapsed time to the timer as mm:ss." alt="" coords="780,5,976,31"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="543,5,732,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="767,21,732,21,732,15,767,15"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55" title="Starts a trial for the given pair." alt="" coords="300,5,495,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="529,21,495,21,495,15,529,15"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a" title="Called by OrbSocket when an orb gains or loses a toy." alt="" coords="5,5,252,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="286,21,252,21,252,15,286,15"/>
+</map>

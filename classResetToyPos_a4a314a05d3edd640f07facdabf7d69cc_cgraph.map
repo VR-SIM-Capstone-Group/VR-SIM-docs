@@ -1,5 +1,0 @@
-<map id="ResetToyPos::OnTriggerEnter" name="ResetToyPos::OnTriggerEnter">
-<area shape="rect" id="Node000001" title="Resets the toy if it enters a boundary trigger." alt="" coords="5,5,213,31"/>
-<area shape="rect" id="Node000002" href="$classResetToyPos.html#a56e4bb498c90b019645fb90cdda06080" title="Moves the toy back to its starting position and rotation." alt="" coords="261,5,432,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,15,248,15,248,21,214,21"/>
-</map>

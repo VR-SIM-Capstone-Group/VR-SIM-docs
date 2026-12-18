@@ -1,0 +1,10 @@
+<map id="TableSlots.Awake" name="TableSlots.Awake">
+<area shape="rect" id="Node000001" title="Subscribes to every slot socket&#39;s select enter and exit events." alt="" coords="5,31,140,56"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#adfc1ab5bd7fcdb9dd2ce14c9e4b9745d" title="Records a toy in a slot and gives it that slot&#39;s item number." alt="" coords="188,5,371,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,32,174,28,175,34,141,38"/>
+<area shape="rect" id="Node000004" href="$classTableSlots.html#a8832ac0816d0ef88f30da3eabf726567" title="Clears a slot when the recorded toy leaves it." alt="" coords="193,55,366,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="141,48,179,53,179,58,140,54"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="419,31,564,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="372,26,405,30,405,36,371,32"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="366,55,404,50,405,56,367,60"/>
+</map>

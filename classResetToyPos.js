@@ -1,9 +1,9 @@
 var classResetToyPos =
 [
-    [ "Start", "classResetToyPos.html#a0d337d3e47a23adfb5aa44a8d69d87e4", null ],
-    [ "OnCollisionEnter", "classResetToyPos.html#ad35c10a1aed56990935ec157fbc86ddd", null ],
-    [ "OnTriggerEnter", "classResetToyPos.html#a4a314a05d3edd640f07facdabf7d69cc", null ],
-    [ "ResetToy", "classResetToyPos.html#a56e4bb498c90b019645fb90cdda06080", null ],
-    [ "initialPosition", "classResetToyPos.html#ae83807ed2cd23a87e1e10fa4a533d65a", null ],
-    [ "initialRotation", "classResetToyPos.html#a633eebca4f43d8693521bc77896947fc", null ]
+    [ "Start", "classResetToyPos.html#a28e421ecf6900f96d2c76c34f92551ae", null ],
+    [ "OnCollisionEnter", "classResetToyPos.html#a9d82dc673b67ffa4868b4836e889986d", null ],
+    [ "OnTriggerEnter", "classResetToyPos.html#aa5afd79ae36eb4703fe8148b382638ad", null ],
+    [ "ResetToy", "classResetToyPos.html#a499717f5aa07c7d1de58bb776d3bde75", null ],
+    [ "initialPosition", "classResetToyPos.html#a49a791fbbc9036da029723ede7959730", null ],
+    [ "initialRotation", "classResetToyPos.html#a2fd995fc4276b7c5247e904130f845f7", null ]
 ];

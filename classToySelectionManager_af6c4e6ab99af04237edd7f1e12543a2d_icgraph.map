@@ -1,5 +1,0 @@
-<map id="ToySelectionManager::WaitForChild" name="ToySelectionManager::WaitForChild">
-<area shape="rect" id="Node000001" title="Lets the child play with the toy, then prompts the user to continue." alt="" coords="215,5,376,45"/>
-<area shape="rect" id="Node000002" href="$classToySelectionManager.html#ac65f1f2711f305d485a3c342d635d066" title="Called when the user hands a toy to the child for pre&#45;session exposure." alt="" coords="5,5,167,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,28,167,28,167,23,200,23"/>
-</map>

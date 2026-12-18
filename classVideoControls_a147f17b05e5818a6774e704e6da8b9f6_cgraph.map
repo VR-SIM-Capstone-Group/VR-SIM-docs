@@ -1,7 +1,0 @@
-<map id="VideoControls::ResumeBackgroundAudio" name="VideoControls::ResumeBackgroundAudio">
-<area shape="rect" id="Node000001" title="Fades the background noise back in." alt="" coords="5,5,256,45"/>
-<area shape="rect" id="Node000002" href="$classBackgroundNoise.html#ada4df6ab1dedd69876c034ecabcf2e54" title="Fades the background audio back to the volume it had when the scene started." alt="" coords="304,13,535,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="256,23,290,23,290,28,256,28"/>
-<area shape="rect" id="Node000003" href="$classBackgroundNoise.html#a4dbd58790d25aae92421ccd7807069c0" title="Fades the background audio from its current volume to a target volume." alt="" coords="583,13,788,38"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="535,23,569,23,569,28,535,28"/>
-</map>

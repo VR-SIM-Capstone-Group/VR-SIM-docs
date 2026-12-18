@@ -93,7 +93,9 @@ $(document).ready(function(){initNavTree('classCalculatorManager.html',''); init
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
+<a href="#pri-static-attribs">Static Private Attributes</a> &#124;
 <a href="classCalculatorManager-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">CalculatorManager Class Reference</div></div>
 </div><!--header-->
@@ -109,116 +111,130 @@ Inheritance diagram for CalculatorManager:</div>
 <div class="dynheader">
 Collaboration diagram for CalculatorManager:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager__coll__graph.svg" width="2511" height="1231"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager__coll__graph.svg" width="2096" height="1324"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a8c93b557d83502afc9cddfc2b3aa91bb" id="r_a8c93b557d83502afc9cddfc2b3aa91bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a8c93b557d83502afc9cddfc2b3aa91bb">SetTotal</a> (int total)</td></tr>
-<tr class="memdesc:a8c93b557d83502afc9cddfc2b3aa91bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the total shown under every counter.  <br /></td></tr>
-<tr class="separator:a8c93b557d83502afc9cddfc2b3aa91bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac7158b8b0b635f4f0e11a9a02332a397" id="r_ac7158b8b0b635f4f0e11a9a02332a397"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ac7158b8b0b635f4f0e11a9a02332a397">CountLimit</a> ()</td></tr>
-<tr class="memdesc:ac7158b8b0b635f4f0e11a9a02332a397"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the highest value a counter may reach.  <br /></td></tr>
-<tr class="separator:ac7158b8b0b635f4f0e11a9a02332a397"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a878bb7a4fd5edeb33700d0b1cf459e22" id="r_a878bb7a4fd5edeb33700d0b1cf459e22"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22">SetCount</a> (int index, int value)</td></tr>
-<tr class="memdesc:a878bb7a4fd5edeb33700d0b1cf459e22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets one counter and its label.  <br /></td></tr>
-<tr class="separator:a878bb7a4fd5edeb33700d0b1cf459e22"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a06d3e51bd32afad137c52785c6d0be74" id="r_a06d3e51bd32afad137c52785c6d0be74"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74">ResetCounts</a> ()</td></tr>
-<tr class="memdesc:a06d3e51bd32afad137c52785c6d0be74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets every counter to zero.  <br /></td></tr>
-<tr class="separator:a06d3e51bd32afad137c52785c6d0be74"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afa384eec717776efcd592a3159f60fbd" id="r_afa384eec717776efcd592a3159f60fbd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#afa384eec717776efcd592a3159f60fbd">IncrementCount</a> (int index)</td></tr>
-<tr class="memdesc:afa384eec717776efcd592a3159f60fbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds one to a counter, up to the limit.  <br /></td></tr>
-<tr class="separator:afa384eec717776efcd592a3159f60fbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5aece63f9220d28c844b6812181078f2" id="r_a5aece63f9220d28c844b6812181078f2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a5aece63f9220d28c844b6812181078f2">DecrementCount</a> (int index)</td></tr>
-<tr class="memdesc:a5aece63f9220d28c844b6812181078f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtracts one from a counter, down to zero.  <br /></td></tr>
-<tr class="separator:a5aece63f9220d28c844b6812181078f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aad8823138b6b44cd641e39df0391a24f" id="r_aad8823138b6b44cd641e39df0391a24f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#aad8823138b6b44cd641e39df0391a24f">SelectToy</a> (int toyIndex)</td></tr>
-<tr class="memdesc:aad8823138b6b44cd641e39df0391a24f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colors the current time block's cell for a toy green (free operant data sheet).  <br /></td></tr>
-<tr class="separator:aad8823138b6b44cd641e39df0391a24f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adb2d07dfb0c62f3ab1464210d673766f" id="r_adb2d07dfb0c62f3ab1464210d673766f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#adb2d07dfb0c62f3ab1464210d673766f">IncreseBlockIndex</a> ()</td></tr>
-<tr class="memdesc:adb2d07dfb0c62f3ab1464210d673766f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves to the next time block, up to the 30th.  <br /></td></tr>
-<tr class="separator:adb2d07dfb0c62f3ab1464210d673766f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a79e3f499c5799c270e3009fd8c96c2c3" id="r_a79e3f499c5799c270e3009fd8c96c2c3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">EnableCalculator</a> ()</td></tr>
-<tr class="memdesc:a79e3f499c5799c270e3009fd8c96c2c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the counters for the original free operant assessment.  <br /></td></tr>
-<tr class="separator:a79e3f499c5799c270e3009fd8c96c2c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aee6570655d7f33bf11ba68b0dc82fe83" id="r_aee6570655d7f33bf11ba68b0dc82fe83"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">EnablePairedCounting</a> ()</td></tr>
-<tr class="memdesc:aee6570655d7f33bf11ba68b0dc82fe83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the counters for the paired choice assessment after all 15 trials, with a total of 15.  <br /></td></tr>
-<tr class="separator:aee6570655d7f33bf11ba68b0dc82fe83"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe79b62e29d003e997380dc6bbd23cd7" id="r_afe79b62e29d003e997380dc6bbd23cd7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate</a> ()</td></tr>
-<tr class="memdesc:afe79b62e29d003e997380dc6bbd23cd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate/Submit handler.  <br /></td></tr>
-<tr class="separator:afe79b62e29d003e997380dc6bbd23cd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae8ef66cd6ebee05f5900009539a940f1" id="r_ae8ef66cd6ebee05f5900009539a940f1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired</a> ()</td></tr>
-<tr class="memdesc:ae8ef66cd6ebee05f5900009539a940f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares the user's six counts with how often the child actually chose each item, then shows COUNTS MATCH or COUNTS DO NOT MATCH plus the correct, wrong and no-choice click totals.  <br /></td></tr>
-<tr class="separator:ae8ef66cd6ebee05f5900009539a940f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab968ce04dc6367988930056875d1fbb1" id="r_ab968ce04dc6367988930056875d1fbb1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ab968ce04dc6367988930056875d1fbb1">ReturnToCounters</a> ()</td></tr>
-<tr class="memdesc:ab968ce04dc6367988930056875d1fbb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Back button on the summary screen: returns to the counters.  <br /></td></tr>
-<tr class="separator:ab968ce04dc6367988930056875d1fbb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9f3be8bee361bb5cbfd42713d409a7c" id="r_aa9f3be8bee361bb5cbfd42713d409a7c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#aa9f3be8bee361bb5cbfd42713d409a7c">IncrementCount</a> (int index)</td></tr>
+<tr class="memdesc:aa9f3be8bee361bb5cbfd42713d409a7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds one to a counter, up to the limit.  <br /></td></tr>
+<tr class="separator:aa9f3be8bee361bb5cbfd42713d409a7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1aac550f8c5aaf7741c439e88537b13" id="r_af1aac550f8c5aaf7741c439e88537b13"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#af1aac550f8c5aaf7741c439e88537b13">DecrementCount</a> (int index)</td></tr>
+<tr class="memdesc:af1aac550f8c5aaf7741c439e88537b13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtracts one from a counter, down to zero.  <br /></td></tr>
+<tr class="separator:af1aac550f8c5aaf7741c439e88537b13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3cd9bbee64d09c10b2b15d929f08dce8" id="r_a3cd9bbee64d09c10b2b15d929f08dce8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a3cd9bbee64d09c10b2b15d929f08dce8">SelectToy</a> (int toyIndex)</td></tr>
+<tr class="memdesc:a3cd9bbee64d09c10b2b15d929f08dce8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colors the current time block's cell for a toy green (free operant data sheet).  <br /></td></tr>
+<tr class="separator:a3cd9bbee64d09c10b2b15d929f08dce8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeec969fbdae574e0c53205601b077a1d" id="r_aeec969fbdae574e0c53205601b077a1d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#aeec969fbdae574e0c53205601b077a1d">IncreseBlockIndex</a> ()</td></tr>
+<tr class="memdesc:aeec969fbdae574e0c53205601b077a1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves to the next time block, up to the 30th.  <br /></td></tr>
+<tr class="separator:aeec969fbdae574e0c53205601b077a1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60dd1b3096b58a115dbcc90ecf6b18c5" id="r_a60dd1b3096b58a115dbcc90ecf6b18c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">EnableCalculator</a> ()</td></tr>
+<tr class="memdesc:a60dd1b3096b58a115dbcc90ecf6b18c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the counters for the original free operant assessment.  <br /></td></tr>
+<tr class="separator:a60dd1b3096b58a115dbcc90ecf6b18c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5cc305284adda9115d2305c210545805" id="r_a5cc305284adda9115d2305c210545805"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">EnablePairedCounting</a> ()</td></tr>
+<tr class="memdesc:a5cc305284adda9115d2305c210545805"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the counters for the paired choice assessment after all 15 trials, with a total of 15.  <br /></td></tr>
+<tr class="separator:a5cc305284adda9115d2305c210545805"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a940de53dbd2652ab384bffe2f7b1d8d0" id="r_a940de53dbd2652ab384bffe2f7b1d8d0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate</a> ()</td></tr>
+<tr class="memdesc:a940de53dbd2652ab384bffe2f7b1d8d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate/Submit handler.  <br /></td></tr>
+<tr class="separator:a940de53dbd2652ab384bffe2f7b1d8d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac800a99c3b063ef16255d5ffc49761c4" id="r_ac800a99c3b063ef16255d5ffc49761c4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ac800a99c3b063ef16255d5ffc49761c4">ReturnToCounters</a> ()</td></tr>
+<tr class="memdesc:ac800a99c3b063ef16255d5ffc49761c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Back button on the summary screen: returns to the counters.  <br /></td></tr>
+<tr class="separator:ac800a99c3b063ef16255d5ffc49761c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:addeb41d189510c01ff9e84ddd23e5cf2" id="r_addeb41d189510c01ff9e84ddd23e5cf2"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classTimeBlock.html">TimeBlock</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#addeb41d189510c01ff9e84ddd23e5cf2">timeBlocks</a> = new List&lt;<a class="el" href="classTimeBlock.html">TimeBlock</a>&gt;()</td></tr>
-<tr class="separator:addeb41d189510c01ff9e84ddd23e5cf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5f23e4d4f00860d66a752d29b29c0690" id="r_a5f23e4d4f00860d66a752d29b29c0690"><td class="memItemLeft" align="right" valign="top">List&lt; TMP_Text &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a5f23e4d4f00860d66a752d29b29c0690">countText</a></td></tr>
-<tr class="separator:a5f23e4d4f00860d66a752d29b29c0690"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5b84e60d27ed92e0597eb9b5945c8a50" id="r_a5b84e60d27ed92e0597eb9b5945c8a50"><td class="memItemLeft" align="right" valign="top">List&lt; TMP_Text &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a5b84e60d27ed92e0597eb9b5945c8a50">totalsText</a></td></tr>
-<tr class="separator:a5b84e60d27ed92e0597eb9b5945c8a50"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad59c373bc4b796753b4cc21c56419590" id="r_ad59c373bc4b796753b4cc21c56419590"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ad59c373bc4b796753b4cc21c56419590">observationCanvas</a></td></tr>
-<tr class="separator:ad59c373bc4b796753b4cc21c56419590"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afca706c89d869a1faf0ffaaa30686188" id="r_afca706c89d869a1faf0ffaaa30686188"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#afca706c89d869a1faf0ffaaa30686188">calculatorCanvas</a></td></tr>
-<tr class="separator:afca706c89d869a1faf0ffaaa30686188"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afd562e935a071d270e7d4d730642451d" id="r_afd562e935a071d270e7d4d730642451d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classObservationManager.html">ObservationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#afd562e935a071d270e7d4d730642451d">observer</a></td></tr>
-<tr class="separator:afd562e935a071d270e7d4d730642451d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a270f3ede80f9a517fe454b24002c7516" id="r_a270f3ede80f9a517fe454b24002c7516"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSimulationManager.html">SimulationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a270f3ede80f9a517fe454b24002c7516">simulationManager</a></td></tr>
-<tr class="separator:a270f3ede80f9a517fe454b24002c7516"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a61bcd65efff3224c021c719a64e9a99c" id="r_a61bcd65efff3224c021c719a64e9a99c"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a61bcd65efff3224c021c719a64e9a99c">feedbackSource</a></td></tr>
-<tr class="separator:a61bcd65efff3224c021c719a64e9a99c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1a1904631a673ec1688d03ae289a47f0" id="r_a1a1904631a673ec1688d03ae289a47f0"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a1a1904631a673ec1688d03ae289a47f0">calculateButton</a></td></tr>
-<tr class="separator:a1a1904631a673ec1688d03ae289a47f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab87be359003f0aa6805dab8b0f200136" id="r_ab87be359003f0aa6805dab8b0f200136"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ab87be359003f0aa6805dab8b0f200136">rankingCountinueButton</a></td></tr>
-<tr class="separator:ab87be359003f0aa6805dab8b0f200136"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a92ffc93712b27d5306fccdc6453a7755" id="r_a92ffc93712b27d5306fccdc6453a7755"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a92ffc93712b27d5306fccdc6453a7755">trial</a></td></tr>
-<tr class="separator:a92ffc93712b27d5306fccdc6453a7755"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2e4484bc607ceb304e02c92e7e454d31" id="r_a2e4484bc607ceb304e02c92e7e454d31"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a2e4484bc607ceb304e02c92e7e454d31">summaryCanvas</a></td></tr>
-<tr class="separator:a2e4484bc607ceb304e02c92e7e454d31"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af29efe3f64045b918f5a63ef7fc18bc0" id="r_af29efe3f64045b918f5a63ef7fc18bc0"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#af29efe3f64045b918f5a63ef7fc18bc0">summaryText</a></td></tr>
-<tr class="separator:af29efe3f64045b918f5a63ef7fc18bc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a436cdfdddb6bab4020f6e8dde4cc635c" id="r_a436cdfdddb6bab4020f6e8dde4cc635c"><td class="memItemLeft" align="right" valign="top">float[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a436cdfdddb6bab4020f6e8dde4cc635c">calcProbs</a> = new float[<a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a>]</td></tr>
-<tr class="separator:a436cdfdddb6bab4020f6e8dde4cc635c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1547f0a13263fc681bfed11869530b2d" id="r_a1547f0a13263fc681bfed11869530b2d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a1547f0a13263fc681bfed11869530b2d">blockIndex</a> = 0</td></tr>
-<tr class="separator:a1547f0a13263fc681bfed11869530b2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a85d422189fe89a66909c8a404a66e1c9" id="r_a85d422189fe89a66909c8a404a66e1c9"><td class="memItemLeft" align="right" valign="top">int[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a85d422189fe89a66909c8a404a66e1c9">toyCounts</a> = new int[<a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a>]</td></tr>
-<tr class="separator:a85d422189fe89a66909c8a404a66e1c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae99862d943461e9ab6a6732906cfa249" id="r_ae99862d943461e9ab6a6732906cfa249"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ae99862d943461e9ab6a6732906cfa249">totalSamples</a> = 1</td></tr>
-<tr class="separator:ae99862d943461e9ab6a6732906cfa249"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a946558ab1075e1627e7e7f8609fbdbb6" id="r_a946558ab1075e1627e7e7f8609fbdbb6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a946558ab1075e1627e7e7f8609fbdbb6">pairedMode</a> = false</td></tr>
-<tr class="separator:a946558ab1075e1627e7e7f8609fbdbb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5efcd6704e834fab6026e7c392dfb719" id="r_a5efcd6704e834fab6026e7c392dfb719"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classTimeBlock.html">TimeBlock</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a5efcd6704e834fab6026e7c392dfb719">timeBlocks</a> = new List&lt;<a class="el" href="classTimeBlock.html">TimeBlock</a>&gt;()</td></tr>
+<tr class="separator:a5efcd6704e834fab6026e7c392dfb719"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa78b72c260fb7634d43cdead5b24cb9e" id="r_aa78b72c260fb7634d43cdead5b24cb9e"><td class="memItemLeft" align="right" valign="top">List&lt; TMP_Text &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#aa78b72c260fb7634d43cdead5b24cb9e">countText</a></td></tr>
+<tr class="separator:aa78b72c260fb7634d43cdead5b24cb9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25a6de5bf59b664c8f21a7125cb52e06" id="r_a25a6de5bf59b664c8f21a7125cb52e06"><td class="memItemLeft" align="right" valign="top">List&lt; TMP_Text &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a25a6de5bf59b664c8f21a7125cb52e06">totalsText</a></td></tr>
+<tr class="separator:a25a6de5bf59b664c8f21a7125cb52e06"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a876e18e43ad81d6af98df3609ac8954d" id="r_a876e18e43ad81d6af98df3609ac8954d"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a876e18e43ad81d6af98df3609ac8954d">observationCanvas</a></td></tr>
+<tr class="separator:a876e18e43ad81d6af98df3609ac8954d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a371de4a02d02a63f4a0085cd669f5d58" id="r_a371de4a02d02a63f4a0085cd669f5d58"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a371de4a02d02a63f4a0085cd669f5d58">calculatorCanvas</a></td></tr>
+<tr class="separator:a371de4a02d02a63f4a0085cd669f5d58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab660687be8310b33b61bad2a2f9f2602" id="r_ab660687be8310b33b61bad2a2f9f2602"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classObservationManager.html">ObservationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ab660687be8310b33b61bad2a2f9f2602">observer</a></td></tr>
+<tr class="separator:ab660687be8310b33b61bad2a2f9f2602"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:affbc2b06a040457ee83511c2e204326c" id="r_affbc2b06a040457ee83511c2e204326c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSimulationManager.html">SimulationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#affbc2b06a040457ee83511c2e204326c">simulationManager</a></td></tr>
+<tr class="separator:affbc2b06a040457ee83511c2e204326c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace452babe7778834047bb0bb8927ad8e" id="r_ace452babe7778834047bb0bb8927ad8e"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ace452babe7778834047bb0bb8927ad8e">feedbackSource</a></td></tr>
+<tr class="separator:ace452babe7778834047bb0bb8927ad8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e1cd4e1939498c8f78549186e4414cb" id="r_a7e1cd4e1939498c8f78549186e4414cb"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a7e1cd4e1939498c8f78549186e4414cb">calculateButton</a></td></tr>
+<tr class="separator:a7e1cd4e1939498c8f78549186e4414cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88d39e10fc29f57e7728b8de280217de" id="r_a88d39e10fc29f57e7728b8de280217de"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a88d39e10fc29f57e7728b8de280217de">rankingCountinueButton</a></td></tr>
+<tr class="separator:a88d39e10fc29f57e7728b8de280217de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad26faccd765e8942bdcc9c852cbf150f" id="r_ad26faccd765e8942bdcc9c852cbf150f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ad26faccd765e8942bdcc9c852cbf150f">trial</a></td></tr>
+<tr class="separator:ad26faccd765e8942bdcc9c852cbf150f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7605fd7d7c897c44e12a1ca90e9611b" id="r_aa7605fd7d7c897c44e12a1ca90e9611b"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#aa7605fd7d7c897c44e12a1ca90e9611b">summaryCanvas</a></td></tr>
+<tr class="separator:aa7605fd7d7c897c44e12a1ca90e9611b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d2eb05da16ad3f09d7b33da79f2cb2a" id="r_a5d2eb05da16ad3f09d7b33da79f2cb2a"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a5d2eb05da16ad3f09d7b33da79f2cb2a">summaryText</a></td></tr>
+<tr class="separator:a5d2eb05da16ad3f09d7b33da79f2cb2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addc9106916218c75a14502309b178f41" id="r_addc9106916218c75a14502309b178f41"><td class="memItemLeft" align="right" valign="top">float[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#addc9106916218c75a14502309b178f41">calcProbs</a> = new float[<a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a>]</td></tr>
+<tr class="separator:addc9106916218c75a14502309b178f41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a3e580cefa217a9f833d9ee45ac215df8" id="r_a3e580cefa217a9f833d9ee45ac215df8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a3e580cefa217a9f833d9ee45ac215df8">SetTotal</a> (int total)</td></tr>
+<tr class="memdesc:a3e580cefa217a9f833d9ee45ac215df8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the total shown under every counter.  <br /></td></tr>
+<tr class="separator:a3e580cefa217a9f833d9ee45ac215df8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3fe3a327c9e0bb0df9511b0b66537b26" id="r_a3fe3a327c9e0bb0df9511b0b66537b26"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a3fe3a327c9e0bb0df9511b0b66537b26">CountLimit</a> ()</td></tr>
+<tr class="memdesc:a3fe3a327c9e0bb0df9511b0b66537b26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the highest value a counter may reach.  <br /></td></tr>
+<tr class="separator:a3fe3a327c9e0bb0df9511b0b66537b26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad08d8ec19c68da9eeba6a4d0f1e0601b" id="r_ad08d8ec19c68da9eeba6a4d0f1e0601b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b">SetCount</a> (int index, int value)</td></tr>
+<tr class="memdesc:ad08d8ec19c68da9eeba6a4d0f1e0601b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets one counter and its label.  <br /></td></tr>
+<tr class="separator:ad08d8ec19c68da9eeba6a4d0f1e0601b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac85f8b0b24358afd8a8aa10187e52bd3" id="r_ac85f8b0b24358afd8a8aa10187e52bd3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ac85f8b0b24358afd8a8aa10187e52bd3">ResetCounts</a> ()</td></tr>
+<tr class="memdesc:ac85f8b0b24358afd8a8aa10187e52bd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets every counter to zero.  <br /></td></tr>
+<tr class="separator:ac85f8b0b24358afd8a8aa10187e52bd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4087124a204080f7500a25f0cdd17e5" id="r_ab4087124a204080f7500a25f0cdd17e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired</a> ()</td></tr>
+<tr class="memdesc:ab4087124a204080f7500a25f0cdd17e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares the user's six counts with how often the child actually chose each item, then shows COUNTS MATCH or COUNTS DO NOT MATCH plus the correct, wrong and no-choice click totals.  <br /></td></tr>
+<tr class="separator:ab4087124a204080f7500a25f0cdd17e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a0523a117ed6aad8767932bd9a8683653" id="r_a0523a117ed6aad8767932bd9a8683653"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a> = 6</td></tr>
-<tr class="separator:a0523a117ed6aad8767932bd9a8683653"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a23dfe0837864caae18dd13ea872a3349" id="r_a23dfe0837864caae18dd13ea872a3349"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a23dfe0837864caae18dd13ea872a3349">PairedPrompts</a> = 15</td></tr>
-<tr class="separator:a23dfe0837864caae18dd13ea872a3349"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af93c35182911725d265503a77b5439e2" id="r_af93c35182911725d265503a77b5439e2"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#af93c35182911725d265503a77b5439e2">OldCountLimit</a> = 30</td></tr>
-<tr class="separator:af93c35182911725d265503a77b5439e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2513aab289a438627790dc51198790f7" id="r_a2513aab289a438627790dc51198790f7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a2513aab289a438627790dc51198790f7">blockIndex</a> = 0</td></tr>
+<tr class="separator:a2513aab289a438627790dc51198790f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ff8207a7ecb0e4da8353c6467f1c50c" id="r_a8ff8207a7ecb0e4da8353c6467f1c50c"><td class="memItemLeft" align="right" valign="top">int[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a8ff8207a7ecb0e4da8353c6467f1c50c">toyCounts</a> = new int[<a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a>]</td></tr>
+<tr class="separator:a8ff8207a7ecb0e4da8353c6467f1c50c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9790c554a8fddde977c2d52ebba6a11" id="r_aa9790c554a8fddde977c2d52ebba6a11"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#aa9790c554a8fddde977c2d52ebba6a11">totalSamples</a> = 1</td></tr>
+<tr class="separator:aa9790c554a8fddde977c2d52ebba6a11"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4193cffe166edc7f5c3e8e0454925f83" id="r_a4193cffe166edc7f5c3e8e0454925f83"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a4193cffe166edc7f5c3e8e0454925f83">pairedMode</a> = false</td></tr>
+<tr class="separator:a4193cffe166edc7f5c3e8e0454925f83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Static Private Attributes</h2></td></tr>
+<tr class="memitem:a96789d2335b6fcce90a3e7bf132d33ed" id="r_a96789d2335b6fcce90a3e7bf132d33ed"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a> = 6</td></tr>
+<tr class="separator:a96789d2335b6fcce90a3e7bf132d33ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a310a8a8ab829665cca5bf14aabf8ecde" id="r_a310a8a8ab829665cca5bf14aabf8ecde"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a310a8a8ab829665cca5bf14aabf8ecde">PairedPrompts</a> = 15</td></tr>
+<tr class="separator:a310a8a8ab829665cca5bf14aabf8ecde"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a367d055fc1dcff799697f85baac67490" id="r_a367d055fc1dcff799697f85baac67490"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculatorManager.html#a367d055fc1dcff799697f85baac67490">OldCountLimit</a> = 30</td></tr>
+<tr class="separator:a367d055fc1dcff799697f85baac67490"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Manages the six toy counters, the Calculate/Submit button and the paired choice summary screen. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a8c93b557d83502afc9cddfc2b3aa91bb" name="a8c93b557d83502afc9cddfc2b3aa91bb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c93b557d83502afc9cddfc2b3aa91bb">&#9670;&#160;</a></span>SetTotal()</h2>
+<a id="a3e580cefa217a9f833d9ee45ac215df8" name="a3e580cefa217a9f833d9ee45ac215df8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e580cefa217a9f833d9ee45ac215df8">&#9670;&#160;</a></span>SetTotal()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::SetTotal </td>
+          <td class="memname">void CalculatorManager.SetTotal </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>total</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Sets the total shown under every counter. </p>
@@ -229,54 +245,65 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#ae99862d943461e9ab6a6732906cfa249">totalSamples</a>, and <a class="el" href="classCalculatorManager.html#a5b84e60d27ed92e0597eb9b5945c8a50">totalsText</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#aa9790c554a8fddde977c2d52ebba6a11">totalSamples</a>, and <a class="el" href="classCalculatorManager.html#a25a6de5bf59b664c8f21a7125cb52e06">totalsText</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">EnableCalculator()</a>, and <a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">EnablePairedCounting()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">EnableCalculator()</a>, and <a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">EnablePairedCounting()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a8c93b557d83502afc9cddfc2b3aa91bb_icgraph.svg" width="755" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a3e580cefa217a9f833d9ee45ac215df8_icgraph.svg" width="931" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ac7158b8b0b635f4f0e11a9a02332a397" name="ac7158b8b0b635f4f0e11a9a02332a397"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac7158b8b0b635f4f0e11a9a02332a397">&#9670;&#160;</a></span>CountLimit()</h2>
+<a id="a3fe3a327c9e0bb0df9511b0b66537b26" name="a3fe3a327c9e0bb0df9511b0b66537b26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fe3a327c9e0bb0df9511b0b66537b26">&#9670;&#160;</a></span>CountLimit()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int CalculatorManager::CountLimit </td>
+          <td class="memname">int CalculatorManager.CountLimit </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Gets the highest value a counter may reach. </p>
 <dl class="section return"><dt>Returns</dt><dd>15 in paired choice mode, 30 in the original assessment.</dd></dl>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#af93c35182911725d265503a77b5439e2">OldCountLimit</a>, <a class="el" href="classCalculatorManager.html#a946558ab1075e1627e7e7f8609fbdbb6">pairedMode</a>, and <a class="el" href="classCalculatorManager.html#a23dfe0837864caae18dd13ea872a3349">PairedPrompts</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a367d055fc1dcff799697f85baac67490">OldCountLimit</a>, <a class="el" href="classCalculatorManager.html#a4193cffe166edc7f5c3e8e0454925f83">pairedMode</a>, and <a class="el" href="classCalculatorManager.html#a310a8a8ab829665cca5bf14aabf8ecde">PairedPrompts</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afa384eec717776efcd592a3159f60fbd">IncrementCount()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#aa9f3be8bee361bb5cbfd42713d409a7c">IncrementCount()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_ac7158b8b0b635f4f0e11a9a02332a397_icgraph.svg" width="366" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a3fe3a327c9e0bb0df9511b0b66537b26_icgraph.svg" width="492" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a878bb7a4fd5edeb33700d0b1cf459e22" name="a878bb7a4fd5edeb33700d0b1cf459e22"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a878bb7a4fd5edeb33700d0b1cf459e22">&#9670;&#160;</a></span>SetCount()</h2>
+<a id="ad08d8ec19c68da9eeba6a4d0f1e0601b" name="ad08d8ec19c68da9eeba6a4d0f1e0601b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad08d8ec19c68da9eeba6a4d0f1e0601b">&#9670;&#160;</a></span>SetCount()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::SetCount </td>
+          <td class="memname">void CalculatorManager.SetCount </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>index</em>, </td>
@@ -293,6 +320,11 @@ Here is the caller graph for this function:</div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Sets one counter and its label. </p>
@@ -304,58 +336,66 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#a5f23e4d4f00860d66a752d29b29c0690">countText</a>, and <a class="el" href="classCalculatorManager.html#a85d422189fe89a66909c8a404a66e1c9">toyCounts</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#aa78b72c260fb7634d43cdead5b24cb9e">countText</a>, and <a class="el" href="classCalculatorManager.html#a8ff8207a7ecb0e4da8353c6467f1c50c">toyCounts</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a5aece63f9220d28c844b6812181078f2">DecrementCount()</a>, <a class="el" href="classCalculatorManager.html#afa384eec717776efcd592a3159f60fbd">IncrementCount()</a>, and <a class="el" href="classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74">ResetCounts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#af1aac550f8c5aaf7741c439e88537b13">DecrementCount()</a>, <a class="el" href="classCalculatorManager.html#aa9f3be8bee361bb5cbfd42713d409a7c">IncrementCount()</a>, and <a class="el" href="classCalculatorManager.html#ac85f8b0b24358afd8a8aa10187e52bd3">ResetCounts()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a878bb7a4fd5edeb33700d0b1cf459e22_icgraph.svg" width="767" height="211"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_ad08d8ec19c68da9eeba6a4d0f1e0601b_icgraph.svg" width="974" height="204"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a06d3e51bd32afad137c52785c6d0be74" name="a06d3e51bd32afad137c52785c6d0be74"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a06d3e51bd32afad137c52785c6d0be74">&#9670;&#160;</a></span>ResetCounts()</h2>
+<a id="ac85f8b0b24358afd8a8aa10187e52bd3" name="ac85f8b0b24358afd8a8aa10187e52bd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac85f8b0b24358afd8a8aa10187e52bd3">&#9670;&#160;</a></span>ResetCounts()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::ResetCounts </td>
+          <td class="memname">void CalculatorManager.ResetCounts </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Sets every counter to zero. </p>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a>, and <a class="el" href="classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22">SetCount()</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a>, and <a class="el" href="classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b">SetCount()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">EnableCalculator()</a>, and <a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">EnablePairedCounting()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">EnableCalculator()</a>, and <a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">EnablePairedCounting()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a06d3e51bd32afad137c52785c6d0be74_cgraph.svg" width="366" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_ac85f8b0b24358afd8a8aa10187e52bd3_cgraph.svg" width="496" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a06d3e51bd32afad137c52785c6d0be74_icgraph.svg" width="755" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_ac85f8b0b24358afd8a8aa10187e52bd3_icgraph.svg" width="962" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="afa384eec717776efcd592a3159f60fbd" name="afa384eec717776efcd592a3159f60fbd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa384eec717776efcd592a3159f60fbd">&#9670;&#160;</a></span>IncrementCount()</h2>
+<a id="aa9f3be8bee361bb5cbfd42713d409a7c" name="aa9f3be8bee361bb5cbfd42713d409a7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9f3be8bee361bb5cbfd42713d409a7c">&#9670;&#160;</a></span>IncrementCount()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::IncrementCount </td>
+          <td class="memname">void CalculatorManager.IncrementCount </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>index</em></td><td>)</td>
@@ -373,23 +413,23 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#ac7158b8b0b635f4f0e11a9a02332a397">CountLimit()</a>, <a class="el" href="classCalculatorManager.html#a61bcd65efff3224c021c719a64e9a99c">feedbackSource</a>, <a class="el" href="classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22">SetCount()</a>, and <a class="el" href="classCalculatorManager.html#a85d422189fe89a66909c8a404a66e1c9">toyCounts</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a3fe3a327c9e0bb0df9511b0b66537b26">CountLimit()</a>, <a class="el" href="classCalculatorManager.html#ace452babe7778834047bb0bb8927ad8e">feedbackSource</a>, <a class="el" href="classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b">SetCount()</a>, and <a class="el" href="classCalculatorManager.html#a8ff8207a7ecb0e4da8353c6467f1c50c">toyCounts</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_afa384eec717776efcd592a3159f60fbd_cgraph.svg" width="366" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_aa9f3be8bee361bb5cbfd42713d409a7c_cgraph.svg" width="492" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a5aece63f9220d28c844b6812181078f2" name="a5aece63f9220d28c844b6812181078f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5aece63f9220d28c844b6812181078f2">&#9670;&#160;</a></span>DecrementCount()</h2>
+<a id="af1aac550f8c5aaf7741c439e88537b13" name="af1aac550f8c5aaf7741c439e88537b13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1aac550f8c5aaf7741c439e88537b13">&#9670;&#160;</a></span>DecrementCount()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::DecrementCount </td>
+          <td class="memname">void CalculatorManager.DecrementCount </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>index</em></td><td>)</td>
@@ -407,23 +447,23 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#a61bcd65efff3224c021c719a64e9a99c">feedbackSource</a>, <a class="el" href="classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22">SetCount()</a>, and <a class="el" href="classCalculatorManager.html#a85d422189fe89a66909c8a404a66e1c9">toyCounts</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#ace452babe7778834047bb0bb8927ad8e">feedbackSource</a>, <a class="el" href="classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b">SetCount()</a>, and <a class="el" href="classCalculatorManager.html#a8ff8207a7ecb0e4da8353c6467f1c50c">toyCounts</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a5aece63f9220d28c844b6812181078f2_cgraph.svg" width="366" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_af1aac550f8c5aaf7741c439e88537b13_cgraph.svg" width="486" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="aad8823138b6b44cd641e39df0391a24f" name="aad8823138b6b44cd641e39df0391a24f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aad8823138b6b44cd641e39df0391a24f">&#9670;&#160;</a></span>SelectToy()</h2>
+<a id="a3cd9bbee64d09c10b2b15d929f08dce8" name="a3cd9bbee64d09c10b2b15d929f08dce8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cd9bbee64d09c10b2b15d929f08dce8">&#9670;&#160;</a></span>SelectToy()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::SelectToy </td>
+          <td class="memname">void CalculatorManager.SelectToy </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>toyIndex</em></td><td>)</td>
@@ -440,18 +480,25 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#a1547f0a13263fc681bfed11869530b2d">blockIndex</a>, and <a class="el" href="classCalculatorManager.html#addeb41d189510c01ff9e84ddd23e5cf2">timeBlocks</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a2513aab289a438627790dc51198790f7">blockIndex</a>, and <a class="el" href="classCalculatorManager.html#a5efcd6704e834fab6026e7c392dfb719">timeBlocks</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObservationManager.ObserverCoroutine()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a3cd9bbee64d09c10b2b15d929f08dce8_icgraph.svg" width="1044" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
-<a id="adb2d07dfb0c62f3ab1464210d673766f" name="adb2d07dfb0c62f3ab1464210d673766f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adb2d07dfb0c62f3ab1464210d673766f">&#9670;&#160;</a></span>IncreseBlockIndex()</h2>
+<a id="aeec969fbdae574e0c53205601b077a1d" name="aeec969fbdae574e0c53205601b077a1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeec969fbdae574e0c53205601b077a1d">&#9670;&#160;</a></span>IncreseBlockIndex()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::IncreseBlockIndex </td>
+          <td class="memname">void CalculatorManager.IncreseBlockIndex </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -461,18 +508,25 @@ Here is the call graph for this function:</div>
 
 <p>Moves to the next time block, up to the 30th. </p>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#a1547f0a13263fc681bfed11869530b2d">blockIndex</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a2513aab289a438627790dc51198790f7">blockIndex</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObservationManager.ObserverCoroutine()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_aeec969fbdae574e0c53205601b077a1d_icgraph.svg" width="1028" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
-<a id="a79e3f499c5799c270e3009fd8c96c2c3" name="a79e3f499c5799c270e3009fd8c96c2c3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a79e3f499c5799c270e3009fd8c96c2c3">&#9670;&#160;</a></span>EnableCalculator()</h2>
+<a id="a60dd1b3096b58a115dbcc90ecf6b18c5" name="a60dd1b3096b58a115dbcc90ecf6b18c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60dd1b3096b58a115dbcc90ecf6b18c5">&#9670;&#160;</a></span>EnableCalculator()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::EnableCalculator </td>
+          <td class="memname">void CalculatorManager.EnableCalculator </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -483,30 +537,30 @@ Here is the call graph for this function:</div>
 <p>Opens the counters for the original free operant assessment. </p>
 <p>In guided mode Calculate stays locked until the tutorial ends. </p>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#a1a1904631a673ec1688d03ae289a47f0">calculateButton</a>, <a class="el" href="classCalculatorManager.html#afca706c89d869a1faf0ffaaa30686188">calculatorCanvas</a>, <a class="el" href="classModeManager.html#aa23dd6a90e08990084c97718fcb0c208">ModeManager::instance</a>, <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">ModeManager::isGuided</a>, <a class="el" href="classCalculatorManager.html#a946558ab1075e1627e7e7f8609fbdbb6">pairedMode</a>, <a class="el" href="classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74">ResetCounts()</a>, <a class="el" href="classCalculatorManager.html#a8c93b557d83502afc9cddfc2b3aa91bb">SetTotal()</a>, <a class="el" href="classCalculatorManager.html#a270f3ede80f9a517fe454b24002c7516">simulationManager</a>, and <a class="el" href="classSimulationManager.html#adae4c21c2d76479b0cd8a9ad726a1a95">SimulationManager::totalCycles</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a371de4a02d02a63f4a0085cd669f5d58">calculatorCanvas</a>, <a class="el" href="classModeManager.html#a2b658b7b367bfb1e1b784edba3692512">ModeManager.instance</a>, <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">ModeManager.isGuided</a>, <a class="el" href="classCalculatorManager.html#a4193cffe166edc7f5c3e8e0454925f83">pairedMode</a>, <a class="el" href="classCalculatorManager.html#ac85f8b0b24358afd8a8aa10187e52bd3">ResetCounts()</a>, <a class="el" href="classCalculatorManager.html#a3e580cefa217a9f833d9ee45ac215df8">SetTotal()</a>, <a class="el" href="classCalculatorManager.html#affbc2b06a040457ee83511c2e204326c">simulationManager</a>, and <a class="el" href="classSimulationManager.html#aa7c533717f1b097fecf59aa372b9232e">SimulationManager.totalCycles</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classStageDetect.html#a0f6af2443b06c75b4964a84951aecd2a">StageDetect::Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classStageDetect.html#af62cb3710a23b63d5f6a9f955f0c6492">StageDetect.Start()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a79e3f499c5799c270e3009fd8c96c2c3_cgraph.svg" width="567" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a60dd1b3096b58a115dbcc90ecf6b18c5_cgraph.svg" width="736" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a79e3f499c5799c270e3009fd8c96c2c3_icgraph.svg" width="354" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a60dd1b3096b58a115dbcc90ecf6b18c5_icgraph.svg" width="388" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="aee6570655d7f33bf11ba68b0dc82fe83" name="aee6570655d7f33bf11ba68b0dc82fe83"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee6570655d7f33bf11ba68b0dc82fe83">&#9670;&#160;</a></span>EnablePairedCounting()</h2>
+<a id="a5cc305284adda9115d2305c210545805" name="a5cc305284adda9115d2305c210545805"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cc305284adda9115d2305c210545805">&#9670;&#160;</a></span>EnablePairedCounting()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::EnablePairedCounting </td>
+          <td class="memname">void CalculatorManager.EnablePairedCounting </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -516,30 +570,30 @@ Here is the caller graph for this function:</div>
 
 <p>Opens the counters for the paired choice assessment after all 15 trials, with a total of 15. </p>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#afca706c89d869a1faf0ffaaa30686188">calculatorCanvas</a>, <a class="el" href="classCalculatorManager.html#a946558ab1075e1627e7e7f8609fbdbb6">pairedMode</a>, <a class="el" href="classCalculatorManager.html#a23dfe0837864caae18dd13ea872a3349">PairedPrompts</a>, <a class="el" href="classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74">ResetCounts()</a>, <a class="el" href="classCalculatorManager.html#a8c93b557d83502afc9cddfc2b3aa91bb">SetTotal()</a>, and <a class="el" href="classCalculatorManager.html#a2e4484bc607ceb304e02c92e7e454d31">summaryCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a371de4a02d02a63f4a0085cd669f5d58">calculatorCanvas</a>, <a class="el" href="classCalculatorManager.html#a4193cffe166edc7f5c3e8e0454925f83">pairedMode</a>, <a class="el" href="classCalculatorManager.html#a310a8a8ab829665cca5bf14aabf8ecde">PairedPrompts</a>, <a class="el" href="classCalculatorManager.html#ac85f8b0b24358afd8a8aa10187e52bd3">ResetCounts()</a>, <a class="el" href="classCalculatorManager.html#a3e580cefa217a9f833d9ee45ac215df8">SetTotal()</a>, and <a class="el" href="classCalculatorManager.html#aa7605fd7d7c897c44e12a1ca90e9611b">summaryCanvas</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">PairedChoiceTrial::RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">PairedChoiceTrial.RunTrial()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_aee6570655d7f33bf11ba68b0dc82fe83_cgraph.svg" width="578" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a5cc305284adda9115d2305c210545805_cgraph.svg" width="736" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_aee6570655d7f33bf11ba68b0dc82fe83_icgraph.svg" width="554" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a5cc305284adda9115d2305c210545805_icgraph.svg" width="978" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="afe79b62e29d003e997380dc6bbd23cd7" name="afe79b62e29d003e997380dc6bbd23cd7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afe79b62e29d003e997380dc6bbd23cd7">&#9670;&#160;</a></span>Calculate()</h2>
+<a id="a940de53dbd2652ab384bffe2f7b1d8d0" name="a940de53dbd2652ab384bffe2f7b1d8d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a940de53dbd2652ab384bffe2f7b1d8d0">&#9670;&#160;</a></span>Calculate()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::Calculate </td>
+          <td class="memname">void CalculatorManager.Calculate </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -550,51 +604,59 @@ Here is the caller graph for this function:</div>
 <p>Calculate/Submit handler. </p>
 <p>Scores the paired choice counts after 15 trials; otherwise computes free operant percentages and shows the ranking screen. </p>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#a436cdfdddb6bab4020f6e8dde4cc635c">calcProbs</a>, <a class="el" href="classCalculatorManager.html#afca706c89d869a1faf0ffaaa30686188">calculatorCanvas</a>, <a class="el" href="classModeManager.html#aa23dd6a90e08990084c97718fcb0c208">ModeManager::instance</a>, <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">ModeManager::isGuided</a>, <a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a>, <a class="el" href="classCalculatorManager.html#ad59c373bc4b796753b4cc21c56419590">observationCanvas</a>, <a class="el" href="classCalculatorManager.html#afd562e935a071d270e7d4d730642451d">observer</a>, <a class="el" href="classCalculatorManager.html#a946558ab1075e1627e7e7f8609fbdbb6">pairedMode</a>, <a class="el" href="classCalculatorManager.html#a23dfe0837864caae18dd13ea872a3349">PairedPrompts</a>, <a class="el" href="classObservationManager.html#a0ea50f5ae0f47c4e2757fd7b9ab510ff">ObservationManager::printResults()</a>, <a class="el" href="classCalculatorManager.html#ab87be359003f0aa6805dab8b0f200136">rankingCountinueButton</a>, <a class="el" href="classSimulationManager.html#af5719f1713dc92bb1986ca913cb8a5f5">SimulationManager::rankingTutorial</a>, <a class="el" href="classPairedChoiceTrial.html#a01ed95a98ef42884959ca2c0d8361dfd">PairedChoiceTrial::records</a>, <a class="el" href="classCalculatorManager.html#a270f3ede80f9a517fe454b24002c7516">simulationManager</a>, <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>, <a class="el" href="classSimulationManager.html#adae4c21c2d76479b0cd8a9ad726a1a95">SimulationManager::totalCycles</a>, <a class="el" href="classCalculatorManager.html#ae99862d943461e9ab6a6732906cfa249">totalSamples</a>, <a class="el" href="classCalculatorManager.html#a85d422189fe89a66909c8a404a66e1c9">toyCounts</a>, and <a class="el" href="classCalculatorManager.html#a92ffc93712b27d5306fccdc6453a7755">trial</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#addc9106916218c75a14502309b178f41">calcProbs</a>, <a class="el" href="classCalculatorManager.html#a371de4a02d02a63f4a0085cd669f5d58">calculatorCanvas</a>, <a class="el" href="classModeManager.html#a2b658b7b367bfb1e1b784edba3692512">ModeManager.instance</a>, <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">ModeManager.isGuided</a>, <a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a>, <a class="el" href="classCalculatorManager.html#a876e18e43ad81d6af98df3609ac8954d">observationCanvas</a>, <a class="el" href="classCalculatorManager.html#ab660687be8310b33b61bad2a2f9f2602">observer</a>, <a class="el" href="classCalculatorManager.html#a4193cffe166edc7f5c3e8e0454925f83">pairedMode</a>, <a class="el" href="classCalculatorManager.html#a310a8a8ab829665cca5bf14aabf8ecde">PairedPrompts</a>, <a class="el" href="classObservationManager.html#a21456a9dcfb430484592c437dea46841">ObservationManager.printResults()</a>, <a class="el" href="classSimulationManager.html#a997925c8799e31db9f1104c49172ad77">SimulationManager.rankingTutorial</a>, <a class="el" href="classPairedChoiceTrial.html#a7a9b251916e90e0fcf135f4f3e6a6e5f">PairedChoiceTrial.records</a>, <a class="el" href="classCalculatorManager.html#affbc2b06a040457ee83511c2e204326c">simulationManager</a>, <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired()</a>, <a class="el" href="classSimulationManager.html#aa7c533717f1b097fecf59aa372b9232e">SimulationManager.totalCycles</a>, <a class="el" href="classCalculatorManager.html#aa9790c554a8fddde977c2d52ebba6a11">totalSamples</a>, <a class="el" href="classCalculatorManager.html#a8ff8207a7ecb0e4da8353c6467f1c50c">toyCounts</a>, and <a class="el" href="classCalculatorManager.html#ad26faccd765e8942bdcc9c852cbf150f">trial</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_afe79b62e29d003e997380dc6bbd23cd7_cgraph.svg" width="371" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_a940de53dbd2652ab384bffe2f7b1d8d0_cgraph.svg" width="463" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ae8ef66cd6ebee05f5900009539a940f1" name="ae8ef66cd6ebee05f5900009539a940f1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae8ef66cd6ebee05f5900009539a940f1">&#9670;&#160;</a></span>SubmitPaired()</h2>
+<a id="ab4087124a204080f7500a25f0cdd17e5" name="ab4087124a204080f7500a25f0cdd17e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4087124a204080f7500a25f0cdd17e5">&#9670;&#160;</a></span>SubmitPaired()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::SubmitPaired </td>
+          <td class="memname">void CalculatorManager.SubmitPaired </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Compares the user's six counts with how often the child actually chose each item, then shows COUNTS MATCH or COUNTS DO NOT MATCH plus the correct, wrong and no-choice click totals. </p>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#afca706c89d869a1faf0ffaaa30686188">calculatorCanvas</a>, <a class="el" href="classPairedChoiceRecord.html#acdfacaa90799ba9de8ace5c02343d9c3">PairedChoiceRecord::correctItem</a>, <a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a>, <a class="el" href="classCalculatorManager.html#a23dfe0837864caae18dd13ea872a3349">PairedPrompts</a>, <a class="el" href="classPairedChoiceTrial.html#a01ed95a98ef42884959ca2c0d8361dfd">PairedChoiceTrial::records</a>, <a class="el" href="classCalculatorManager.html#a2e4484bc607ceb304e02c92e7e454d31">summaryCanvas</a>, <a class="el" href="classCalculatorManager.html#af29efe3f64045b918f5a63ef7fc18bc0">summaryText</a>, <a class="el" href="classCalculatorManager.html#a85d422189fe89a66909c8a404a66e1c9">toyCounts</a>, <a class="el" href="classCalculatorManager.html#a92ffc93712b27d5306fccdc6453a7755">trial</a>, and <a class="el" href="classPairedChoiceRecord.html#a868bb38b84e2adbb4b8771037c262ce2">PairedChoiceRecord::userItem</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a371de4a02d02a63f4a0085cd669f5d58">calculatorCanvas</a>, <a class="el" href="classPairedChoiceRecord.html#a48186c3d4eeb86e61d1dbedd8f952894">PairedChoiceRecord.correctItem</a>, <a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a>, <a class="el" href="classCalculatorManager.html#a310a8a8ab829665cca5bf14aabf8ecde">PairedPrompts</a>, <a class="el" href="classPairedChoiceTrial.html#a7a9b251916e90e0fcf135f4f3e6a6e5f">PairedChoiceTrial.records</a>, <a class="el" href="classCalculatorManager.html#aa7605fd7d7c897c44e12a1ca90e9611b">summaryCanvas</a>, <a class="el" href="classCalculatorManager.html#a8ff8207a7ecb0e4da8353c6467f1c50c">toyCounts</a>, <a class="el" href="classCalculatorManager.html#ad26faccd765e8942bdcc9c852cbf150f">trial</a>, and <a class="el" href="classPairedChoiceRecord.html#a8aec5ed58815694087cbc4a6f0194ff1">PairedChoiceRecord.userItem</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_ae8ef66cd6ebee05f5900009539a940f1_icgraph.svg" width="366" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classCalculatorManager_ab4087124a204080f7500a25f0cdd17e5_icgraph.svg" width="463" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ab968ce04dc6367988930056875d1fbb1" name="ab968ce04dc6367988930056875d1fbb1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab968ce04dc6367988930056875d1fbb1">&#9670;&#160;</a></span>ReturnToCounters()</h2>
+<a id="ac800a99c3b063ef16255d5ffc49761c4" name="ac800a99c3b063ef16255d5ffc49761c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac800a99c3b063ef16255d5ffc49761c4">&#9670;&#160;</a></span>ReturnToCounters()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void CalculatorManager::ReturnToCounters </td>
+          <td class="memname">void CalculatorManager.ReturnToCounters </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -604,13 +666,13 @@ Here is the caller graph for this function:</div>
 
 <p>Back button on the summary screen: returns to the counters. </p>
 
-<p class="reference">References <a class="el" href="classCalculatorManager.html#afca706c89d869a1faf0ffaaa30686188">calculatorCanvas</a>, and <a class="el" href="classCalculatorManager.html#a2e4484bc607ceb304e02c92e7e454d31">summaryCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#a371de4a02d02a63f4a0085cd669f5d58">calculatorCanvas</a>, and <a class="el" href="classCalculatorManager.html#aa7605fd7d7c897c44e12a1ca90e9611b">summaryCanvas</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a0523a117ed6aad8767932bd9a8683653" name="a0523a117ed6aad8767932bd9a8683653"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0523a117ed6aad8767932bd9a8683653">&#9670;&#160;</a></span>ItemCount</h2>
+<a id="a96789d2335b6fcce90a3e7bf132d33ed" name="a96789d2335b6fcce90a3e7bf132d33ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96789d2335b6fcce90a3e7bf132d33ed">&#9670;&#160;</a></span>ItemCount</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -619,7 +681,297 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const int CalculatorManager::ItemCount = 6</td>
+          <td class="memname">const int CalculatorManager.ItemCount = 6</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, <a class="el" href="classCalculatorManager.html#ac85f8b0b24358afd8a8aa10187e52bd3">ResetCounts()</a>, and <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired()</a>.</p>
+
+</div>
+</div>
+<a id="a310a8a8ab829665cca5bf14aabf8ecde" name="a310a8a8ab829665cca5bf14aabf8ecde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a310a8a8ab829665cca5bf14aabf8ecde">&#9670;&#160;</a></span>PairedPrompts</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int CalculatorManager.PairedPrompts = 15</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, <a class="el" href="classCalculatorManager.html#a3fe3a327c9e0bb0df9511b0b66537b26">CountLimit()</a>, <a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">EnablePairedCounting()</a>, and <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired()</a>.</p>
+
+</div>
+</div>
+<a id="a367d055fc1dcff799697f85baac67490" name="a367d055fc1dcff799697f85baac67490"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a367d055fc1dcff799697f85baac67490">&#9670;&#160;</a></span>OldCountLimit</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int CalculatorManager.OldCountLimit = 30</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a3fe3a327c9e0bb0df9511b0b66537b26">CountLimit()</a>.</p>
+
+</div>
+</div>
+<a id="a5efcd6704e834fab6026e7c392dfb719" name="a5efcd6704e834fab6026e7c392dfb719"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5efcd6704e834fab6026e7c392dfb719">&#9670;&#160;</a></span>timeBlocks</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt;<a class="el" href="classTimeBlock.html">TimeBlock</a>&gt; CalculatorManager.timeBlocks = new List&lt;<a class="el" href="classTimeBlock.html">TimeBlock</a>&gt;()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a3cd9bbee64d09c10b2b15d929f08dce8">SelectToy()</a>.</p>
+
+</div>
+</div>
+<a id="aa78b72c260fb7634d43cdead5b24cb9e" name="aa78b72c260fb7634d43cdead5b24cb9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa78b72c260fb7634d43cdead5b24cb9e">&#9670;&#160;</a></span>countText</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt;TMP_Text&gt; CalculatorManager.countText</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b">SetCount()</a>.</p>
+
+</div>
+</div>
+<a id="a25a6de5bf59b664c8f21a7125cb52e06" name="a25a6de5bf59b664c8f21a7125cb52e06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25a6de5bf59b664c8f21a7125cb52e06">&#9670;&#160;</a></span>totalsText</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">List&lt;TMP_Text&gt; CalculatorManager.totalsText</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a3e580cefa217a9f833d9ee45ac215df8">SetTotal()</a>.</p>
+
+</div>
+</div>
+<a id="a876e18e43ad81d6af98df3609ac8954d" name="a876e18e43ad81d6af98df3609ac8954d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a876e18e43ad81d6af98df3609ac8954d">&#9670;&#160;</a></span>observationCanvas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Canvas CalculatorManager.observationCanvas</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>.</p>
+
+</div>
+</div>
+<a id="a371de4a02d02a63f4a0085cd669f5d58" name="a371de4a02d02a63f4a0085cd669f5d58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a371de4a02d02a63f4a0085cd669f5d58">&#9670;&#160;</a></span>calculatorCanvas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Canvas CalculatorManager.calculatorCanvas</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, <a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">EnableCalculator()</a>, <a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">EnablePairedCounting()</a>, <a class="el" href="classCalculatorManager.html#ac800a99c3b063ef16255d5ffc49761c4">ReturnToCounters()</a>, and <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired()</a>.</p>
+
+</div>
+</div>
+<a id="ab660687be8310b33b61bad2a2f9f2602" name="ab660687be8310b33b61bad2a2f9f2602"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab660687be8310b33b61bad2a2f9f2602">&#9670;&#160;</a></span>observer</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classObservationManager.html">ObservationManager</a> CalculatorManager.observer</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>.</p>
+
+</div>
+</div>
+<a id="affbc2b06a040457ee83511c2e204326c" name="affbc2b06a040457ee83511c2e204326c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affbc2b06a040457ee83511c2e204326c">&#9670;&#160;</a></span>simulationManager</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSimulationManager.html">SimulationManager</a> CalculatorManager.simulationManager</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, and <a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">EnableCalculator()</a>.</p>
+
+</div>
+</div>
+<a id="ace452babe7778834047bb0bb8927ad8e" name="ace452babe7778834047bb0bb8927ad8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace452babe7778834047bb0bb8927ad8e">&#9670;&#160;</a></span>feedbackSource</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AudioSource CalculatorManager.feedbackSource</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#af1aac550f8c5aaf7741c439e88537b13">DecrementCount()</a>, and <a class="el" href="classCalculatorManager.html#aa9f3be8bee361bb5cbfd42713d409a7c">IncrementCount()</a>.</p>
+
+</div>
+</div>
+<a id="a7e1cd4e1939498c8f78549186e4414cb" name="a7e1cd4e1939498c8f78549186e4414cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e1cd4e1939498c8f78549186e4414cb">&#9670;&#160;</a></span>calculateButton</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Button CalculatorManager.calculateButton</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a88d39e10fc29f57e7728b8de280217de" name="a88d39e10fc29f57e7728b8de280217de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88d39e10fc29f57e7728b8de280217de">&#9670;&#160;</a></span>rankingCountinueButton</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Button CalculatorManager.rankingCountinueButton</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad26faccd765e8942bdcc9c852cbf150f" name="ad26faccd765e8942bdcc9c852cbf150f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad26faccd765e8942bdcc9c852cbf150f">&#9670;&#160;</a></span>trial</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a> CalculatorManager.trial</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, and <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired()</a>.</p>
+
+</div>
+</div>
+<a id="aa7605fd7d7c897c44e12a1ca90e9611b" name="aa7605fd7d7c897c44e12a1ca90e9611b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7605fd7d7c897c44e12a1ca90e9611b">&#9670;&#160;</a></span>summaryCanvas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Canvas CalculatorManager.summaryCanvas</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">EnablePairedCounting()</a>, <a class="el" href="classCalculatorManager.html#ac800a99c3b063ef16255d5ffc49761c4">ReturnToCounters()</a>, and <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired()</a>.</p>
+
+</div>
+</div>
+<a id="a5d2eb05da16ad3f09d7b33da79f2cb2a" name="a5d2eb05da16ad3f09d7b33da79f2cb2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d2eb05da16ad3f09d7b33da79f2cb2a">&#9670;&#160;</a></span>summaryText</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TMP_Text CalculatorManager.summaryText</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="addc9106916218c75a14502309b178f41" name="addc9106916218c75a14502309b178f41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addc9106916218c75a14502309b178f41">&#9670;&#160;</a></span>calcProbs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float [] CalculatorManager.calcProbs = new float[<a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a>]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, <a class="el" href="classSimulationManager.html#a578893bf017b67aa2d6df1aec40e6abf">SimulationManager.ConfirmReinforcer()</a>, <a class="el" href="classSimulationManager.html#aa6b6948028249c51e6c09fd3949e0d7f">SimulationManager.Continue()</a>, and <a class="el" href="classObservationManager.html#a21456a9dcfb430484592c437dea46841">ObservationManager.printResults()</a>.</p>
+
+</div>
+</div>
+<a id="a2513aab289a438627790dc51198790f7" name="a2513aab289a438627790dc51198790f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2513aab289a438627790dc51198790f7">&#9670;&#160;</a></span>blockIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int CalculatorManager.blockIndex = 0</td>
         </tr>
       </table>
   </td>
@@ -629,12 +981,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, <a class="el" href="classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74">ResetCounts()</a>, and <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#aeec969fbdae574e0c53205601b077a1d">IncreseBlockIndex()</a>, and <a class="el" href="classCalculatorManager.html#a3cd9bbee64d09c10b2b15d929f08dce8">SelectToy()</a>.</p>
 
 </div>
 </div>
-<a id="a23dfe0837864caae18dd13ea872a3349" name="a23dfe0837864caae18dd13ea872a3349"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a23dfe0837864caae18dd13ea872a3349">&#9670;&#160;</a></span>PairedPrompts</h2>
+<a id="a8ff8207a7ecb0e4da8353c6467f1c50c" name="a8ff8207a7ecb0e4da8353c6467f1c50c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ff8207a7ecb0e4da8353c6467f1c50c">&#9670;&#160;</a></span>toyCounts</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -643,7 +995,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const int CalculatorManager::PairedPrompts = 15</td>
+          <td class="memname">int [] CalculatorManager.toyCounts = new int[<a class="el" href="classCalculatorManager.html#a96789d2335b6fcce90a3e7bf132d33ed">ItemCount</a>]</td>
         </tr>
       </table>
   </td>
@@ -653,12 +1005,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, <a class="el" href="classCalculatorManager.html#ac7158b8b0b635f4f0e11a9a02332a397">CountLimit()</a>, <a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">EnablePairedCounting()</a>, and <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, <a class="el" href="classCalculatorManager.html#af1aac550f8c5aaf7741c439e88537b13">DecrementCount()</a>, <a class="el" href="classCalculatorManager.html#aa9f3be8bee361bb5cbfd42713d409a7c">IncrementCount()</a>, <a class="el" href="classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b">SetCount()</a>, and <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">SubmitPaired()</a>.</p>
 
 </div>
 </div>
-<a id="af93c35182911725d265503a77b5439e2" name="af93c35182911725d265503a77b5439e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af93c35182911725d265503a77b5439e2">&#9670;&#160;</a></span>OldCountLimit</h2>
+<a id="aa9790c554a8fddde977c2d52ebba6a11" name="aa9790c554a8fddde977c2d52ebba6a11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9790c554a8fddde977c2d52ebba6a11">&#9670;&#160;</a></span>totalSamples</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -667,7 +1019,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const int CalculatorManager::OldCountLimit = 30</td>
+          <td class="memname">int CalculatorManager.totalSamples = 1</td>
         </tr>
       </table>
   </td>
@@ -677,295 +1029,31 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#ac7158b8b0b635f4f0e11a9a02332a397">CountLimit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, and <a class="el" href="classCalculatorManager.html#a3e580cefa217a9f833d9ee45ac215df8">SetTotal()</a>.</p>
 
 </div>
 </div>
-<a id="addeb41d189510c01ff9e84ddd23e5cf2" name="addeb41d189510c01ff9e84ddd23e5cf2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#addeb41d189510c01ff9e84ddd23e5cf2">&#9670;&#160;</a></span>timeBlocks</h2>
+<a id="a4193cffe166edc7f5c3e8e0454925f83" name="a4193cffe166edc7f5c3e8e0454925f83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4193cffe166edc7f5c3e8e0454925f83">&#9670;&#160;</a></span>pairedMode</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;<a class="el" href="classTimeBlock.html">TimeBlock</a>&gt; CalculatorManager::timeBlocks = new List&lt;<a class="el" href="classTimeBlock.html">TimeBlock</a>&gt;()</td>
+          <td class="memname">bool CalculatorManager.pairedMode = false</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#aad8823138b6b44cd641e39df0391a24f">SelectToy()</a>.</p>
-
-</div>
-</div>
-<a id="a5f23e4d4f00860d66a752d29b29c0690" name="a5f23e4d4f00860d66a752d29b29c0690"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5f23e4d4f00860d66a752d29b29c0690">&#9670;&#160;</a></span>countText</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">List&lt;TMP_Text&gt; CalculatorManager::countText</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22">SetCount()</a>.</p>
-
-</div>
-</div>
-<a id="a5b84e60d27ed92e0597eb9b5945c8a50" name="a5b84e60d27ed92e0597eb9b5945c8a50"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5b84e60d27ed92e0597eb9b5945c8a50">&#9670;&#160;</a></span>totalsText</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">List&lt;TMP_Text&gt; CalculatorManager::totalsText</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a8c93b557d83502afc9cddfc2b3aa91bb">SetTotal()</a>.</p>
-
-</div>
-</div>
-<a id="ad59c373bc4b796753b4cc21c56419590" name="ad59c373bc4b796753b4cc21c56419590"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad59c373bc4b796753b4cc21c56419590">&#9670;&#160;</a></span>observationCanvas</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Canvas CalculatorManager::observationCanvas</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>.</p>
-
-</div>
-</div>
-<a id="afca706c89d869a1faf0ffaaa30686188" name="afca706c89d869a1faf0ffaaa30686188"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afca706c89d869a1faf0ffaaa30686188">&#9670;&#160;</a></span>calculatorCanvas</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Canvas CalculatorManager::calculatorCanvas</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">EnableCalculator()</a>, <a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">EnablePairedCounting()</a>, <a class="el" href="classCalculatorManager.html#ab968ce04dc6367988930056875d1fbb1">ReturnToCounters()</a>, and <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>.</p>
-
-</div>
-</div>
-<a id="afd562e935a071d270e7d4d730642451d" name="afd562e935a071d270e7d4d730642451d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afd562e935a071d270e7d4d730642451d">&#9670;&#160;</a></span>observer</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classObservationManager.html">ObservationManager</a> CalculatorManager::observer</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>.</p>
-
-</div>
-</div>
-<a id="a270f3ede80f9a517fe454b24002c7516" name="a270f3ede80f9a517fe454b24002c7516"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a270f3ede80f9a517fe454b24002c7516">&#9670;&#160;</a></span>simulationManager</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classSimulationManager.html">SimulationManager</a> CalculatorManager::simulationManager</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, and <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">EnableCalculator()</a>.</p>
-
-</div>
-</div>
-<a id="a61bcd65efff3224c021c719a64e9a99c" name="a61bcd65efff3224c021c719a64e9a99c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61bcd65efff3224c021c719a64e9a99c">&#9670;&#160;</a></span>feedbackSource</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">AudioSource CalculatorManager::feedbackSource</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a5aece63f9220d28c844b6812181078f2">DecrementCount()</a>, and <a class="el" href="classCalculatorManager.html#afa384eec717776efcd592a3159f60fbd">IncrementCount()</a>.</p>
-
-</div>
-</div>
-<a id="a1a1904631a673ec1688d03ae289a47f0" name="a1a1904631a673ec1688d03ae289a47f0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1a1904631a673ec1688d03ae289a47f0">&#9670;&#160;</a></span>calculateButton</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Button CalculatorManager::calculateButton</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">EnableCalculator()</a>.</p>
-
-</div>
-</div>
-<a id="ab87be359003f0aa6805dab8b0f200136" name="ab87be359003f0aa6805dab8b0f200136"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab87be359003f0aa6805dab8b0f200136">&#9670;&#160;</a></span>rankingCountinueButton</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Button CalculatorManager::rankingCountinueButton</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>.</p>
-
-</div>
-</div>
-<a id="a92ffc93712b27d5306fccdc6453a7755" name="a92ffc93712b27d5306fccdc6453a7755"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a92ffc93712b27d5306fccdc6453a7755">&#9670;&#160;</a></span>trial</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classPairedChoiceTrial.html">PairedChoiceTrial</a> CalculatorManager::trial</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, and <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>.</p>
-
-</div>
-</div>
-<a id="a2e4484bc607ceb304e02c92e7e454d31" name="a2e4484bc607ceb304e02c92e7e454d31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2e4484bc607ceb304e02c92e7e454d31">&#9670;&#160;</a></span>summaryCanvas</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Canvas CalculatorManager::summaryCanvas</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">EnablePairedCounting()</a>, <a class="el" href="classCalculatorManager.html#ab968ce04dc6367988930056875d1fbb1">ReturnToCounters()</a>, and <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>.</p>
-
-</div>
-</div>
-<a id="af29efe3f64045b918f5a63ef7fc18bc0" name="af29efe3f64045b918f5a63ef7fc18bc0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af29efe3f64045b918f5a63ef7fc18bc0">&#9670;&#160;</a></span>summaryText</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">TMP_Text CalculatorManager::summaryText</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>.</p>
-
-</div>
-</div>
-<a id="a436cdfdddb6bab4020f6e8dde4cc635c" name="a436cdfdddb6bab4020f6e8dde4cc635c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a436cdfdddb6bab4020f6e8dde4cc635c">&#9670;&#160;</a></span>calcProbs</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float [] CalculatorManager::calcProbs = new float[<a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a>]</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, <a class="el" href="classSimulationManager.html#ad1ff7b1858ce3fa2367bd1bbbb301b25">SimulationManager::ConfirmReinforcer()</a>, and <a class="el" href="classSimulationManager.html#a0035952add6f51b013ee43dcb02fdf49">SimulationManager::Continue()</a>.</p>
-
-</div>
-</div>
-<a id="a1547f0a13263fc681bfed11869530b2d" name="a1547f0a13263fc681bfed11869530b2d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1547f0a13263fc681bfed11869530b2d">&#9670;&#160;</a></span>blockIndex</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int CalculatorManager::blockIndex = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#adb2d07dfb0c62f3ab1464210d673766f">IncreseBlockIndex()</a>, and <a class="el" href="classCalculatorManager.html#aad8823138b6b44cd641e39df0391a24f">SelectToy()</a>.</p>
-
-</div>
-</div>
-<a id="a85d422189fe89a66909c8a404a66e1c9" name="a85d422189fe89a66909c8a404a66e1c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85d422189fe89a66909c8a404a66e1c9">&#9670;&#160;</a></span>toyCounts</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int [] CalculatorManager::toyCounts = new int[<a class="el" href="classCalculatorManager.html#a0523a117ed6aad8767932bd9a8683653">ItemCount</a>]</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, <a class="el" href="classCalculatorManager.html#a5aece63f9220d28c844b6812181078f2">DecrementCount()</a>, <a class="el" href="classCalculatorManager.html#afa384eec717776efcd592a3159f60fbd">IncrementCount()</a>, <a class="el" href="classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22">SetCount()</a>, and <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">SubmitPaired()</a>.</p>
-
-</div>
-</div>
-<a id="ae99862d943461e9ab6a6732906cfa249" name="ae99862d943461e9ab6a6732906cfa249"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae99862d943461e9ab6a6732906cfa249">&#9670;&#160;</a></span>totalSamples</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int CalculatorManager::totalSamples = 1</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, and <a class="el" href="classCalculatorManager.html#a8c93b557d83502afc9cddfc2b3aa91bb">SetTotal()</a>.</p>
-
-</div>
-</div>
-<a id="a946558ab1075e1627e7e7f8609fbdbb6" name="a946558ab1075e1627e7e7f8609fbdbb6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a946558ab1075e1627e7e7f8609fbdbb6">&#9670;&#160;</a></span>pairedMode</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool CalculatorManager::pairedMode = false</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">Calculate()</a>, <a class="el" href="classCalculatorManager.html#ac7158b8b0b635f4f0e11a9a02332a397">CountLimit()</a>, <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">EnableCalculator()</a>, and <a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">EnablePairedCounting()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">Calculate()</a>, <a class="el" href="classCalculatorManager.html#a3fe3a327c9e0bb0df9511b0b66537b26">CountLimit()</a>, <a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">EnableCalculator()</a>, and <a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">EnablePairedCounting()</a>.</p>
 
 </div>
 </div>

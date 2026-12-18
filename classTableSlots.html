@@ -94,6 +94,8 @@ $(document).ready(function(){initNavTree('classTableSlots.html',''); initResizab
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classTableSlots-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">TableSlots Class Reference</div></div>
 </div><!--header-->
@@ -109,7 +111,7 @@ Inheritance diagram for TableSlots:</div>
 <div class="dynheader">
 Collaboration diagram for TableSlots:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots__coll__graph.svg" width="280" height="124"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots__coll__graph.svg" width="278" height="124"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -120,78 +122,95 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:accf77f01ff45f78dd91a1d2fd441c209" id="r_accf77f01ff45f78dd91a1d2fd441c209"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#accf77f01ff45f78dd91a1d2fd441c209">Awake</a> ()</td></tr>
-<tr class="memdesc:accf77f01ff45f78dd91a1d2fd441c209"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subscribes to every slot socket's select enter and exit events.  <br /></td></tr>
-<tr class="separator:accf77f01ff45f78dd91a1d2fd441c209"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad0b73b85502dee2002eb4b132aa5ac37" id="r_ad0b73b85502dee2002eb4b132aa5ac37"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#ad0b73b85502dee2002eb4b132aa5ac37">OnToyEntered</a> (int index, GameObject toy)</td></tr>
-<tr class="memdesc:ad0b73b85502dee2002eb4b132aa5ac37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records a toy in a slot and gives it that slot's item number.  <br /></td></tr>
-<tr class="separator:ad0b73b85502dee2002eb4b132aa5ac37"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a61e8d43a6d45007d8aa056229a746941" id="r_a61e8d43a6d45007d8aa056229a746941"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a61e8d43a6d45007d8aa056229a746941">OnToyExited</a> (int index, GameObject toy)</td></tr>
-<tr class="memdesc:a61e8d43a6d45007d8aa056229a746941"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears a slot when the recorded toy leaves it.  <br /></td></tr>
-<tr class="separator:a61e8d43a6d45007d8aa056229a746941"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a50ea0ad04a637be5d1d4ca21906ba3c6" id="r_a50ea0ad04a637be5d1d4ca21906ba3c6"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a50ea0ad04a637be5d1d4ca21906ba3c6">GetToy</a> (int slotNumber)</td></tr>
-<tr class="memdesc:a50ea0ad04a637be5d1d4ca21906ba3c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the toy in a slot.  <br /></td></tr>
-<tr class="separator:a50ea0ad04a637be5d1d4ca21906ba3c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2cbc47fe3635bb3fb2cf758cec98f899" id="r_a2cbc47fe3635bb3fb2cf758cec98f899"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a2cbc47fe3635bb3fb2cf758cec98f899">GetToyNumber</a> (GameObject toy)</td></tr>
-<tr class="memdesc:a2cbc47fe3635bb3fb2cf758cec98f899"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the slot number a toy sits in.  <br /></td></tr>
-<tr class="separator:a2cbc47fe3635bb3fb2cf758cec98f899"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab804a7fab9f7da7be94fd5791202fe94" id="r_ab804a7fab9f7da7be94fd5791202fe94"><td class="memItemLeft" align="right" valign="top">List&lt; GameObject &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#ab804a7fab9f7da7be94fd5791202fe94">GetAllInSlotOrder</a> ()</td></tr>
-<tr class="memdesc:ab804a7fab9f7da7be94fd5791202fe94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lists the toys in slot order.  <br /></td></tr>
-<tr class="separator:ab804a7fab9f7da7be94fd5791202fe94"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acd52184474648f01f81b508ff822e955" id="r_acd52184474648f01f81b508ff822e955"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#acd52184474648f01f81b508ff822e955">FilledCount</a> ()</td></tr>
-<tr class="memdesc:acd52184474648f01f81b508ff822e955"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counts the filled slots.  <br /></td></tr>
-<tr class="separator:acd52184474648f01f81b508ff822e955"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2726fdaba3ecd9a5c3299c6096809564" id="r_a2726fdaba3ecd9a5c3299c6096809564"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a2726fdaba3ecd9a5c3299c6096809564">IsFull</a> ()</td></tr>
-<tr class="memdesc:a2726fdaba3ecd9a5c3299c6096809564"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether all six slots hold a toy.  <br /></td></tr>
-<tr class="separator:a2726fdaba3ecd9a5c3299c6096809564"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47ac74a3e66d17401e3dc759d947385a" id="r_a47ac74a3e66d17401e3dc759d947385a"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a47ac74a3e66d17401e3dc759d947385a">ReturnRoutine</a> (int slotNumber, GameObject toy)</td></tr>
-<tr class="memdesc:a47ac74a3e66d17401e3dc759d947385a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves a toy back into its slot with physics frozen, then toggles the socket so it re-grabs the toy.  <br /></td></tr>
-<tr class="separator:a47ac74a3e66d17401e3dc759d947385a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab12b894c90c5f5a0ccecc0c195cfb9ae" id="r_ab12b894c90c5f5a0ccecc0c195cfb9ae"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#ab12b894c90c5f5a0ccecc0c195cfb9ae">GetToy</a> (int slotNumber)</td></tr>
+<tr class="memdesc:ab12b894c90c5f5a0ccecc0c195cfb9ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the toy in a slot.  <br /></td></tr>
+<tr class="separator:ab12b894c90c5f5a0ccecc0c195cfb9ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accdba28a60ee1ee1a6fb2342c8bb02f5" id="r_accdba28a60ee1ee1a6fb2342c8bb02f5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#accdba28a60ee1ee1a6fb2342c8bb02f5">GetToyNumber</a> (GameObject toy)</td></tr>
+<tr class="memdesc:accdba28a60ee1ee1a6fb2342c8bb02f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the slot number a toy sits in.  <br /></td></tr>
+<tr class="separator:accdba28a60ee1ee1a6fb2342c8bb02f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9f2a07946f13aaf318e14f6797bc985" id="r_aa9f2a07946f13aaf318e14f6797bc985"><td class="memItemLeft" align="right" valign="top">List&lt; GameObject &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#aa9f2a07946f13aaf318e14f6797bc985">GetAllInSlotOrder</a> ()</td></tr>
+<tr class="memdesc:aa9f2a07946f13aaf318e14f6797bc985"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lists the toys in slot order.  <br /></td></tr>
+<tr class="separator:aa9f2a07946f13aaf318e14f6797bc985"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e87e6f645e2d5d539964a57ba434fb7" id="r_a8e87e6f645e2d5d539964a57ba434fb7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7">FilledCount</a> ()</td></tr>
+<tr class="memdesc:a8e87e6f645e2d5d539964a57ba434fb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counts the filled slots.  <br /></td></tr>
+<tr class="separator:a8e87e6f645e2d5d539964a57ba434fb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a527a09bbc515ca959fccfcca82ccf3ab" id="r_a527a09bbc515ca959fccfcca82ccf3ab"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab">IsFull</a> ()</td></tr>
+<tr class="memdesc:a527a09bbc515ca959fccfcca82ccf3ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether all six slots hold a toy.  <br /></td></tr>
+<tr class="separator:a527a09bbc515ca959fccfcca82ccf3ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58f0064ff3b64de2a69dd7593b5693b6" id="r_a58f0064ff3b64de2a69dd7593b5693b6"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a58f0064ff3b64de2a69dd7593b5693b6">ReturnRoutine</a> (int slotNumber, GameObject toy)</td></tr>
+<tr class="memdesc:a58f0064ff3b64de2a69dd7593b5693b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves a toy back into its slot with physics frozen, then toggles the socket so it re-grabs the toy.  <br /></td></tr>
+<tr class="separator:a58f0064ff3b64de2a69dd7593b5693b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a3631fd6b324f1040f7535ac937af2d31" id="r_a3631fd6b324f1040f7535ac937af2d31"><td class="memItemLeft" align="right" valign="top">class <a class="el" href="classTableSlots_1_1Slot.html">TableSlots::Slot</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a3631fd6b324f1040f7535ac937af2d31">slots</a> [] = new <a class="el" href="classTableSlots_1_1Slot.html">Slot</a>[6]</td></tr>
-<tr class="separator:a3631fd6b324f1040f7535ac937af2d31"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a97cb3e559d41257867467685569ae9e4" id="r_a97cb3e559d41257867467685569ae9e4"><td class="memItemLeft" align="right" valign="top">GameObject[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a> = new GameObject[6]</td></tr>
-<tr class="separator:a97cb3e559d41257867467685569ae9e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f31992d1e349208dd924bd592ea3838" id="r_a5f31992d1e349208dd924bd592ea3838"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTableSlots_1_1Slot.html">Slot</a>[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a5f31992d1e349208dd924bd592ea3838">slots</a> = new <a class="el" href="classTableSlots_1_1Slot.html">Slot</a>[6]</td></tr>
+<tr class="separator:a5f31992d1e349208dd924bd592ea3838"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a0df62a4d1745a4802009d93c4654ce60" id="r_a0df62a4d1745a4802009d93c4654ce60"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a0df62a4d1745a4802009d93c4654ce60">Awake</a> ()</td></tr>
+<tr class="memdesc:a0df62a4d1745a4802009d93c4654ce60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subscribes to every slot socket's select enter and exit events.  <br /></td></tr>
+<tr class="separator:a0df62a4d1745a4802009d93c4654ce60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfc1ab5bd7fcdb9dd2ce14c9e4b9745d" id="r_adfc1ab5bd7fcdb9dd2ce14c9e4b9745d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#adfc1ab5bd7fcdb9dd2ce14c9e4b9745d">OnToyEntered</a> (int index, GameObject toy)</td></tr>
+<tr class="memdesc:adfc1ab5bd7fcdb9dd2ce14c9e4b9745d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records a toy in a slot and gives it that slot's item number.  <br /></td></tr>
+<tr class="separator:adfc1ab5bd7fcdb9dd2ce14c9e4b9745d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8832ac0816d0ef88f30da3eabf726567" id="r_a8832ac0816d0ef88f30da3eabf726567"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a8832ac0816d0ef88f30da3eabf726567">OnToyExited</a> (int index, GameObject toy)</td></tr>
+<tr class="memdesc:a8832ac0816d0ef88f30da3eabf726567"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears a slot when the recorded toy leaves it.  <br /></td></tr>
+<tr class="separator:a8832ac0816d0ef88f30da3eabf726567"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:a777d876c55446357541c73fc415f8da2" id="r_a777d876c55446357541c73fc415f8da2"><td class="memItemLeft" align="right" valign="top">GameObject[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a> = new GameObject[6]</td></tr>
+<tr class="separator:a777d876c55446357541c73fc415f8da2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Tracks which toy is in each of the six table slots and returns toys to their slots after each trial. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="accf77f01ff45f78dd91a1d2fd441c209" name="accf77f01ff45f78dd91a1d2fd441c209"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#accf77f01ff45f78dd91a1d2fd441c209">&#9670;&#160;</a></span>Awake()</h2>
+<a id="a0df62a4d1745a4802009d93c4654ce60" name="a0df62a4d1745a4802009d93c4654ce60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0df62a4d1745a4802009d93c4654ce60">&#9670;&#160;</a></span>Awake()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void TableSlots::Awake </td>
+          <td class="memname">void TableSlots.Awake </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Subscribes to every slot socket's select enter and exit events. </p>
 
-<p class="reference">References <a class="el" href="classTableSlots.html#ad0b73b85502dee2002eb4b132aa5ac37">OnToyEntered()</a>, <a class="el" href="classTableSlots.html#a61e8d43a6d45007d8aa056229a746941">OnToyExited()</a>, <a class="el" href="classTableSlots_1_1Slot.html#a94c5d8f3b95ab8849d7e5c2a2ff5bf0c">TableSlots::Slot::slotNumber</a>, <a class="el" href="classTableSlots.html#a3631fd6b324f1040f7535ac937af2d31">slots</a>, and <a class="el" href="classTableSlots_1_1Slot.html#ae49e996153285856f431bb9c0181e628">TableSlots::Slot::socket</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#adfc1ab5bd7fcdb9dd2ce14c9e4b9745d">OnToyEntered()</a>, <a class="el" href="classTableSlots.html#a8832ac0816d0ef88f30da3eabf726567">OnToyExited()</a>, <a class="el" href="classTableSlots.html#a5f31992d1e349208dd924bd592ea3838">slots</a>, and <a class="el" href="classTableSlots_1_1Slot.html#a8680397161f564015ffd05e9c50d289c">TableSlots.Slot.socket</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_accf77f01ff45f78dd91a1d2fd441c209_cgraph.svg" width="582" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a0df62a4d1745a4802009d93c4654ce60_cgraph.svg" width="570" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ad0b73b85502dee2002eb4b132aa5ac37" name="ad0b73b85502dee2002eb4b132aa5ac37"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad0b73b85502dee2002eb4b132aa5ac37">&#9670;&#160;</a></span>OnToyEntered()</h2>
+<a id="adfc1ab5bd7fcdb9dd2ce14c9e4b9745d" name="adfc1ab5bd7fcdb9dd2ce14c9e4b9745d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfc1ab5bd7fcdb9dd2ce14c9e4b9745d">&#9670;&#160;</a></span>OnToyEntered()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void TableSlots::OnToyEntered </td>
+          <td class="memname">void TableSlots.OnToyEntered </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>index</em>, </td>
@@ -208,6 +227,11 @@ Here is the call graph for this function:</div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Records a toy in a slot and gives it that slot's item number. </p>
@@ -219,30 +243,33 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classItemIdentity.html#aae68bda527799ce1a46ec44268a7fa02">ItemIdentity::itemNumber</a>, <a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classTableSlots.html#accf77f01ff45f78dd91a1d2fd441c209">Awake()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTableSlots.html#a0df62a4d1745a4802009d93c4654ce60">Awake()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_ad0b73b85502dee2002eb4b132aa5ac37_cgraph.svg" width="395" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_adfc1ab5bd7fcdb9dd2ce14c9e4b9745d_cgraph.svg" width="387" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_ad0b73b85502dee2002eb4b132aa5ac37_icgraph.svg" width="384" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_adfc1ab5bd7fcdb9dd2ce14c9e4b9745d_icgraph.svg" width="376" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a61e8d43a6d45007d8aa056229a746941" name="a61e8d43a6d45007d8aa056229a746941"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61e8d43a6d45007d8aa056229a746941">&#9670;&#160;</a></span>OnToyExited()</h2>
+<a id="a8832ac0816d0ef88f30da3eabf726567" name="a8832ac0816d0ef88f30da3eabf726567"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8832ac0816d0ef88f30da3eabf726567">&#9670;&#160;</a></span>OnToyExited()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void TableSlots::OnToyExited </td>
+          <td class="memname">void TableSlots.OnToyExited </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>index</em>, </td>
@@ -259,6 +286,11 @@ Here is the caller graph for this function:</div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Clears a slot when the recorded toy leaves it. </p>
@@ -270,30 +302,30 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classTableSlots.html#accf77f01ff45f78dd91a1d2fd441c209">Awake()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTableSlots.html#a0df62a4d1745a4802009d93c4654ce60">Awake()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a61e8d43a6d45007d8aa056229a746941_cgraph.svg" width="386" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a8832ac0816d0ef88f30da3eabf726567_cgraph.svg" width="378" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a61e8d43a6d45007d8aa056229a746941_icgraph.svg" width="375" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a8832ac0816d0ef88f30da3eabf726567_icgraph.svg" width="367" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a50ea0ad04a637be5d1d4ca21906ba3c6" name="a50ea0ad04a637be5d1d4ca21906ba3c6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50ea0ad04a637be5d1d4ca21906ba3c6">&#9670;&#160;</a></span>GetToy()</h2>
+<a id="ab12b894c90c5f5a0ccecc0c195cfb9ae" name="ab12b894c90c5f5a0ccecc0c195cfb9ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab12b894c90c5f5a0ccecc0c195cfb9ae">&#9670;&#160;</a></span>GetToy()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject TableSlots::GetToy </td>
+          <td class="memname">GameObject TableSlots.GetToy </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>slotNumber</em></td><td>)</td>
@@ -311,25 +343,25 @@ Here is the caller graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The toy, or null if the slot is empty.</dd></dl>
 
-<p class="reference">References <a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">PairedChoiceManager::ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a769cc8bfaa7577e6b8850897bc64059b">PairedChoiceManager.CheckNumbering()</a>, and <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">PairedChoiceManager.ResetRoutine()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a50ea0ad04a637be5d1d4ca21906ba3c6_icgraph.svg" width="363" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_ab12b894c90c5f5a0ccecc0c195cfb9ae_icgraph.svg" width="902" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a2cbc47fe3635bb3fb2cf758cec98f899" name="a2cbc47fe3635bb3fb2cf758cec98f899"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2cbc47fe3635bb3fb2cf758cec98f899">&#9670;&#160;</a></span>GetToyNumber()</h2>
+<a id="accdba28a60ee1ee1a6fb2342c8bb02f5" name="accdba28a60ee1ee1a6fb2342c8bb02f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accdba28a60ee1ee1a6fb2342c8bb02f5">&#9670;&#160;</a></span>GetToyNumber()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int TableSlots::GetToyNumber </td>
+          <td class="memname">int TableSlots.GetToyNumber </td>
           <td>(</td>
           <td class="paramtype">GameObject&#160;</td>
           <td class="paramname"><em>toy</em></td><td>)</td>
@@ -347,18 +379,18 @@ Here is the caller graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classTableSlots_1_1Slot.html" title="One numbered slot and its XR socket.">Slot</a> number 1 to 6, or 0 if the toy is not in a slot.</dd></dl>
 
-<p class="reference">References <a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a>.</p>
 
 </div>
 </div>
-<a id="ab804a7fab9f7da7be94fd5791202fe94" name="ab804a7fab9f7da7be94fd5791202fe94"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab804a7fab9f7da7be94fd5791202fe94">&#9670;&#160;</a></span>GetAllInSlotOrder()</h2>
+<a id="aa9f2a07946f13aaf318e14f6797bc985" name="aa9f2a07946f13aaf318e14f6797bc985"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9f2a07946f13aaf318e14f6797bc985">&#9670;&#160;</a></span>GetAllInSlotOrder()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt; GameObject &gt; TableSlots::GetAllInSlotOrder </td>
+          <td class="memname">List&lt; GameObject &gt; TableSlots.GetAllInSlotOrder </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -369,25 +401,25 @@ Here is the caller graph for this function:</div>
 <p>Lists the toys in slot order. </p>
 <dl class="section return"><dt>Returns</dt><dd>Six entries; null entries are empty slots.</dd></dl>
 
-<p class="reference">References <a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classToySelectionManager.html#acb5b3446d007cf0a04dee6d7bf52d63c">ToySelectionManager::RefreshSelectedToys()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classToySelectionManager.html#a2fb773058ccfd047c810d4e94cd491ec">ToySelectionManager.RefreshSelectedToys()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_ab804a7fab9f7da7be94fd5791202fe94_icgraph.svg" width="398" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_aa9f2a07946f13aaf318e14f6797bc985_icgraph.svg" width="479" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="acd52184474648f01f81b508ff822e955" name="acd52184474648f01f81b508ff822e955"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd52184474648f01f81b508ff822e955">&#9670;&#160;</a></span>FilledCount()</h2>
+<a id="a8e87e6f645e2d5d539964a57ba434fb7" name="a8e87e6f645e2d5d539964a57ba434fb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e87e6f645e2d5d539964a57ba434fb7">&#9670;&#160;</a></span>FilledCount()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int TableSlots::FilledCount </td>
+          <td class="memname">int TableSlots.FilledCount </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -398,25 +430,25 @@ Here is the caller graph for this function:</div>
 <p>Counts the filled slots. </p>
 <dl class="section return"><dt>Returns</dt><dd>Number of slots holding a toy.</dd></dl>
 
-<p class="reference">References <a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classToySelectionManager.html#afdc82f44b749f7ebd3759d590d4ffd1e">ToySelectionManager::FinishSelection()</a>, <a class="el" href="classTableSlots.html#a2726fdaba3ecd9a5c3299c6096809564">IsFull()</a>, and <a class="el" href="classToySelectionManager.html#acb5b3446d007cf0a04dee6d7bf52d63c">ToySelectionManager::RefreshSelectedToys()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classToySelectionManager.html#aa6a7b7bda2d4fff708ba3ab5d76005f0">ToySelectionManager.FinishSelection()</a>, <a class="el" href="classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab">IsFull()</a>, <a class="el" href="classToySelectionManager.html#a2fb773058ccfd047c810d4e94cd491ec">ToySelectionManager.RefreshSelectedToys()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">PairedChoiceManager.StartNextPair()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_acd52184474648f01f81b508ff822e955_icgraph.svg" width="604" height="159"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a8e87e6f645e2d5d539964a57ba434fb7_icgraph.svg" width="951" height="236"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a2726fdaba3ecd9a5c3299c6096809564" name="a2726fdaba3ecd9a5c3299c6096809564"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2726fdaba3ecd9a5c3299c6096809564">&#9670;&#160;</a></span>IsFull()</h2>
+<a id="a527a09bbc515ca959fccfcca82ccf3ab" name="a527a09bbc515ca959fccfcca82ccf3ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a527a09bbc515ca959fccfcca82ccf3ab">&#9670;&#160;</a></span>IsFull()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool TableSlots::IsFull </td>
+          <td class="memname">bool TableSlots.IsFull </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -427,30 +459,30 @@ Here is the caller graph for this function:</div>
 <p>Checks whether all six slots hold a toy. </p>
 <dl class="section return"><dt>Returns</dt><dd>True when every slot is filled.</dd></dl>
 
-<p class="reference">References <a class="el" href="classTableSlots.html#acd52184474648f01f81b508ff822e955">FilledCount()</a>, and <a class="el" href="classTableSlots.html#a97cb3e559d41257867467685569ae9e4">toyInSlot</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7">FilledCount()</a>, and <a class="el" href="classTableSlots.html#a777d876c55446357541c73fc415f8da2">toyInSlot</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classToySelectionManager.html#afdc82f44b749f7ebd3759d590d4ffd1e">ToySelectionManager::FinishSelection()</a>, and <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">PairedChoiceManager::ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f">PairedChoiceManager.AutoStartWhenTableFull()</a>, <a class="el" href="classToySelectionManager.html#aa6a7b7bda2d4fff708ba3ab5d76005f0">ToySelectionManager.FinishSelection()</a>, and <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">PairedChoiceManager.ResetRoutine()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a2726fdaba3ecd9a5c3299c6096809564_cgraph.svg" width="359" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a527a09bbc515ca959fccfcca82ccf3ab_cgraph.svg" width="351" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a2726fdaba3ecd9a5c3299c6096809564_icgraph.svg" width="352" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a527a09bbc515ca959fccfcca82ccf3ab_icgraph.svg" width="887" height="179"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a47ac74a3e66d17401e3dc759d947385a" name="a47ac74a3e66d17401e3dc759d947385a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a47ac74a3e66d17401e3dc759d947385a">&#9670;&#160;</a></span>ReturnRoutine()</h2>
+<a id="a58f0064ff3b64de2a69dd7593b5693b6" name="a58f0064ff3b64de2a69dd7593b5693b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58f0064ff3b64de2a69dd7593b5693b6">&#9670;&#160;</a></span>ReturnRoutine()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator TableSlots::ReturnRoutine </td>
+          <td class="memname">IEnumerator TableSlots.ReturnRoutine </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>slotNumber</em>, </td>
@@ -479,52 +511,60 @@ Here is the caller graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">References <a class="el" href="classTableSlots_1_1Slot.html#a94c5d8f3b95ab8849d7e5c2a2ff5bf0c">TableSlots::Slot::slotNumber</a>, <a class="el" href="classTableSlots.html#a3631fd6b324f1040f7535ac937af2d31">slots</a>, <a class="el" href="classTableSlots_1_1Slot.html#ae49e996153285856f431bb9c0181e628">TableSlots::Slot::socket</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classTableSlots_1_1Slot.html#a2fdbb1e0703847d3c2a8dc58d06cc7c0">TableSlots.Slot.slotNumber</a>, <a class="el" href="classTableSlots.html#a5f31992d1e349208dd924bd592ea3838">slots</a>, <a class="el" href="classTableSlots_1_1Slot.html#a8680397161f564015ffd05e9c50d289c">TableSlots.Slot.socket</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">PairedChoiceManager::ResetItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">PairedChoiceManager.ResetItem()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a47ac74a3e66d17401e3dc759d947385a_cgraph.svg" width="398" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a58f0064ff3b64de2a69dd7593b5693b6_cgraph.svg" width="390" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a47ac74a3e66d17401e3dc759d947385a_icgraph.svg" width="622" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classTableSlots_a58f0064ff3b64de2a69dd7593b5693b6_icgraph.svg" width="987" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a3631fd6b324f1040f7535ac937af2d31" name="a3631fd6b324f1040f7535ac937af2d31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3631fd6b324f1040f7535ac937af2d31">&#9670;&#160;</a></span>slots</h2>
+<a id="a5f31992d1e349208dd924bd592ea3838" name="a5f31992d1e349208dd924bd592ea3838"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f31992d1e349208dd924bd592ea3838">&#9670;&#160;</a></span>slots</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">class <a class="el" href="classTableSlots_1_1Slot.html">TableSlots::Slot</a> TableSlots::slots[] = new <a class="el" href="classTableSlots_1_1Slot.html">Slot</a>[6]</td>
+          <td class="memname"><a class="el" href="classTableSlots_1_1Slot.html">Slot</a> [] TableSlots.slots = new <a class="el" href="classTableSlots_1_1Slot.html">Slot</a>[6]</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classTableSlots.html#accf77f01ff45f78dd91a1d2fd441c209">Awake()</a>, and <a class="el" href="classTableSlots.html#a47ac74a3e66d17401e3dc759d947385a">ReturnRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTableSlots.html#a0df62a4d1745a4802009d93c4654ce60">Awake()</a>, and <a class="el" href="classTableSlots.html#a58f0064ff3b64de2a69dd7593b5693b6">ReturnRoutine()</a>.</p>
 
 </div>
 </div>
-<a id="a97cb3e559d41257867467685569ae9e4" name="a97cb3e559d41257867467685569ae9e4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97cb3e559d41257867467685569ae9e4">&#9670;&#160;</a></span>toyInSlot</h2>
+<a id="a777d876c55446357541c73fc415f8da2" name="a777d876c55446357541c73fc415f8da2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a777d876c55446357541c73fc415f8da2">&#9670;&#160;</a></span>toyInSlot</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject [] TableSlots::toyInSlot = new GameObject[6]</td>
+          <td class="memname">GameObject [] TableSlots.toyInSlot = new GameObject[6]</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classTableSlots.html#acd52184474648f01f81b508ff822e955">FilledCount()</a>, <a class="el" href="classTableSlots.html#ab804a7fab9f7da7be94fd5791202fe94">GetAllInSlotOrder()</a>, <a class="el" href="classTableSlots.html#a50ea0ad04a637be5d1d4ca21906ba3c6">GetToy()</a>, <a class="el" href="classTableSlots.html#a2cbc47fe3635bb3fb2cf758cec98f899">GetToyNumber()</a>, <a class="el" href="classTableSlots.html#a2726fdaba3ecd9a5c3299c6096809564">IsFull()</a>, <a class="el" href="classTableSlots.html#ad0b73b85502dee2002eb4b132aa5ac37">OnToyEntered()</a>, and <a class="el" href="classTableSlots.html#a61e8d43a6d45007d8aa056229a746941">OnToyExited()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7">FilledCount()</a>, <a class="el" href="classTableSlots.html#aa9f2a07946f13aaf318e14f6797bc985">GetAllInSlotOrder()</a>, <a class="el" href="classTableSlots.html#ab12b894c90c5f5a0ccecc0c195cfb9ae">GetToy()</a>, <a class="el" href="classTableSlots.html#accdba28a60ee1ee1a6fb2342c8bb02f5">GetToyNumber()</a>, <a class="el" href="classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab">IsFull()</a>, <a class="el" href="classTableSlots.html#adfc1ab5bd7fcdb9dd2ce14c9e4b9745d">OnToyEntered()</a>, and <a class="el" href="classTableSlots.html#a8832ac0816d0ef88f30da3eabf726567">OnToyExited()</a>.</p>
 
 </div>
 </div>

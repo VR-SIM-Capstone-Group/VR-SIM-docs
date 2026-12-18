@@ -1,9 +1,0 @@
-<map id="SimulationManager::EndSimulation" name="SimulationManager::EndSimulation">
-<area shape="rect" id="Node000001" title="Stops the session, hides the props and opens the calculator." alt="" coords="416,37,573,77"/>
-<area shape="rect" id="Node000002" href="$classSimulationManager.html#a83ea6d2a012d7dc2ab5e657e8f26520f" title="Ends the session." alt="" coords="211,5,368,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="402,46,368,40,369,35,403,40"/>
-<area shape="rect" id="Node000003" href="$classSimulationManager.html#ae29fb1dd478bb2737e1a0cfdc9b422a4" title="Ends the session automatically if the user does not stop it in time." alt="" coords="211,69,368,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="403,74,369,80,368,74,402,69"/>
-<area shape="rect" id="Node000004" href="$classSimulationManager.html#aeb43acb2374c98b022c77afeef66d01d" title="Updates the clipboard timer while a session runs and logs every 10 seconds." alt="" coords="5,69,163,109"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="197,92,163,92,163,87,197,87"/>
-</map>

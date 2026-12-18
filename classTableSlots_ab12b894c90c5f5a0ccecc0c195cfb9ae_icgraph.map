@@ -1,0 +1,13 @@
+<map id="TableSlots.GetToy" name="TableSlots.GetToy">
+<area shape="rect" id="Node000001" title="Gets the toy in a slot." alt="" coords="759,45,896,70"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a769cc8bfaa7577e6b8850897bc64059b" title="Debug helper: logs which toy and item number each table slot holds." alt="" coords="504,5,711,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="745,48,711,43,711,38,745,43"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="506,69,709,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="745,72,709,77,709,72,745,67"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9" title="Handles the desktop test keys (T checks numbering, R starts the next pair) and auto&#45;starts the assess..." alt="" coords="243,13,456,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="491,28,456,28,456,23,491,23"/>
+<area shape="rect" id="Node000005" href="$classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54" title="Called by PairedChoiceTrial when a trial ends." alt="" coords="244,69,455,109"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="492,92,455,92,455,87,492,87"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="5,77,195,102"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="230,92,195,92,195,87,230,87"/>
+</map>

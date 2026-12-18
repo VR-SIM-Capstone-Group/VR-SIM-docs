@@ -1,0 +1,9 @@
+<map id="InterviewData.Start" name="InterviewData.Start">
+<area shape="rect" id="Node000001" title="Keeps this object across scenes and builds the toy lists after a short delay." alt="" coords="5,31,155,56"/>
+<area shape="rect" id="Node000002" href="$classInterviewData.html#ae1b4c5f45a793b9a75b434c347e79973" title="Waits two seconds for toy probabilities to be set, then builds both lists." alt="" coords="203,31,404,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,41,189,41,189,46,155,46"/>
+<area shape="rect" id="Node000003" href="$classInterviewData.html#ad668c77314d93f55680a6dfec3d7be7d" title="Sorts toys from least to most likely to be chosen." alt="" coords="452,5,707,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="404,31,438,28,438,34,404,37"/>
+<area shape="rect" id="Node000004" href="$classInterviewData.html#a06948adde175582d3440163a74b9ee9f" title="Sorts toys from most to least likely to be chosen." alt="" coords="465,55,693,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="404,49,452,54,452,59,404,55"/>
+</map>

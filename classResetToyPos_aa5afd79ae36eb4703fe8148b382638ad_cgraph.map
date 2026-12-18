@@ -1,0 +1,5 @@
+<map id="ResetToyPos.OnTriggerEnter" name="ResetToyPos.OnTriggerEnter">
+<area shape="rect" id="Node000001" title="Resets the toy if it enters a boundary trigger." alt="" coords="5,5,209,31"/>
+<area shape="rect" id="Node000002" href="$classResetToyPos.html#a499717f5aa07c7d1de58bb776d3bde75" title="Moves the toy back to its starting position and rotation." alt="" coords="257,5,424,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,15,243,15,243,21,210,21"/>
+</map>

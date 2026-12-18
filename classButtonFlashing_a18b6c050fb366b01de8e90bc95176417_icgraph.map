@@ -1,0 +1,5 @@
+<map id="ButtonFlashing.Blink" name="ButtonFlashing.Blink">
+<area shape="rect" id="Node000001" title="Turns the mesh on and off every blinkRate seconds." alt="" coords="259,5,416,31"/>
+<area shape="rect" id="Node000002" href="$classButtonFlashing.html#a53b739a3de573f4e426558338092086f" title="Starts or stops the blink coroutine to match isFlashing." alt="" coords="5,5,211,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="245,21,211,21,211,15,245,15"/>
+</map>

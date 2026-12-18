@@ -1,0 +1,11 @@
+<map id="ModeManager.setDesktopMode" name="ModeManager.setDesktopMode">
+<area shape="rect" id="Node000001" title="Selects desktop or VR controls, shows the matching objects and starts the controller tutorial." alt="" coords="5,92,233,117"/>
+<area shape="rect" id="Node000002" href="$classModeManager.html#a3f07bbabf4b9d283c50a08903dd5dc02" title="Enables desktop&#45;only or VR&#45;only objects to match the selected control scheme." alt="" coords="281,5,520,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,90,209,65,281,41,317,31,319,36,282,46,211,70,151,94"/>
+<area shape="rect" id="Node000003" href="$classControllerTutorial.html#a71fb4c0c0fc827c5e75b81f578d9b6d0" title="Starts the button and grabbing walkthrough." alt="" coords="313,55,488,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="233,90,299,83,300,89,234,95"/>
+<area shape="rect" id="Node000004" href="$classModeManager.html#a5101cad3352d8760d9c6756df8d52b0e" title="Shows the guided/explore mode menu." alt="" coords="286,120,515,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="234,113,273,117,272,123,233,119"/>
+<area shape="rect" id="Node000005" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="328,169,473,195"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="158,115,282,154,322,164,320,169,281,159,156,120"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="BackgroundNoise.ResetVolume" name="BackgroundNoise.ResetVolume">
+<area shape="rect" id="Node000001" title="Fades the background audio back to the volume it had when the scene started." alt="" coords="5,5,232,31"/>
+<area shape="rect" id="Node000002" href="$classBackgroundNoise.html#a8d2a69c8a69c4873531cb8ad3499c961" title="Fades the background audio from its current volume to a target volume." alt="" coords="280,5,481,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,15,266,15,266,21,232,21"/>
+</map>

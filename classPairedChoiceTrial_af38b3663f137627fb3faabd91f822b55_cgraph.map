@@ -1,0 +1,39 @@
+<map id="PairedChoiceTrial.StartTrial" name="PairedChoiceTrial.StartTrial">
+<area shape="rect" id="Node000001" title="Starts a trial for the given pair." alt="" coords="5,224,200,249"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceChild.html#a65ed3847cdf6134b55ebc4cc5abc8fc7" title="Clears the previous trial&#39;s choice." alt="" coords="248,199,469,224"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,224,234,221,235,226,200,230"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="264,248,453,273"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="200,243,251,248,250,253,200,248"/>
+<area shape="rect" id="Node000004" href="$classCalculatorManager.html#a5cc305284adda9115d2305c210545805" title="Opens the counters for the paired choice assessment after all 15 trials, with a total of 15." alt="" coords="536,25,728,65"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="450,246,468,233,482,215,490,196,491,156,493,116,500,95,515,75,523,69,526,73,519,78,505,98,498,117,496,157,495,197,487,218,471,237,453,250"/>
+<area shape="rect" id="Node000008" href="$classPairedChoiceTrial.html#a9363a204700e35445a0c89952fd03e17" title="Finds the clipboard timer text owned by SimulationManager." alt="" coords="517,89,747,115"/>
+<area shape="poly" id="edge6_Node000003_Node000008" title=" " alt="" coords="447,246,468,233,479,222,485,210,491,184,497,158,504,145,516,132,538,118,541,122,519,136,508,148,502,160,496,186,490,212,483,225,471,237,449,250"/>
+<area shape="rect" id="Node000009" href="$classObservationManager.html#a5244001335b1d437be9d548aecda412f" title="Logs the user&#39;s answer for a paired choice trial and resets the clipboard for the next one." alt="" coords="805,126,1015,166"/>
+<area shape="poly" id="edge7_Node000003_Node000009" title=" " alt="" coords="439,245,468,233,482,221,491,208,500,194,516,182,584,157,655,142,726,135,791,134,791,139,726,140,656,147,585,162,519,187,504,198,495,211,486,225,471,238,441,250"/>
+<area shape="rect" id="Node000010" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="1073,191,1219,216"/>
+<area shape="poly" id="edge19_Node000003_Node000010" title=" " alt="" coords="411,245,517,226,666,212,815,204,1059,200,1059,205,815,209,667,217,518,231,412,251"/>
+<area shape="rect" id="Node000011" href="$classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54" title="Called by PairedChoiceTrial when a trial ends." alt="" coords="527,241,737,281"/>
+<area shape="poly" id="edge9_Node000003_Node000011" title=" " alt="" coords="454,258,513,258,513,263,454,263"/>
+<area shape="rect" id="Node000025" href="$classPairedChoiceTrial.html#a604cc60041a63c600bef739613603eea" title="Writes every stored trial record to the debug log." alt="" coords="523,305,741,331"/>
+<area shape="poly" id="edge12_Node000003_Node000025" title=" " alt="" coords="421,271,558,300,557,305,420,276"/>
+<area shape="rect" id="Node000027" href="$classPairedChoiceTrial.html#a6dab79b1e1df7cec6aa4301c04cd239e" title="Writes elapsed time to the timer as mm:ss." alt="" coords="534,355,730,380"/>
+<area shape="poly" id="edge14_Node000003_Node000027" title=" " alt="" coords="381,271,441,306,518,341,543,349,542,354,516,346,439,311,379,276"/>
+<area shape="rect" id="Node000028" href="$classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598" title="Prepares the clipboard for a paired choice trial: only the two offered toys can be tapped,..." alt="" coords="533,405,731,445"/>
+<area shape="poly" id="edge15_Node000003_Node000028" title=" " alt="" coords="374,272,432,329,474,362,519,390,533,397,531,402,516,395,470,366,429,333,370,276"/>
+<area shape="rect" id="Node000029" href="$classResultsList.html#a554a9e0cf5ce25314aaee036f8eb3560" title="Fills one row per record, in trial order, then shows the screen." alt="" coords="557,469,707,495"/>
+<area shape="poly" id="edge16_Node000003_Node000029" title=" " alt="" coords="369,272,389,309,422,359,466,411,491,434,519,454,545,467,543,472,516,459,488,439,462,415,418,362,385,312,364,275"/>
+<area shape="rect" id="Node000005" href="$classCalculatorManager.html#ac85f8b0b24358afd8a8aa10187e52bd3" title="Sets every counter to zero." alt="" coords="795,5,1025,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="728,33,780,28,781,33,728,38"/>
+<area shape="rect" id="Node000007" href="$classCalculatorManager.html#a3e580cefa217a9f833d9ee45ac215df8" title="Sets the total shown under every counter." alt="" coords="810,55,1010,80"/>
+<area shape="poly" id="edge5_Node000004_Node000007" title=" " alt="" coords="728,50,796,55,796,61,728,55"/>
+<area shape="poly" id="edge8_Node000009_Node000010" title=" " alt="" coords="994,163,1080,185,1079,190,992,169"/>
+<area shape="rect" id="Node000012" href="$classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="809,241,1011,281"/>
+<area shape="poly" id="edge10_Node000011_Node000012" title=" " alt="" coords="737,258,795,258,795,263,737,263"/>
+<area shape="poly" id="edge11_Node000012_Node000010" title=" " alt="" coords="992,238,1079,217,1080,222,994,243"/>
+<area shape="rect" id="Node000026" href="$classPairedChoiceRecord.html#a6d9a8c147abe04b37d0a6c1c4e3b495f" title="Formats the record for the debug log." alt="" coords="807,305,1013,331"/>
+<area shape="poly" id="edge13_Node000025_Node000026" title=" " alt="" coords="741,315,793,315,793,321,741,321"/>
+<area shape="rect" id="Node000030" href="$classResultRow.html#a0423f65283f02c930b82d0062d1d07b2" title="Colors the row for one trial." alt="" coords="845,444,975,469"/>
+<area shape="poly" id="edge17_Node000029_Node000030" title=" " alt="" coords="707,473,832,461,832,466,707,478"/>
+<area shape="rect" id="Node000032" href="$classResultsList.html#a855bd434df1fac9828f6326f2e4ef985" title="Activates this object and every inactive parent, since a child stays hidden while any parent is off." alt="" coords="822,493,998,519"/>
+<area shape="poly" id="edge18_Node000029_Node000032" title=" " alt="" coords="707,486,808,495,808,500,707,491"/>
+</map>

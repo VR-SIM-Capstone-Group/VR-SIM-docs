@@ -33,16 +33,12 @@ var NAVTREE =
       [ "Class Members", "functions.html", [
         [ "All", "functions.html", "functions_dup" ],
         [ "Functions", "functions_func.html", "functions_func" ],
-        [ "Variables", "functions_vars.html", "functions_vars" ]
+        [ "Variables", "functions_vars.html", "functions_vars" ],
+        [ "Properties", "functions_prop.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ],
-      [ "File Members", "globals.html", [
-        [ "All", "globals.html", null ],
-        [ "Functions", "globals_func.html", null ],
-        [ "Variables", "globals_vars.html", null ]
-      ] ]
+      [ "File List", "files.html", "files_dup" ]
     ] ]
   ] ]
 ];
@@ -50,9 +46,9 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "BackgroundNoise_8cs.html",
-"classGrabbingWalkthrough.html#ad552bb8acef6fe6422a5f0fe72418568",
-"classResultRow.html#a1355aaf18376f5913245b2707d14cc80",
-"classToySelectionManager.html#a8dc031a95a49fe3cb81e29a7f2ed785a"
+"classGrabbingWalkthrough.html#ad9c617d7eee36cfb8167921a5b51561d",
+"classRecenterButton.html",
+"classToySelectionManager.html#a1787a5d07cd024fddfdbf0ad0188bdc7"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

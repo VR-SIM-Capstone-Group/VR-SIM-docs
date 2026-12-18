@@ -1,0 +1,5 @@
+<map id="ResultRow.Show" name="ResultRow.Show">
+<area shape="rect" id="Node000001" title="Colors the row for one trial." alt="" coords="5,5,135,31"/>
+<area shape="rect" id="Node000002" href="$classResultRow.html#a44556e4880d8e21fee965a28f7e11cf8" title="Turns every cell grey." alt="" coords="183,5,341,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,15,169,15,169,21,135,21"/>
+</map>

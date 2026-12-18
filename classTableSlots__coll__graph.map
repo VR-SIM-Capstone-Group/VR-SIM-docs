@@ -1,7 +1,7 @@
 <map id="TableSlots" name="TableSlots">
-<area shape="rect" id="Node000001" title="Tracks which toy is in each of the six table slots and returns toys to their slots after each trial." alt="" coords="97,93,185,119"/>
+<area shape="rect" id="Node000001" title="Tracks which toy is in each of the six table slots and returns toys to their slots after each trial." alt="" coords="95,93,183,119"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,39,132,91,128,95,84,43"/>
-<area shape="rect" id="Node000003" href="$classTableSlots_1_1Slot.html" title="One numbered slot and its XR socket." alt="" coords="153,5,275,31"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,43,153,95,149,91,193,39"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,39,131,91,127,95,84,43"/>
+<area shape="rect" id="Node000003" href="$classTableSlots_1_1Slot.html" title="One numbered slot and its XR socket." alt="" coords="154,5,271,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="196,43,152,95,148,91,192,39"/>
 </map>

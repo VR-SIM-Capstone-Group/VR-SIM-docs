@@ -1,0 +1,8 @@
+<map id="GrabbingWalkthrough.Continue" name="GrabbingWalkthrough.Continue">
+<area shape="rect" id="Node000001" title="Ends the step: resets the toy and flags, hides the props and tells ControllerTutorial the walkthrough..." alt="" coords="5,42,231,67"/>
+<area shape="rect" id="Node000002" href="$classControllerTutorial.html#a75618107fe732207d3c834f4fa226b45" title="Ends the walkthrough and shows the welcome screen." alt="" coords="279,5,455,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,39,265,35,265,40,226,45"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="503,42,648,67"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="231,54,279,55,455,55,489,54,489,59,455,60,279,60,231,59"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="455,35,489,40,488,45,454,40"/>
+</map>

@@ -1,7 +1,0 @@
-<map id="TableSlots::IsFull" name="TableSlots::IsFull">
-<area shape="rect" id="Node000001" title="Checks whether all six slots hold a toy." alt="" coords="216,45,347,70"/>
-<area shape="rect" id="Node000002" href="$classToySelectionManager.html#afdc82f44b749f7ebd3759d590d4ffd1e" title="Done button handler." alt="" coords="6,5,167,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,47,167,41,168,36,203,42"/>
-<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="5,69,168,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,73,169,79,168,73,202,68"/>
-</map>

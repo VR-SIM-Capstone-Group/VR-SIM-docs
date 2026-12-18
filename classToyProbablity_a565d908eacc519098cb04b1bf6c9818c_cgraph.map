@@ -1,0 +1,5 @@
+<map id="ToyProbablity.Start" name="ToyProbablity.Start">
+<area shape="rect" id="Node000001" title="Rolls probSelect and probStayEngaged between the minimum and maximum." alt="" coords="5,5,148,31"/>
+<area shape="rect" id="Node000002" href="$classToyProbablity.html#a8e7fdb193c0c1356bebb8dfd1b0f7add" title="Formats the toy&#39;s values for the log." alt="" coords="196,5,360,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,15,182,15,182,21,148,21"/>
+</map>

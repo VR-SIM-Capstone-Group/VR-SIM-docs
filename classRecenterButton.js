@@ -1,4 +1,4 @@
 var classRecenterButton =
 [
-    [ "Recenter", "classRecenterButton.html#a193077e6badfd10c225c8929fcddff66", null ]
+    [ "Recenter", "classRecenterButton.html#a5fc757d61ff47d6d842b5c30ef45e9bc", null ]
 ];

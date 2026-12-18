@@ -94,6 +94,8 @@ $(document).ready(function(){initNavTree('classBackgroundNoise.html',''); initRe
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classBackgroundNoise-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">BackgroundNoise Class Reference</div></div>
 </div><!--header-->
@@ -114,44 +116,50 @@ Collaboration diagram for BackgroundNoise:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a4dbd58790d25aae92421ccd7807069c0" id="r_a4dbd58790d25aae92421ccd7807069c0"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a4dbd58790d25aae92421ccd7807069c0">StartFade</a> (float duration, float targetVolume)</td></tr>
-<tr class="memdesc:a4dbd58790d25aae92421ccd7807069c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fades the background audio from its current volume to a target volume.  <br /></td></tr>
-<tr class="separator:a4dbd58790d25aae92421ccd7807069c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abf9bb232ae3877733d367d9541f784e9" id="r_abf9bb232ae3877733d367d9541f784e9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#abf9bb232ae3877733d367d9541f784e9">Start</a> ()</td></tr>
-<tr class="memdesc:abf9bb232ae3877733d367d9541f784e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers this object as the single instance (destroying duplicates) and remembers the starting volume.  <br /></td></tr>
-<tr class="separator:abf9bb232ae3877733d367d9541f784e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac442f20a9cf58906d097568d8b92d089" id="r_ac442f20a9cf58906d097568d8b92d089"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#ac442f20a9cf58906d097568d8b92d089">SetVolume</a> (float volume)</td></tr>
-<tr class="memdesc:ac442f20a9cf58906d097568d8b92d089"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the background volume immediately.  <br /></td></tr>
-<tr class="separator:ac442f20a9cf58906d097568d8b92d089"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ada4df6ab1dedd69876c034ecabcf2e54" id="r_ada4df6ab1dedd69876c034ecabcf2e54"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#ada4df6ab1dedd69876c034ecabcf2e54">ResetVolume</a> ()</td></tr>
-<tr class="memdesc:ada4df6ab1dedd69876c034ecabcf2e54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fades the background audio back to the volume it had when the scene started.  <br /></td></tr>
-<tr class="separator:ada4df6ab1dedd69876c034ecabcf2e54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d2a69c8a69c4873531cb8ad3499c961" id="r_a8d2a69c8a69c4873531cb8ad3499c961"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a8d2a69c8a69c4873531cb8ad3499c961">StartFade</a> (float duration, float targetVolume)</td></tr>
+<tr class="memdesc:a8d2a69c8a69c4873531cb8ad3499c961"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fades the background audio from its current volume to a target volume.  <br /></td></tr>
+<tr class="separator:a8d2a69c8a69c4873531cb8ad3499c961"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad336ae40055b1ae70496bb11e353ad21" id="r_ad336ae40055b1ae70496bb11e353ad21"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#ad336ae40055b1ae70496bb11e353ad21">SetVolume</a> (float volume)</td></tr>
+<tr class="memdesc:ad336ae40055b1ae70496bb11e353ad21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the background volume immediately.  <br /></td></tr>
+<tr class="separator:ad336ae40055b1ae70496bb11e353ad21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ad7e7f5e38146b3a8091c93bbebf689" id="r_a2ad7e7f5e38146b3a8091c93bbebf689"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a2ad7e7f5e38146b3a8091c93bbebf689">ResetVolume</a> ()</td></tr>
+<tr class="memdesc:a2ad7e7f5e38146b3a8091c93bbebf689"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fades the background audio back to the volume it had when the scene started.  <br /></td></tr>
+<tr class="separator:a2ad7e7f5e38146b3a8091c93bbebf689"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a572f78c33ae2834620cfec34b5580d18" id="r_a572f78c33ae2834620cfec34b5580d18"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a572f78c33ae2834620cfec34b5580d18">backgroundAudio</a></td></tr>
-<tr class="separator:a572f78c33ae2834620cfec34b5580d18"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a586058a6046ac472730944c90ed5911b" id="r_a586058a6046ac472730944c90ed5911b"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a586058a6046ac472730944c90ed5911b">startVolume</a></td></tr>
-<tr class="separator:a586058a6046ac472730944c90ed5911b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa435b9da2eaa5e1cf55064216b13cd98" id="r_aa435b9da2eaa5e1cf55064216b13cd98"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#aa435b9da2eaa5e1cf55064216b13cd98">fadeDuration</a> = 5</td></tr>
-<tr class="separator:aa435b9da2eaa5e1cf55064216b13cd98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1a37525f30d37f43a8636ab8e216cf0" id="r_aa1a37525f30d37f43a8636ab8e216cf0"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#aa1a37525f30d37f43a8636ab8e216cf0">backgroundAudio</a></td></tr>
+<tr class="separator:aa1a37525f30d37f43a8636ab8e216cf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac04010ebe4c2362a7853a3e2159ad8d7" id="r_ac04010ebe4c2362a7853a3e2159ad8d7"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#ac04010ebe4c2362a7853a3e2159ad8d7">startVolume</a></td></tr>
+<tr class="separator:ac04010ebe4c2362a7853a3e2159ad8d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:ab20f9d989dec594393940db7727a6271" id="r_ab20f9d989dec594393940db7727a6271"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classBackgroundNoise.html">BackgroundNoise</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#ab20f9d989dec594393940db7727a6271">Instance</a></td></tr>
-<tr class="separator:ab20f9d989dec594393940db7727a6271"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19e57b3c4ca984cb0e8a849ce4dd714c" id="r_a19e57b3c4ca984cb0e8a849ce4dd714c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classBackgroundNoise.html">BackgroundNoise</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a19e57b3c4ca984cb0e8a849ce4dd714c">Instance</a></td></tr>
+<tr class="separator:a19e57b3c4ca984cb0e8a849ce4dd714c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a887808ad2ecc7407d5bce5466555976d" id="r_a887808ad2ecc7407d5bce5466555976d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a887808ad2ecc7407d5bce5466555976d">Start</a> ()</td></tr>
+<tr class="memdesc:a887808ad2ecc7407d5bce5466555976d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers this object as the single instance (destroying duplicates) and remembers the starting volume.  <br /></td></tr>
+<tr class="separator:a887808ad2ecc7407d5bce5466555976d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:a3ab86652a38dc69f7e4ac6c0edfe71bb" id="r_a3ab86652a38dc69f7e4ac6c0edfe71bb"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBackgroundNoise.html#a3ab86652a38dc69f7e4ac6c0edfe71bb">fadeDuration</a> = 5</td></tr>
+<tr class="separator:a3ab86652a38dc69f7e4ac6c0edfe71bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Singleton that owns the background ambience AudioSource and fades its volume up or down. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a4dbd58790d25aae92421ccd7807069c0" name="a4dbd58790d25aae92421ccd7807069c0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4dbd58790d25aae92421ccd7807069c0">&#9670;&#160;</a></span>StartFade()</h2>
+<a id="a8d2a69c8a69c4873531cb8ad3499c961" name="a8d2a69c8a69c4873531cb8ad3499c961"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d2a69c8a69c4873531cb8ad3499c961">&#9670;&#160;</a></span>StartFade()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator BackgroundNoise::StartFade </td>
+          <td class="memname">IEnumerator BackgroundNoise.StartFade </td>
           <td>(</td>
           <td class="paramtype">float&#160;</td>
           <td class="paramname"><em>duration</em>, </td>
@@ -180,46 +188,54 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator; run it with StartCoroutine.</dd></dl>
 
-<p class="reference">References <a class="el" href="classBackgroundNoise.html#a572f78c33ae2834620cfec34b5580d18">backgroundAudio</a>.</p>
+<p class="reference">References <a class="el" href="classBackgroundNoise.html#aa1a37525f30d37f43a8636ab8e216cf0">backgroundAudio</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#ada4df6ab1dedd69876c034ecabcf2e54">ResetVolume()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#a2ad7e7f5e38146b3a8091c93bbebf689">ResetVolume()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_a4dbd58790d25aae92421ccd7807069c0_icgraph.svg" width="1091" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_a8d2a69c8a69c4873531cb8ad3499c961_icgraph.svg" width="1075" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="abf9bb232ae3877733d367d9541f784e9" name="abf9bb232ae3877733d367d9541f784e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf9bb232ae3877733d367d9541f784e9">&#9670;&#160;</a></span>Start()</h2>
+<a id="a887808ad2ecc7407d5bce5466555976d" name="a887808ad2ecc7407d5bce5466555976d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a887808ad2ecc7407d5bce5466555976d">&#9670;&#160;</a></span>Start()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void BackgroundNoise::Start </td>
+          <td class="memname">void BackgroundNoise.Start </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Registers this object as the single instance (destroying duplicates) and remembers the starting volume. </p>
 
-<p class="reference">References <a class="el" href="classBackgroundNoise.html#a572f78c33ae2834620cfec34b5580d18">backgroundAudio</a>, <a class="el" href="classBackgroundNoise.html#ab20f9d989dec594393940db7727a6271">Instance</a>, and <a class="el" href="classBackgroundNoise.html#a586058a6046ac472730944c90ed5911b">startVolume</a>.</p>
+<p class="reference">References <a class="el" href="classBackgroundNoise.html#aa1a37525f30d37f43a8636ab8e216cf0">backgroundAudio</a>, <a class="el" href="classBackgroundNoise.html#a19e57b3c4ca984cb0e8a849ce4dd714c">Instance</a>, and <a class="el" href="classBackgroundNoise.html#ac04010ebe4c2362a7853a3e2159ad8d7">startVolume</a>.</p>
 
 </div>
 </div>
-<a id="ac442f20a9cf58906d097568d8b92d089" name="ac442f20a9cf58906d097568d8b92d089"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac442f20a9cf58906d097568d8b92d089">&#9670;&#160;</a></span>SetVolume()</h2>
+<a id="ad336ae40055b1ae70496bb11e353ad21" name="ad336ae40055b1ae70496bb11e353ad21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad336ae40055b1ae70496bb11e353ad21">&#9670;&#160;</a></span>SetVolume()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void BackgroundNoise::SetVolume </td>
+          <td class="memname">void BackgroundNoise.SetVolume </td>
           <td>(</td>
           <td class="paramtype">float&#160;</td>
           <td class="paramname"><em>volume</em></td><td>)</td>
@@ -236,25 +252,23 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classBackgroundNoise.html#a572f78c33ae2834620cfec34b5580d18">backgroundAudio</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="classVideoControls.html#a58ee6e0541d7337b925c6763ee3b5caa">VideoControls::MuteBackgroundAudio()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVideoControls.html#a2733da4ae96f5045429efc4de3a1e419">VideoControls.MuteBackgroundAudio()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_ac442f20a9cf58906d097568d8b92d089_icgraph.svg" width="704" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_ad336ae40055b1ae70496bb11e353ad21_icgraph.svg" width="692" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ada4df6ab1dedd69876c034ecabcf2e54" name="ada4df6ab1dedd69876c034ecabcf2e54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada4df6ab1dedd69876c034ecabcf2e54">&#9670;&#160;</a></span>ResetVolume()</h2>
+<a id="a2ad7e7f5e38146b3a8091c93bbebf689" name="a2ad7e7f5e38146b3a8091c93bbebf689"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ad7e7f5e38146b3a8091c93bbebf689">&#9670;&#160;</a></span>ResetVolume()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void BackgroundNoise::ResetVolume </td>
+          <td class="memname">void BackgroundNoise.ResetVolume </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -264,25 +278,25 @@ Here is the caller graph for this function:</div>
 
 <p>Fades the background audio back to the volume it had when the scene started. </p>
 
-<p class="reference">References <a class="el" href="classBackgroundNoise.html#aa435b9da2eaa5e1cf55064216b13cd98">fadeDuration</a>, <a class="el" href="classBackgroundNoise.html#a4dbd58790d25aae92421ccd7807069c0">StartFade()</a>, and <a class="el" href="classBackgroundNoise.html#a586058a6046ac472730944c90ed5911b">startVolume</a>.</p>
+<p class="reference">References <a class="el" href="classBackgroundNoise.html#a3ab86652a38dc69f7e4ac6c0edfe71bb">fadeDuration</a>, <a class="el" href="classBackgroundNoise.html#a8d2a69c8a69c4873531cb8ad3499c961">StartFade()</a>, and <a class="el" href="classBackgroundNoise.html#ac04010ebe4c2362a7853a3e2159ad8d7">startVolume</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classVideoControls.html#a147f17b05e5818a6774e704e6da8b9f6">VideoControls::ResumeBackgroundAudio()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVideoControls.html#a486563df12275146b3671b2e9e17465e">VideoControls.ResumeBackgroundAudio()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_ada4df6ab1dedd69876c034ecabcf2e54_cgraph.svg" width="495" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_a2ad7e7f5e38146b3a8091c93bbebf689_cgraph.svg" width="487" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_ada4df6ab1dedd69876c034ecabcf2e54_icgraph.svg" width="838" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classBackgroundNoise_a2ad7e7f5e38146b3a8091c93bbebf689_icgraph.svg" width="826" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="ab20f9d989dec594393940db7727a6271" name="ab20f9d989dec594393940db7727a6271"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab20f9d989dec594393940db7727a6271">&#9670;&#160;</a></span>Instance</h2>
+<a id="a19e57b3c4ca984cb0e8a849ce4dd714c" name="a19e57b3c4ca984cb0e8a849ce4dd714c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19e57b3c4ca984cb0e8a849ce4dd714c">&#9670;&#160;</a></span>Instance</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -291,7 +305,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classBackgroundNoise.html">BackgroundNoise</a> BackgroundNoise::Instance</td>
+          <td class="memname"><a class="el" href="classBackgroundNoise.html">BackgroundNoise</a> BackgroundNoise.Instance</td>
         </tr>
       </table>
   </td>
@@ -301,55 +315,63 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVideoControls.html#a58ee6e0541d7337b925c6763ee3b5caa">VideoControls::MuteBackgroundAudio()</a>, <a class="el" href="classVideoControls.html#a147f17b05e5818a6774e704e6da8b9f6">VideoControls::ResumeBackgroundAudio()</a>, and <a class="el" href="classBackgroundNoise.html#abf9bb232ae3877733d367d9541f784e9">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVideoControls.html#a2733da4ae96f5045429efc4de3a1e419">VideoControls.MuteBackgroundAudio()</a>, <a class="el" href="classVideoControls.html#a486563df12275146b3671b2e9e17465e">VideoControls.ResumeBackgroundAudio()</a>, and <a class="el" href="classBackgroundNoise.html#a887808ad2ecc7407d5bce5466555976d">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a572f78c33ae2834620cfec34b5580d18" name="a572f78c33ae2834620cfec34b5580d18"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a572f78c33ae2834620cfec34b5580d18">&#9670;&#160;</a></span>backgroundAudio</h2>
+<a id="aa1a37525f30d37f43a8636ab8e216cf0" name="aa1a37525f30d37f43a8636ab8e216cf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1a37525f30d37f43a8636ab8e216cf0">&#9670;&#160;</a></span>backgroundAudio</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">AudioSource BackgroundNoise::backgroundAudio</td>
+          <td class="memname">AudioSource BackgroundNoise.backgroundAudio</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#ac442f20a9cf58906d097568d8b92d089">SetVolume()</a>, <a class="el" href="classBackgroundNoise.html#abf9bb232ae3877733d367d9541f784e9">Start()</a>, and <a class="el" href="classBackgroundNoise.html#a4dbd58790d25aae92421ccd7807069c0">StartFade()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#a887808ad2ecc7407d5bce5466555976d">Start()</a>, and <a class="el" href="classBackgroundNoise.html#a8d2a69c8a69c4873531cb8ad3499c961">StartFade()</a>.</p>
 
 </div>
 </div>
-<a id="a586058a6046ac472730944c90ed5911b" name="a586058a6046ac472730944c90ed5911b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a586058a6046ac472730944c90ed5911b">&#9670;&#160;</a></span>startVolume</h2>
+<a id="ac04010ebe4c2362a7853a3e2159ad8d7" name="ac04010ebe4c2362a7853a3e2159ad8d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac04010ebe4c2362a7853a3e2159ad8d7">&#9670;&#160;</a></span>startVolume</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float BackgroundNoise::startVolume</td>
+          <td class="memname">float BackgroundNoise.startVolume</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#ada4df6ab1dedd69876c034ecabcf2e54">ResetVolume()</a>, and <a class="el" href="classBackgroundNoise.html#abf9bb232ae3877733d367d9541f784e9">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#a2ad7e7f5e38146b3a8091c93bbebf689">ResetVolume()</a>, and <a class="el" href="classBackgroundNoise.html#a887808ad2ecc7407d5bce5466555976d">Start()</a>.</p>
 
 </div>
 </div>
-<a id="aa435b9da2eaa5e1cf55064216b13cd98" name="aa435b9da2eaa5e1cf55064216b13cd98"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa435b9da2eaa5e1cf55064216b13cd98">&#9670;&#160;</a></span>fadeDuration</h2>
+<a id="a3ab86652a38dc69f7e4ac6c0edfe71bb" name="a3ab86652a38dc69f7e4ac6c0edfe71bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ab86652a38dc69f7e4ac6c0edfe71bb">&#9670;&#160;</a></span>fadeDuration</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">float BackgroundNoise::fadeDuration = 5</td>
+          <td class="memname">float BackgroundNoise.fadeDuration = 5</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#ada4df6ab1dedd69876c034ecabcf2e54">ResetVolume()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classBackgroundNoise.html#a2ad7e7f5e38146b3a8091c93bbebf689">ResetVolume()</a>.</p>
 
 </div>
 </div>

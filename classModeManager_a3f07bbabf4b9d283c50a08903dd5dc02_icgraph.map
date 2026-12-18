@@ -1,0 +1,7 @@
+<map id="ModeManager.ApplyControlMode" name="ModeManager.ApplyControlMode">
+<area shape="rect" id="Node000001" title="Enables desktop&#45;only or VR&#45;only objects to match the selected control scheme." alt="" coords="281,31,520,56"/>
+<area shape="rect" id="Node000002" href="$classModeManager.html#aa99913ef760048d99520c526734c9e39" title="Selects desktop or VR controls, shows the matching objects and starts the controller tutorial." alt="" coords="5,5,233,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,34,233,31,234,26,268,29"/>
+<area shape="rect" id="Node000003" href="$classModeManager.html#a4951c2ea0fe2c69a0f98ef3f53c078b1" title="Highlights the current mode button and applies the control mode." alt="" coords="45,55,194,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="268,57,194,64,194,58,267,52"/>
+</map>

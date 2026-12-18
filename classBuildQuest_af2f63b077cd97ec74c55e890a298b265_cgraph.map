@@ -1,5 +1,0 @@
-<map id="BuildQuest::Build" name="BuildQuest::Build">
-<area shape="rect" id="Node000001" title="Batch&#45;mode entry point (&#45;executeMethod BuildQuest.Build)." alt="" coords="5,5,140,31"/>
-<area shape="rect" id="Node000002" href="$classBuildQuest.html#ae524231b535e71649fefd9cfa1ae845b" title="Switches to Android, applies the Quest player settings and runs the build." alt="" coords="188,5,315,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,15,174,15,174,21,140,21"/>
-</map>

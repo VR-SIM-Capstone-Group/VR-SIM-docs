@@ -1,5 +1,5 @@
 var classToggleActive =
 [
-    [ "Toggle", "classToggleActive.html#af05746b99e8b0153d0ad9da822007817", null ],
-    [ "wasActive", "classToggleActive.html#a5030d16604b509779aae8285fc6571d5", null ]
+    [ "Toggle", "classToggleActive.html#a6cf026ff5a6d694d77ec802559e20a06", null ],
+    [ "wasActive", "classToggleActive.html#a120d5f7257c085801e19067a11f5e4d7", null ]
 ];

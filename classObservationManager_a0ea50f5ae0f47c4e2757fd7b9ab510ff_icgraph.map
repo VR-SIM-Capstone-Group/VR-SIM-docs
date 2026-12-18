@@ -1,5 +1,0 @@
-<map id="ObservationManager::printResults" name="ObservationManager::printResults">
-<area shape="rect" id="Node000001" title="Shows each toy&#39;s observed percentage on the ranking screen (free operant assessment)." alt="" coords="207,5,365,45"/>
-<area shape="rect" id="Node000002" href="$classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7" title="Calculate/Submit handler." alt="" coords="5,5,159,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,28,159,28,159,23,193,23"/>
-</map>

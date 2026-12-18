@@ -1,0 +1,11 @@
+<map id="PairedChoiceManager.StartNextPair" name="PairedChoiceManager.StartNextPair">
+<area shape="rect" id="Node000001" title="Prompts the next of the 15 pairs." alt="" coords="5,27,203,67"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7" title="Counts the filled slots." alt="" coords="269,5,434,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,33,254,27,255,32,203,38"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458" title="Shows a message in the floating prompt above the orbs." alt="" coords="251,55,452,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,56,237,60,237,65,202,61"/>
+<area shape="rect" id="Node000004" href="$classPairPromptDisplay.html#ae7899564434cb9b4fe78e65120acf0ed" title="Sets the prompt text and shows it." alt="" coords="500,63,679,88"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="452,73,486,73,486,78,452,78"/>
+<area shape="rect" id="Node000005" href="$classPairPromptDisplay.html#a83637f9e6384679b3491b1eefd9cd403" title="Places the prompt above the midpoint of the orbs and turns it to face the camera while staying uprigh..." alt="" coords="727,63,905,88"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="679,73,713,73,713,78,679,78"/>
+</map>

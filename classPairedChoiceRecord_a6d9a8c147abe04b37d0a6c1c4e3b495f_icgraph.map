@@ -1,0 +1,11 @@
+<map id="PairedChoiceRecord.ToString" name="PairedChoiceRecord.ToString">
+<area shape="rect" id="Node000001" title="Formats the record for the debug log." alt="" coords="752,31,959,56"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceTrial.html#a604cc60041a63c600bef739613603eea" title="Writes every stored trial record to the debug log." alt="" coords="485,31,704,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="738,46,704,46,704,41,738,41"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="248,5,437,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="471,34,437,30,438,25,472,28"/>
+<area shape="rect" id="Node000010" href="$classPairedChoiceTrial.html#adc66fc22939f44d5578e174fac2ee659" title="Debug key: P prints the records collected so far." alt="" coords="251,55,435,80"/>
+<area shape="poly" id="edge4_Node000002_Node000010" title=" " alt="" coords="472,58,435,61,435,56,471,52"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55" title="Starts a trial for the given pair." alt="" coords="5,5,200,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="235,21,200,21,200,15,235,15"/>
+</map>

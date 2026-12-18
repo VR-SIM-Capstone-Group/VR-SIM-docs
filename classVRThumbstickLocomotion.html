@@ -91,9 +91,10 @@ $(document).ready(function(){initNavTree('classVRThumbstickLocomotion.html','');
 
 <div class="header">
   <div class="summary">
-<a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
+<a href="#pri-static-methods">Static Private Member Functions</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classVRThumbstickLocomotion-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">VRThumbstickLocomotion Class Reference</div></div>
 </div><!--header-->
@@ -112,56 +113,59 @@ Collaboration diagram for VRThumbstickLocomotion:</div>
 <div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion__coll__graph.svg" width="202" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
-Public Member Functions</h2></td></tr>
-<tr class="memitem:a5162c59a592b5c7c46dc3a362a883440" id="r_a5162c59a592b5c7c46dc3a362a883440"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a5162c59a592b5c7c46dc3a362a883440">Awake</a> ()</td></tr>
-<tr class="memdesc:a5162c59a592b5c7c46dc3a362a883440"><td class="mdescLeft">&#160;</td><td class="mdescRight">Caches the XR Origin on this object.  <br /></td></tr>
-<tr class="separator:a5162c59a592b5c7c46dc3a362a883440"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa637ec56ba8de0ad22b7dc2e997f5b93" id="r_aa637ec56ba8de0ad22b7dc2e997f5b93"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#aa637ec56ba8de0ad22b7dc2e997f5b93">Update</a> ()</td></tr>
-<tr class="memdesc:aa637ec56ba8de0ad22b7dc2e997f5b93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads both thumbsticks and applies movement and turning.  <br /></td></tr>
-<tr class="separator:aa637ec56ba8de0ad22b7dc2e997f5b93"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abf1a4f1465a94ada13db2c1b2f26a04b" id="r_abf1a4f1465a94ada13db2c1b2f26a04b"><td class="memItemLeft" align="right" valign="top">Vector2&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#abf1a4f1465a94ada13db2c1b2f26a04b">ReadStick</a> (XRNode node)</td></tr>
-<tr class="memdesc:abf1a4f1465a94ada13db2c1b2f26a04b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the primary thumbstick of a controller.  <br /></td></tr>
-<tr class="separator:abf1a4f1465a94ada13db2c1b2f26a04b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af1536597947cb7d6b84ab98eb6de55df" id="r_af1536597947cb7d6b84ab98eb6de55df"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#af1536597947cb7d6b84ab98eb6de55df">Move</a> (Vector2 stick)</td></tr>
-<tr class="memdesc:af1536597947cb7d6b84ab98eb6de55df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves the rig along the floor in the direction the head faces.  <br /></td></tr>
-<tr class="separator:af1536597947cb7d6b84ab98eb6de55df"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa31ce7660700dc75621ca8855821ae9" id="r_aaa31ce7660700dc75621ca8855821ae9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9">Turn</a> (Vector2 stick)</td></tr>
-<tr class="memdesc:aaa31ce7660700dc75621ca8855821ae9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Snap-turns the rig around the head once per push; the stick must return to centre before the next turn.  <br /></td></tr>
-<tr class="separator:aaa31ce7660700dc75621ca8855821ae9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
-Static Public Member Functions</h2></td></tr>
-<tr class="memitem:aa69489800848a950b29b472469ad52ec" id="r_aa69489800848a950b29b472469ad52ec"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#aa69489800848a950b29b472469ad52ec">Bootstrap</a> ()</td></tr>
-<tr class="memdesc:aa69489800848a950b29b472469ad52ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs after the first scene loads and attaches the component to every XR Origin, now and on each later scene load.  <br /></td></tr>
-<tr class="separator:aa69489800848a950b29b472469ad52ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a93760914c2ebe7eace6d6e9baa2ce1d9" id="r_a93760914c2ebe7eace6d6e9baa2ce1d9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a93760914c2ebe7eace6d6e9baa2ce1d9">AttachToOrigins</a> ()</td></tr>
-<tr class="memdesc:a93760914c2ebe7eace6d6e9baa2ce1d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds this component to any XR Origin that does not have it yet.  <br /></td></tr>
-<tr class="separator:a93760914c2ebe7eace6d6e9baa2ce1d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a139e8dfb98a0e09b26ae73e43dbe3973" id="r_a139e8dfb98a0e09b26ae73e43dbe3973"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a139e8dfb98a0e09b26ae73e43dbe3973">moveSpeed</a> = 1.5f</td></tr>
-<tr class="separator:a139e8dfb98a0e09b26ae73e43dbe3973"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3473cb938e8af2a67631350f59aa4de7" id="r_a3473cb938e8af2a67631350f59aa4de7"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a3473cb938e8af2a67631350f59aa4de7">snapAngle</a> = 45f</td></tr>
-<tr class="separator:a3473cb938e8af2a67631350f59aa4de7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a554301f918d8112aea98c1616b74133f" id="r_a554301f918d8112aea98c1616b74133f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a554301f918d8112aea98c1616b74133f">deadZone</a> = 0.2f</td></tr>
-<tr class="separator:a554301f918d8112aea98c1616b74133f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2976b444e69f20ddf3062addf77ded9e" id="r_a2976b444e69f20ddf3062addf77ded9e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a2976b444e69f20ddf3062addf77ded9e">turnThreshold</a> = 0.7f</td></tr>
-<tr class="separator:a2976b444e69f20ddf3062addf77ded9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8649df3ef16b297e2466da3f2a3b330b" id="r_a8649df3ef16b297e2466da3f2a3b330b"><td class="memItemLeft" align="right" valign="top">XROrigin&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a8649df3ef16b297e2466da3f2a3b330b">origin</a></td></tr>
-<tr class="separator:a8649df3ef16b297e2466da3f2a3b330b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a102884c49cd9714ffda30ef1e0f7c5f6" id="r_a102884c49cd9714ffda30ef1e0f7c5f6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a102884c49cd9714ffda30ef1e0f7c5f6">turnLatched</a></td></tr>
-<tr class="separator:a102884c49cd9714ffda30ef1e0f7c5f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab223957fd4ddfa388db4123954ada153" id="r_ab223957fd4ddfa388db4123954ada153"><td class="memItemLeft" align="right" valign="top">readonly List&lt; InputDevice &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#ab223957fd4ddfa388db4123954ada153">devices</a> = new List&lt;InputDevice&gt;()</td></tr>
-<tr class="separator:ab223957fd4ddfa388db4123954ada153"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb88f75a9cb155a8e0c121bd9d902410" id="r_acb88f75a9cb155a8e0c121bd9d902410"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#acb88f75a9cb155a8e0c121bd9d902410">moveSpeed</a> = 1.5f</td></tr>
+<tr class="separator:acb88f75a9cb155a8e0c121bd9d902410"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab35da83c2fd86796a6033cb404e81acc" id="r_ab35da83c2fd86796a6033cb404e81acc"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#ab35da83c2fd86796a6033cb404e81acc">snapAngle</a> = 45f</td></tr>
+<tr class="separator:ab35da83c2fd86796a6033cb404e81acc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa73f8b2b1a08d7c26d041db75568d225" id="r_aa73f8b2b1a08d7c26d041db75568d225"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#aa73f8b2b1a08d7c26d041db75568d225">deadZone</a> = 0.2f</td></tr>
+<tr class="separator:aa73f8b2b1a08d7c26d041db75568d225"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae60b2b41d4315b17d7de3276f6891dbc" id="r_ae60b2b41d4315b17d7de3276f6891dbc"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#ae60b2b41d4315b17d7de3276f6891dbc">turnThreshold</a> = 0.7f</td></tr>
+<tr class="separator:ae60b2b41d4315b17d7de3276f6891dbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:ab6ecab2593562a1766d1370843685efb" id="r_ab6ecab2593562a1766d1370843685efb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#ab6ecab2593562a1766d1370843685efb">Awake</a> ()</td></tr>
+<tr class="memdesc:ab6ecab2593562a1766d1370843685efb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Caches the XR Origin on this object.  <br /></td></tr>
+<tr class="separator:ab6ecab2593562a1766d1370843685efb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8a8ae33d16fd31b43abc5a3102cfaa2" id="r_ac8a8ae33d16fd31b43abc5a3102cfaa2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2">Update</a> ()</td></tr>
+<tr class="memdesc:ac8a8ae33d16fd31b43abc5a3102cfaa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads both thumbsticks and applies movement and turning.  <br /></td></tr>
+<tr class="separator:ac8a8ae33d16fd31b43abc5a3102cfaa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c1cf34e2bf447f407c0d91836292361" id="r_a4c1cf34e2bf447f407c0d91836292361"><td class="memItemLeft" align="right" valign="top">Vector2&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a4c1cf34e2bf447f407c0d91836292361">ReadStick</a> (XRNode node)</td></tr>
+<tr class="memdesc:a4c1cf34e2bf447f407c0d91836292361"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the primary thumbstick of a controller.  <br /></td></tr>
+<tr class="separator:a4c1cf34e2bf447f407c0d91836292361"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a371c50e0af3d3467531c0ce03f79513b" id="r_a371c50e0af3d3467531c0ce03f79513b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a371c50e0af3d3467531c0ce03f79513b">Move</a> (Vector2 stick)</td></tr>
+<tr class="memdesc:a371c50e0af3d3467531c0ce03f79513b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves the rig along the floor in the direction the head faces.  <br /></td></tr>
+<tr class="separator:a371c50e0af3d3467531c0ce03f79513b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad94511563218befbf93905cda2662ead" id="r_ad94511563218befbf93905cda2662ead"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead">Turn</a> (Vector2 stick)</td></tr>
+<tr class="memdesc:ad94511563218befbf93905cda2662ead"><td class="mdescLeft">&#160;</td><td class="mdescRight">Snap-turns the rig around the head once per push; the stick must return to centre before the next turn.  <br /></td></tr>
+<tr class="separator:ad94511563218befbf93905cda2662ead"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Static Private Member Functions</h2></td></tr>
+<tr class="memitem:ae4af63d00049e3bc6056b0d061731edf" id="r_ae4af63d00049e3bc6056b0d061731edf"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#ae4af63d00049e3bc6056b0d061731edf">Bootstrap</a> ()</td></tr>
+<tr class="memdesc:ae4af63d00049e3bc6056b0d061731edf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs after the first scene loads and attaches the component to every XR Origin, now and on each later scene load.  <br /></td></tr>
+<tr class="separator:ae4af63d00049e3bc6056b0d061731edf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16170aa233e66b53f0d87c9ac7c5287d" id="r_a16170aa233e66b53f0d87c9ac7c5287d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a16170aa233e66b53f0d87c9ac7c5287d">AttachToOrigins</a> ()</td></tr>
+<tr class="memdesc:a16170aa233e66b53f0d87c9ac7c5287d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds this component to any XR Origin that does not have it yet.  <br /></td></tr>
+<tr class="separator:a16170aa233e66b53f0d87c9ac7c5287d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:abc9c690448690cf1077ce18575ac7b07" id="r_abc9c690448690cf1077ce18575ac7b07"><td class="memItemLeft" align="right" valign="top">XROrigin&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#abc9c690448690cf1077ce18575ac7b07">origin</a></td></tr>
+<tr class="separator:abc9c690448690cf1077ce18575ac7b07"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75277bb3bbbf8aaaac64fcc06a4712da" id="r_a75277bb3bbbf8aaaac64fcc06a4712da"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a75277bb3bbbf8aaaac64fcc06a4712da">turnLatched</a></td></tr>
+<tr class="separator:a75277bb3bbbf8aaaac64fcc06a4712da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a841adeb9ec213fa9590242550ad527d2" id="r_a841adeb9ec213fa9590242550ad527d2"><td class="memItemLeft" align="right" valign="top">readonly List&lt; InputDevice &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVRThumbstickLocomotion.html#a841adeb9ec213fa9590242550ad527d2">devices</a> = new List&lt;InputDevice&gt;()</td></tr>
+<tr class="separator:a841adeb9ec213fa9590242550ad527d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Smooth movement and snap turning from the controller thumbsticks. </p>
 <p>Does nothing while desktop controls are selected. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="aa69489800848a950b29b472469ad52ec" name="aa69489800848a950b29b472469ad52ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa69489800848a950b29b472469ad52ec">&#9670;&#160;</a></span>Bootstrap()</h2>
+<a id="ae4af63d00049e3bc6056b0d061731edf" name="ae4af63d00049e3bc6056b0d061731edf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4af63d00049e3bc6056b0d061731edf">&#9670;&#160;</a></span>Bootstrap()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -170,7 +174,7 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void VRThumbstickLocomotion::Bootstrap </td>
+          <td class="memname">static void VRThumbstickLocomotion.Bootstrap </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -178,24 +182,24 @@ Public Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Runs after the first scene loads and attaches the component to every XR Origin, now and on each later scene load. </p>
 
-<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#a93760914c2ebe7eace6d6e9baa2ce1d9">AttachToOrigins()</a>.</p>
+<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#a16170aa233e66b53f0d87c9ac7c5287d">AttachToOrigins()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_aa69489800848a950b29b472469ad52ec_cgraph.svg" width="440" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_ae4af63d00049e3bc6056b0d061731edf_cgraph.svg" width="555" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a93760914c2ebe7eace6d6e9baa2ce1d9" name="a93760914c2ebe7eace6d6e9baa2ce1d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a93760914c2ebe7eace6d6e9baa2ce1d9">&#9670;&#160;</a></span>AttachToOrigins()</h2>
+<a id="a16170aa233e66b53f0d87c9ac7c5287d" name="a16170aa233e66b53f0d87c9ac7c5287d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16170aa233e66b53f0d87c9ac7c5287d">&#9670;&#160;</a></span>AttachToOrigins()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -204,7 +208,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void VRThumbstickLocomotion::AttachToOrigins </td>
+          <td class="memname">static void VRThumbstickLocomotion.AttachToOrigins </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -212,83 +216,107 @@ Here is the call graph for this function:</div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Adds this component to any XR Origin that does not have it yet. </p>
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#aa69489800848a950b29b472469ad52ec">Bootstrap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ae4af63d00049e3bc6056b0d061731edf">Bootstrap()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_a93760914c2ebe7eace6d6e9baa2ce1d9_icgraph.svg" width="440" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_a16170aa233e66b53f0d87c9ac7c5287d_icgraph.svg" width="555" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a5162c59a592b5c7c46dc3a362a883440" name="a5162c59a592b5c7c46dc3a362a883440"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5162c59a592b5c7c46dc3a362a883440">&#9670;&#160;</a></span>Awake()</h2>
+<a id="ab6ecab2593562a1766d1370843685efb" name="ab6ecab2593562a1766d1370843685efb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6ecab2593562a1766d1370843685efb">&#9670;&#160;</a></span>Awake()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void VRThumbstickLocomotion::Awake </td>
+          <td class="memname">void VRThumbstickLocomotion.Awake </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Caches the XR Origin on this object. </p>
 
-<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#a8649df3ef16b297e2466da3f2a3b330b">origin</a>.</p>
+<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#abc9c690448690cf1077ce18575ac7b07">origin</a>.</p>
 
 </div>
 </div>
-<a id="aa637ec56ba8de0ad22b7dc2e997f5b93" name="aa637ec56ba8de0ad22b7dc2e997f5b93"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa637ec56ba8de0ad22b7dc2e997f5b93">&#9670;&#160;</a></span>Update()</h2>
+<a id="ac8a8ae33d16fd31b43abc5a3102cfaa2" name="ac8a8ae33d16fd31b43abc5a3102cfaa2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8a8ae33d16fd31b43abc5a3102cfaa2">&#9670;&#160;</a></span>Update()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void VRThumbstickLocomotion::Update </td>
+          <td class="memname">void VRThumbstickLocomotion.Update </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Reads both thumbsticks and applies movement and turning. </p>
 
-<p class="reference">References <a class="el" href="classControlMode.html#a262983c3ef5346f4e0b590cfdf402237">ControlMode::DesktopInput</a>, <a class="el" href="classVRThumbstickLocomotion.html#af1536597947cb7d6b84ab98eb6de55df">Move()</a>, <a class="el" href="classVRThumbstickLocomotion.html#a8649df3ef16b297e2466da3f2a3b330b">origin</a>, <a class="el" href="classVRThumbstickLocomotion.html#abf1a4f1465a94ada13db2c1b2f26a04b">ReadStick()</a>, and <a class="el" href="classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9">Turn()</a>.</p>
+<p class="reference">References <a class="el" href="classControlMode.html#a4b920f1c26745295c06b8bba47a36894">ControlMode.DesktopInput</a>, <a class="el" href="classVRThumbstickLocomotion.html#a371c50e0af3d3467531c0ce03f79513b">Move()</a>, <a class="el" href="classVRThumbstickLocomotion.html#abc9c690448690cf1077ce18575ac7b07">origin</a>, <a class="el" href="classVRThumbstickLocomotion.html#a4c1cf34e2bf447f407c0d91836292361">ReadStick()</a>, and <a class="el" href="classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead">Turn()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_aa637ec56ba8de0ad22b7dc2e997f5b93_cgraph.svg" width="440" height="179"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_ac8a8ae33d16fd31b43abc5a3102cfaa2_cgraph.svg" width="532" height="151"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="abf1a4f1465a94ada13db2c1b2f26a04b" name="abf1a4f1465a94ada13db2c1b2f26a04b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf1a4f1465a94ada13db2c1b2f26a04b">&#9670;&#160;</a></span>ReadStick()</h2>
+<a id="a4c1cf34e2bf447f407c0d91836292361" name="a4c1cf34e2bf447f407c0d91836292361"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c1cf34e2bf447f407c0d91836292361">&#9670;&#160;</a></span>ReadStick()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Vector2 VRThumbstickLocomotion::ReadStick </td>
+          <td class="memname">Vector2 VRThumbstickLocomotion.ReadStick </td>
           <td>(</td>
           <td class="paramtype">XRNode&#160;</td>
           <td class="paramname"><em>node</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Reads the primary thumbstick of a controller. </p>
@@ -300,31 +328,39 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Stick position, or zero if no controller is found.</dd></dl>
 
-<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#ab223957fd4ddfa388db4123954ada153">devices</a>.</p>
+<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#a841adeb9ec213fa9590242550ad527d2">devices</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#aa637ec56ba8de0ad22b7dc2e997f5b93">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2">Update()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_abf1a4f1465a94ada13db2c1b2f26a04b_icgraph.svg" width="440" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_a4c1cf34e2bf447f407c0d91836292361_icgraph.svg" width="530" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="af1536597947cb7d6b84ab98eb6de55df" name="af1536597947cb7d6b84ab98eb6de55df"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af1536597947cb7d6b84ab98eb6de55df">&#9670;&#160;</a></span>Move()</h2>
+<a id="a371c50e0af3d3467531c0ce03f79513b" name="a371c50e0af3d3467531c0ce03f79513b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a371c50e0af3d3467531c0ce03f79513b">&#9670;&#160;</a></span>Move()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void VRThumbstickLocomotion::Move </td>
+          <td class="memname">void VRThumbstickLocomotion.Move </td>
           <td>(</td>
           <td class="paramtype">Vector2&#160;</td>
           <td class="paramname"><em>stick</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Moves the rig along the floor in the direction the head faces. </p>
@@ -335,31 +371,39 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#a554301f918d8112aea98c1616b74133f">deadZone</a>, <a class="el" href="classVRThumbstickLocomotion.html#a139e8dfb98a0e09b26ae73e43dbe3973">moveSpeed</a>, and <a class="el" href="classVRThumbstickLocomotion.html#a8649df3ef16b297e2466da3f2a3b330b">origin</a>.</p>
+<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#aa73f8b2b1a08d7c26d041db75568d225">deadZone</a>, <a class="el" href="classVRThumbstickLocomotion.html#acb88f75a9cb155a8e0c121bd9d902410">moveSpeed</a>, and <a class="el" href="classVRThumbstickLocomotion.html#abc9c690448690cf1077ce18575ac7b07">origin</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#aa637ec56ba8de0ad22b7dc2e997f5b93">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2">Update()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_af1536597947cb7d6b84ab98eb6de55df_icgraph.svg" width="440" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_a371c50e0af3d3467531c0ce03f79513b_icgraph.svg" width="532" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="aaa31ce7660700dc75621ca8855821ae9" name="aaa31ce7660700dc75621ca8855821ae9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaa31ce7660700dc75621ca8855821ae9">&#9670;&#160;</a></span>Turn()</h2>
+<a id="ad94511563218befbf93905cda2662ead" name="ad94511563218befbf93905cda2662ead"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad94511563218befbf93905cda2662ead">&#9670;&#160;</a></span>Turn()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void VRThumbstickLocomotion::Turn </td>
+          <td class="memname">void VRThumbstickLocomotion.Turn </td>
           <td>(</td>
           <td class="paramtype">Vector2&#160;</td>
           <td class="paramname"><em>stick</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Snap-turns the rig around the head once per push; the stick must return to centre before the next turn. </p>
@@ -370,127 +414,151 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#a554301f918d8112aea98c1616b74133f">deadZone</a>, <a class="el" href="classVRThumbstickLocomotion.html#a8649df3ef16b297e2466da3f2a3b330b">origin</a>, <a class="el" href="classVRThumbstickLocomotion.html#a3473cb938e8af2a67631350f59aa4de7">snapAngle</a>, <a class="el" href="classVRThumbstickLocomotion.html#a102884c49cd9714ffda30ef1e0f7c5f6">turnLatched</a>, and <a class="el" href="classVRThumbstickLocomotion.html#a2976b444e69f20ddf3062addf77ded9e">turnThreshold</a>.</p>
+<p class="reference">References <a class="el" href="classVRThumbstickLocomotion.html#aa73f8b2b1a08d7c26d041db75568d225">deadZone</a>, <a class="el" href="classVRThumbstickLocomotion.html#abc9c690448690cf1077ce18575ac7b07">origin</a>, <a class="el" href="classVRThumbstickLocomotion.html#ab35da83c2fd86796a6033cb404e81acc">snapAngle</a>, <a class="el" href="classVRThumbstickLocomotion.html#a75277bb3bbbf8aaaac64fcc06a4712da">turnLatched</a>, and <a class="el" href="classVRThumbstickLocomotion.html#ae60b2b41d4315b17d7de3276f6891dbc">turnThreshold</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#aa637ec56ba8de0ad22b7dc2e997f5b93">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2">Update()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_aaa31ce7660700dc75621ca8855821ae9_icgraph.svg" width="440" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classVRThumbstickLocomotion_ad94511563218befbf93905cda2662ead_icgraph.svg" width="524" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a139e8dfb98a0e09b26ae73e43dbe3973" name="a139e8dfb98a0e09b26ae73e43dbe3973"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a139e8dfb98a0e09b26ae73e43dbe3973">&#9670;&#160;</a></span>moveSpeed</h2>
+<a id="acb88f75a9cb155a8e0c121bd9d902410" name="acb88f75a9cb155a8e0c121bd9d902410"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb88f75a9cb155a8e0c121bd9d902410">&#9670;&#160;</a></span>moveSpeed</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float VRThumbstickLocomotion::moveSpeed = 1.5f</td>
+          <td class="memname">float VRThumbstickLocomotion.moveSpeed = 1.5f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#af1536597947cb7d6b84ab98eb6de55df">Move()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#a371c50e0af3d3467531c0ce03f79513b">Move()</a>.</p>
 
 </div>
 </div>
-<a id="a3473cb938e8af2a67631350f59aa4de7" name="a3473cb938e8af2a67631350f59aa4de7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3473cb938e8af2a67631350f59aa4de7">&#9670;&#160;</a></span>snapAngle</h2>
+<a id="ab35da83c2fd86796a6033cb404e81acc" name="ab35da83c2fd86796a6033cb404e81acc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab35da83c2fd86796a6033cb404e81acc">&#9670;&#160;</a></span>snapAngle</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float VRThumbstickLocomotion::snapAngle = 45f</td>
+          <td class="memname">float VRThumbstickLocomotion.snapAngle = 45f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9">Turn()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead">Turn()</a>.</p>
 
 </div>
 </div>
-<a id="a554301f918d8112aea98c1616b74133f" name="a554301f918d8112aea98c1616b74133f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a554301f918d8112aea98c1616b74133f">&#9670;&#160;</a></span>deadZone</h2>
+<a id="aa73f8b2b1a08d7c26d041db75568d225" name="aa73f8b2b1a08d7c26d041db75568d225"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa73f8b2b1a08d7c26d041db75568d225">&#9670;&#160;</a></span>deadZone</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float VRThumbstickLocomotion::deadZone = 0.2f</td>
+          <td class="memname">float VRThumbstickLocomotion.deadZone = 0.2f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#af1536597947cb7d6b84ab98eb6de55df">Move()</a>, and <a class="el" href="classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9">Turn()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#a371c50e0af3d3467531c0ce03f79513b">Move()</a>, and <a class="el" href="classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead">Turn()</a>.</p>
 
 </div>
 </div>
-<a id="a2976b444e69f20ddf3062addf77ded9e" name="a2976b444e69f20ddf3062addf77ded9e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2976b444e69f20ddf3062addf77ded9e">&#9670;&#160;</a></span>turnThreshold</h2>
+<a id="ae60b2b41d4315b17d7de3276f6891dbc" name="ae60b2b41d4315b17d7de3276f6891dbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae60b2b41d4315b17d7de3276f6891dbc">&#9670;&#160;</a></span>turnThreshold</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float VRThumbstickLocomotion::turnThreshold = 0.7f</td>
+          <td class="memname">float VRThumbstickLocomotion.turnThreshold = 0.7f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9">Turn()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead">Turn()</a>.</p>
 
 </div>
 </div>
-<a id="a8649df3ef16b297e2466da3f2a3b330b" name="a8649df3ef16b297e2466da3f2a3b330b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8649df3ef16b297e2466da3f2a3b330b">&#9670;&#160;</a></span>origin</h2>
+<a id="abc9c690448690cf1077ce18575ac7b07" name="abc9c690448690cf1077ce18575ac7b07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc9c690448690cf1077ce18575ac7b07">&#9670;&#160;</a></span>origin</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">XROrigin VRThumbstickLocomotion::origin</td>
+          <td class="memname">XROrigin VRThumbstickLocomotion.origin</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#a5162c59a592b5c7c46dc3a362a883440">Awake()</a>, <a class="el" href="classVRThumbstickLocomotion.html#af1536597947cb7d6b84ab98eb6de55df">Move()</a>, <a class="el" href="classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9">Turn()</a>, and <a class="el" href="classVRThumbstickLocomotion.html#aa637ec56ba8de0ad22b7dc2e997f5b93">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ab6ecab2593562a1766d1370843685efb">Awake()</a>, <a class="el" href="classVRThumbstickLocomotion.html#a371c50e0af3d3467531c0ce03f79513b">Move()</a>, <a class="el" href="classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead">Turn()</a>, and <a class="el" href="classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2">Update()</a>.</p>
 
 </div>
 </div>
-<a id="a102884c49cd9714ffda30ef1e0f7c5f6" name="a102884c49cd9714ffda30ef1e0f7c5f6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a102884c49cd9714ffda30ef1e0f7c5f6">&#9670;&#160;</a></span>turnLatched</h2>
+<a id="a75277bb3bbbf8aaaac64fcc06a4712da" name="a75277bb3bbbf8aaaac64fcc06a4712da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75277bb3bbbf8aaaac64fcc06a4712da">&#9670;&#160;</a></span>turnLatched</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool VRThumbstickLocomotion::turnLatched</td>
+          <td class="memname">bool VRThumbstickLocomotion.turnLatched</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9">Turn()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead">Turn()</a>.</p>
 
 </div>
 </div>
-<a id="ab223957fd4ddfa388db4123954ada153" name="ab223957fd4ddfa388db4123954ada153"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab223957fd4ddfa388db4123954ada153">&#9670;&#160;</a></span>devices</h2>
+<a id="a841adeb9ec213fa9590242550ad527d2" name="a841adeb9ec213fa9590242550ad527d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a841adeb9ec213fa9590242550ad527d2">&#9670;&#160;</a></span>devices</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">readonly List&lt;InputDevice&gt; VRThumbstickLocomotion::devices = new List&lt;InputDevice&gt;()</td>
+          <td class="memname">readonly List&lt;InputDevice&gt; VRThumbstickLocomotion.devices = new List&lt;InputDevice&gt;()</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#abf1a4f1465a94ada13db2c1b2f26a04b">ReadStick()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classVRThumbstickLocomotion.html#a4c1cf34e2bf447f407c0d91836292361">ReadStick()</a>.</p>
 
 </div>
 </div>

@@ -1,8 +1,8 @@
 var classWalk =
 [
-    [ "OnStateEnter", "classWalk.html#a271a8f6d36f3b1e609a7d172aa3c6957", null ],
-    [ "OnStateUpdate", "classWalk.html#a11a9c3c2a78bd1b211b52a554898d3be", null ],
-    [ "targetOrb", "classWalk.html#a79950655e92d5e0dde86b3c022f53043", null ],
-    [ "fixedY", "classWalk.html#ab2d6f112439aa12b4f14b911c369bbae", null ],
-    [ "speed", "classWalk.html#a72be5f37fc3ae86284bd5ce2dad19220", null ]
+    [ "OnStateEnter", "classWalk.html#a6c5097d5487c374f5f68a1669ee6f3dc", null ],
+    [ "OnStateUpdate", "classWalk.html#a56bc08823492428344234919784c4856", null ],
+    [ "targetOrb", "classWalk.html#ae0de540d8ba196471aed43c469864bd5", null ],
+    [ "fixedY", "classWalk.html#abe4ed56d24cdacdc41b1fa01c41fc3dc", null ],
+    [ "speed", "classWalk.html#a525149f7ea8be150216fe7472b2c657a", null ]
 ];

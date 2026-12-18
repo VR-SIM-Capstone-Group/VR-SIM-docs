@@ -1,7 +1,7 @@
 var classToySelectionTable =
 [
-    [ "OnTriggerStay", "classToySelectionTable.html#a182d261150b04e3199901021c4eabe54", null ],
-    [ "OnTriggerExit", "classToySelectionTable.html#a33b07aa7a291a44ae48f12f4c487d77e", null ],
-    [ "selectionManager", "classToySelectionTable.html#a0814b257ab4439601929dba300736766", null ],
-    [ "freezeToys", "classToySelectionTable.html#ad3e8377c0a3b55e373ab8b931cb2281e", null ]
+    [ "OnTriggerStay", "classToySelectionTable.html#ae1faf874dfed5455007eef0278d879d7", null ],
+    [ "OnTriggerExit", "classToySelectionTable.html#aa8e0a15efce33edf08bf9a09835c2ebf", null ],
+    [ "selectionManager", "classToySelectionTable.html#a35006bd03871b633348a663159c6cb7d", null ],
+    [ "freezeToys", "classToySelectionTable.html#acd0daf54fd8f437cf640012ee7fe9c96", null ]
 ];

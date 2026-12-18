@@ -1,0 +1,5 @@
+<map id="ResetToyPos.OnCollisionEnter" name="ResetToyPos.OnCollisionEnter">
+<area shape="rect" id="Node000001" title="Resets the toy if it hits a boundary." alt="" coords="5,5,221,31"/>
+<area shape="rect" id="Node000002" href="$classResetToyPos.html#a499717f5aa07c7d1de58bb776d3bde75" title="Moves the toy back to its starting position and rotation." alt="" coords="269,5,436,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,15,256,15,256,21,222,21"/>
+</map>

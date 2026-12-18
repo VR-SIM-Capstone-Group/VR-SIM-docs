@@ -1,5 +1,5 @@
 var classObservationManager_1_1Entry =
 [
-    [ "toy", "classObservationManager_1_1Entry.html#a370e0ef301cce4911ab6e1c745785952", null ],
-    [ "observedPlayTime", "classObservationManager_1_1Entry.html#ab7bbd3fb533d35acd2bc5ea684e16a8b", null ]
+    [ "toy", "classObservationManager_1_1Entry.html#a10ec83a709ef5eccad54adb952774868", null ],
+    [ "observedPlayTime", "classObservationManager_1_1Entry.html#af0838f60e9d6b06c16484e48130a4e84", null ]
 ];

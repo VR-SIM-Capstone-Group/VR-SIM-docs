@@ -1,7 +1,7 @@
 var classBuildQuest =
 [
-    [ "BuildFromMenu", "classBuildQuest.html#ac39be2e811ee59fa9261a13d40e3b27a", null ],
-    [ "Build", "classBuildQuest.html#af2f63b077cd97ec74c55e890a298b265", null ],
-    [ "Run", "classBuildQuest.html#ae524231b535e71649fefd9cfa1ae845b", null ],
-    [ "DefaultOutput", "classBuildQuest.html#a103c5b4f03ef9ba5fba0c005ea715ca1", null ]
+    [ "BuildFromMenu", "classBuildQuest.html#ab555761994b699d0e1e909e2dffd6c67", null ],
+    [ "Build", "classBuildQuest.html#a37a8b98a5fb2a172a41e4ceb7c41b57f", null ],
+    [ "Run", "classBuildQuest.html#a7ceb5eaeb8d73aaa45d080cdc4c61685", null ],
+    [ "DefaultOutput", "classBuildQuest.html#a3b0b86afbafee31d1e88e5cb8d52f581", null ]
 ];

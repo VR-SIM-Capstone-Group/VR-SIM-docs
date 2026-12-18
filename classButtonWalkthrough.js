@@ -1,9 +1,9 @@
 var classButtonWalkthrough =
 [
-    [ "ButtonPress", "classButtonWalkthrough.html#a4eac8bbb4c81bd49d3eb0287dd8e9341", null ],
-    [ "ResetWalkthrough", "classButtonWalkthrough.html#a90358541d745e2115b4e1eecb889959d", null ],
-    [ "positiveSound", "classButtonWalkthrough.html#a1cccb157b2374af24ac0bb08f53913ee", null ],
-    [ "continueButton", "classButtonWalkthrough.html#a1a5d0782b1b6336fcb3d114def5e12dd", null ],
-    [ "observationManager", "classButtonWalkthrough.html#adcec31e634e69933d7f56dd4f7598eeb", null ],
-    [ "success", "classButtonWalkthrough.html#a01c7f8548224856584d7a56c67f7975e", null ]
+    [ "ButtonPress", "classButtonWalkthrough.html#a897bc02e63bfa8bb4f43cdf19d7bd671", null ],
+    [ "ResetWalkthrough", "classButtonWalkthrough.html#a37eb0d67968885d0e221d6a0ee379318", null ],
+    [ "positiveSound", "classButtonWalkthrough.html#a226657dea66054645fc6452ad52b994f", null ],
+    [ "continueButton", "classButtonWalkthrough.html#ab430e6bc80e2a74cb4d95eeaeef19fe5", null ],
+    [ "observationManager", "classButtonWalkthrough.html#ace513e62f0cf72075b009c56e1c33229", null ],
+    [ "success", "classButtonWalkthrough.html#a005360b09b287bbda74c5d7b20f0e934", null ]
 ];

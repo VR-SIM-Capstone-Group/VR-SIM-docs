@@ -1,16 +1,16 @@
 var classVideoControls =
 [
-    [ "Start", "classVideoControls.html#a318edd6f332a786006f67d23e561701c", null ],
-    [ "MuteBackgroundAudio", "classVideoControls.html#a58ee6e0541d7337b925c6763ee3b5caa", null ],
-    [ "ResumeBackgroundAudio", "classVideoControls.html#a147f17b05e5818a6774e704e6da8b9f6", null ],
-    [ "Update", "classVideoControls.html#a642510260e6ef79edf1fd4aa956bb783", null ],
-    [ "TogglePlay", "classVideoControls.html#af9e38bcc976a66aa22b3a9980adbdf96", null ],
-    [ "RestartVideo", "classVideoControls.html#a38840618e3ce6cb86cd36be4cefff4c7", null ],
-    [ "ContinueSimulation", "classVideoControls.html#a18db89f1f2eb0706f1986f637997f7d8", null ],
-    [ "EndReached", "classVideoControls.html#a0bfcc70e50cd290588888ced0b989397", null ],
-    [ "videoPlayer", "classVideoControls.html#a38978b40b1f1db3f42d3cb81f9307c74", null ],
-    [ "restartButton", "classVideoControls.html#a7295f8f43de7a8d3b02cd7ae98e59ef2", null ],
-    [ "continuteButton", "classVideoControls.html#a0dff0037645e44459e6deca3444dcee0", null ],
-    [ "isDone", "classVideoControls.html#ae5f8c29649f2a7f9bbf666787469e5f5", null ],
-    [ "skipAfterRestart", "classVideoControls.html#a9d5aa0e90608453a2a83681bb2da2bca", null ]
+    [ "Start", "classVideoControls.html#ad828ad4096f7a061ac2a96fd5736d229", null ],
+    [ "MuteBackgroundAudio", "classVideoControls.html#a2733da4ae96f5045429efc4de3a1e419", null ],
+    [ "ResumeBackgroundAudio", "classVideoControls.html#a486563df12275146b3671b2e9e17465e", null ],
+    [ "Update", "classVideoControls.html#a952daf1dca00bae3e3cdc5c21f10a4a5", null ],
+    [ "TogglePlay", "classVideoControls.html#ad5e68648e1413470d99a0da6b43c8e7a", null ],
+    [ "RestartVideo", "classVideoControls.html#ac51d0d303a1acdc43d066cfcedfc1e7e", null ],
+    [ "ContinueSimulation", "classVideoControls.html#a250b0aa7112e04d1ccea406242871fcd", null ],
+    [ "EndReached", "classVideoControls.html#afd33eeadf6e39e33d108769384b5d12e", null ],
+    [ "videoPlayer", "classVideoControls.html#a65706f5ae6f2e7436ca97caf0bdda5cb", null ],
+    [ "restartButton", "classVideoControls.html#ab6f04df6b7cda391a2ccd0957a73d0f7", null ],
+    [ "continuteButton", "classVideoControls.html#add9cfab9a602c4f7ba9a8ab4d79c673e", null ],
+    [ "isDone", "classVideoControls.html#a1864911939fa31b24a1fc42e514709ec", null ],
+    [ "skipAfterRestart", "classVideoControls.html#ac74d8f7ed117760f5cea6bf097c84872", null ]
 ];

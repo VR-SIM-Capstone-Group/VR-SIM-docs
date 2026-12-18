@@ -94,6 +94,7 @@ $(document).ready(function(){initNavTree('classObservationManager.html',''); ini
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pac-methods">Package Functions</a> &#124;
 <a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classObservationManager-members.html">List of all members</a>  </div>
@@ -111,7 +112,7 @@ Inheritance diagram for ObservationManager:</div>
 <div class="dynheader">
 Collaboration diagram for ObservationManager:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager__coll__graph.svg" width="1700" height="900"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager__coll__graph.svg" width="1855" height="1147"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -122,72 +123,75 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ade28f21df6e9e84ac268747563b0e43e" id="r_ade28f21df6e9e84ac268747563b0e43e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">SetupTrial</a> (int pairA, int pairB)</td></tr>
-<tr class="memdesc:ade28f21df6e9e84ac268747563b0e43e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepares the clipboard for a paired choice trial: only the two offered toys can be tapped, and only once.  <br /></td></tr>
-<tr class="separator:ade28f21df6e9e84ac268747563b0e43e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0f7587e7b05a36ddc70c9cd4aef7e7b9" id="r_a0f7587e7b05a36ddc70c9cd4aef7e7b9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex</a> (int index)</td></tr>
-<tr class="memdesc:a0f7587e7b05a36ddc70c9cd4aef7e7b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clipboard button handler.  <br /></td></tr>
-<tr class="separator:a0f7587e7b05a36ddc70c9cd4aef7e7b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0ea50f5ae0f47c4e2757fd7b9ab510ff" id="r_a0ea50f5ae0f47c4e2757fd7b9ab510ff"><td class="memItemLeft" align="right" valign="top">internal void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a0ea50f5ae0f47c4e2757fd7b9ab510ff">printResults</a> (float totalCycles)</td></tr>
-<tr class="memdesc:a0ea50f5ae0f47c4e2757fd7b9ab510ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows each toy's observed percentage on the ranking screen (free operant assessment).  <br /></td></tr>
-<tr class="separator:a0ea50f5ae0f47c4e2757fd7b9ab510ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a57f0d6a5c74918b84de42caf46bab791" id="r_a57f0d6a5c74918b84de42caf46bab791"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine</a> ()</td></tr>
-<tr class="memdesc:a57f0d6a5c74918b84de42caf46bab791"><td class="mdescLeft">&#160;</td><td class="mdescRight">Free operant observation loop: every interval, credits the selected toy with play time and logs the correct answer.  <br /></td></tr>
-<tr class="separator:a57f0d6a5c74918b84de42caf46bab791"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab7a99791d3ee73d7f61c699570421496" id="r_ab7a99791d3ee73d7f61c699570421496"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">LogTrialResult</a> (int trialNumber, int pairA, int pairB)</td></tr>
-<tr class="memdesc:ab7a99791d3ee73d7f61c699570421496"><td class="mdescLeft">&#160;</td><td class="mdescRight">Logs the user's answer for a paired choice trial and resets the clipboard for the next one.  <br /></td></tr>
-<tr class="separator:ab7a99791d3ee73d7f61c699570421496"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2647f48c3db67ecfb94dd42c6411598" id="r_ae2647f48c3db67ecfb94dd42c6411598"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">SetupTrial</a> (int pairA, int pairB)</td></tr>
+<tr class="memdesc:ae2647f48c3db67ecfb94dd42c6411598"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepares the clipboard for a paired choice trial: only the two offered toys can be tapped, and only once.  <br /></td></tr>
+<tr class="separator:ae2647f48c3db67ecfb94dd42c6411598"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed4817d24d9f6e9bb1122e995f59b0c2" id="r_aed4817d24d9f6e9bb1122e995f59b0c2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex</a> (int index)</td></tr>
+<tr class="memdesc:aed4817d24d9f6e9bb1122e995f59b0c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clipboard button handler.  <br /></td></tr>
+<tr class="separator:aed4817d24d9f6e9bb1122e995f59b0c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a495b7951052cc369ef5b40eb8e38c481" id="r_a495b7951052cc369ef5b40eb8e38c481"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine</a> ()</td></tr>
+<tr class="memdesc:a495b7951052cc369ef5b40eb8e38c481"><td class="mdescLeft">&#160;</td><td class="mdescRight">Free operant observation loop: every interval, credits the selected toy with play time and logs the correct answer.  <br /></td></tr>
+<tr class="separator:a495b7951052cc369ef5b40eb8e38c481"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5244001335b1d437be9d548aecda412f" id="r_a5244001335b1d437be9d548aecda412f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">LogTrialResult</a> (int trialNumber, int pairA, int pairB)</td></tr>
+<tr class="memdesc:a5244001335b1d437be9d548aecda412f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Logs the user's answer for a paired choice trial and resets the clipboard for the next one.  <br /></td></tr>
+<tr class="separator:a5244001335b1d437be9d548aecda412f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a4dbdea6994b11d19c46b15cee134e70f" id="r_a4dbdea6994b11d19c46b15cee134e70f"><td class="memItemLeft" align="right" valign="top">class <a class="el" href="classObservationManager_1_1Entry.html">ObservationManager::Entry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a4dbdea6994b11d19c46b15cee134e70f">calculator</a></td></tr>
-<tr class="separator:a4dbdea6994b11d19c46b15cee134e70f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abedb50d2f27dfd2c97d25b8217685342" id="r_abedb50d2f27dfd2c97d25b8217685342"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classObservationManager_1_1Entry.html">Entry</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#abedb50d2f27dfd2c97d25b8217685342">entries</a> = new List&lt;<a class="el" href="classObservationManager_1_1Entry.html">Entry</a>&gt;()</td></tr>
-<tr class="separator:abedb50d2f27dfd2c97d25b8217685342"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af486416c241bf9373784a52a7666155a" id="r_af486416c241bf9373784a52a7666155a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#af486416c241bf9373784a52a7666155a">observationIndex</a> = -1</td></tr>
-<tr class="memdesc:af486416c241bf9373784a52a7666155a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The 0 based index of the toy being observed.  <br /></td></tr>
-<tr class="separator:af486416c241bf9373784a52a7666155a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa8f4398247aaeebe742c4937007e31a" id="r_aaa8f4398247aaeebe742c4937007e31a"><td class="memItemLeft" align="right" valign="top">List&lt; Image &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#aaa8f4398247aaeebe742c4937007e31a">buttons</a></td></tr>
-<tr class="separator:aaa8f4398247aaeebe742c4937007e31a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a745e7f6fc410ec6499fdbfbe0c4672c7" id="r_a745e7f6fc410ec6499fdbfbe0c4672c7"><td class="memItemLeft" align="right" valign="top">Image&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a745e7f6fc410ec6499fdbfbe0c4672c7">lastButton</a></td></tr>
-<tr class="separator:a745e7f6fc410ec6499fdbfbe0c4672c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1207f60b4ef5c910532275bf6b3e3478" id="r_a1207f60b4ef5c910532275bf6b3e3478"><td class="memItemLeft" align="right" valign="top">TMP_Text[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a1207f60b4ef5c910532275bf6b3e3478">obseredResults</a></td></tr>
-<tr class="separator:a1207f60b4ef5c910532275bf6b3e3478"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af691d5766678d49afb6dd2ea42770a9c" id="r_af691d5766678d49afb6dd2ea42770a9c"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#af691d5766678d49afb6dd2ea42770a9c">pencilSound</a></td></tr>
-<tr class="separator:af691d5766678d49afb6dd2ea42770a9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af3df9745339562809c60f99fae935a61" id="r_af3df9745339562809c60f99fae935a61"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#af3df9745339562809c60f99fae935a61">ding</a></td></tr>
-<tr class="separator:af3df9745339562809c60f99fae935a61"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5065b08eaa37f4999f0ee6db305c26a7" id="r_a5065b08eaa37f4999f0ee6db305c26a7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSimulationManager.html">SimulationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a5065b08eaa37f4999f0ee6db305c26a7">simulationManager</a></td></tr>
-<tr class="separator:a5065b08eaa37f4999f0ee6db305c26a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adedd81c56314f791763cf4ac7a927b4a" id="r_adedd81c56314f791763cf4ac7a927b4a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSimulationManager.html">SimulationManager</a> <a class="el" href="classObservationManager_1_1Entry.html">Entry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#adedd81c56314f791763cf4ac7a927b4a">recordedEntry</a></td></tr>
-<tr class="separator:adedd81c56314f791763cf4ac7a927b4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a12af45a79f45107a434ad440606e4e5c" id="r_a12af45a79f45107a434ad440606e4e5c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a12af45a79f45107a434ad440606e4e5c">currentIndex</a> = 0</td></tr>
-<tr class="separator:a12af45a79f45107a434ad440606e4e5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2053bcc4289a3f46b065ab430f64fe16" id="r_a2053bcc4289a3f46b065ab430f64fe16"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a2053bcc4289a3f46b065ab430f64fe16">persistentSelection</a> = false</td></tr>
-<tr class="separator:a2053bcc4289a3f46b065ab430f64fe16"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52998cb2f9c76b0ae7635a4d0dad36f5" id="r_a52998cb2f9c76b0ae7635a4d0dad36f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCalculatorManager.html">CalculatorManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a52998cb2f9c76b0ae7635a4d0dad36f5">calculator</a></td></tr>
+<tr class="separator:a52998cb2f9c76b0ae7635a4d0dad36f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf138b8f7b458eb0326e91ed202224d5" id="r_adf138b8f7b458eb0326e91ed202224d5"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classObservationManager_1_1Entry.html">Entry</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#adf138b8f7b458eb0326e91ed202224d5">entries</a> = new List&lt;<a class="el" href="classObservationManager_1_1Entry.html">Entry</a>&gt;()</td></tr>
+<tr class="separator:adf138b8f7b458eb0326e91ed202224d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47e57bc3bffdc4e2c25235c5aaf73889" id="r_a47e57bc3bffdc4e2c25235c5aaf73889"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a47e57bc3bffdc4e2c25235c5aaf73889">observationIndex</a> = -1</td></tr>
+<tr class="memdesc:a47e57bc3bffdc4e2c25235c5aaf73889"><td class="mdescLeft">&#160;</td><td class="mdescRight">The 0 based index of the toy being observed.  <br /></td></tr>
+<tr class="separator:a47e57bc3bffdc4e2c25235c5aaf73889"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6714769676524507b6262cff0853d0eb" id="r_a6714769676524507b6262cff0853d0eb"><td class="memItemLeft" align="right" valign="top">List&lt; Image &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a6714769676524507b6262cff0853d0eb">buttons</a></td></tr>
+<tr class="separator:a6714769676524507b6262cff0853d0eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f4fec3f4e83437fd81a437fb21cc97e" id="r_a3f4fec3f4e83437fd81a437fb21cc97e"><td class="memItemLeft" align="right" valign="top">Image&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a3f4fec3f4e83437fd81a437fb21cc97e">lastButton</a></td></tr>
+<tr class="separator:a3f4fec3f4e83437fd81a437fb21cc97e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a547a82e683ca2ec19ed13273877cbecf" id="r_a547a82e683ca2ec19ed13273877cbecf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSimulationManager_1_1Entry.html">SimulationManager.Entry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a547a82e683ca2ec19ed13273877cbecf">recordedEntry</a></td></tr>
+<tr class="separator:a547a82e683ca2ec19ed13273877cbecf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19cdffe3583f0ebed5ea97384dec64cb" id="r_a19cdffe3583f0ebed5ea97384dec64cb"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a19cdffe3583f0ebed5ea97384dec64cb">currentIndex</a> = 0</td></tr>
+<tr class="separator:a19cdffe3583f0ebed5ea97384dec64cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6da0314934840925dea99dffc0127904" id="r_a6da0314934840925dea99dffc0127904"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a6da0314934840925dea99dffc0127904">persistentSelection</a> = false</td></tr>
+<tr class="separator:a6da0314934840925dea99dffc0127904"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pac-methods" name="pac-methods"></a>
+Package Functions</h2></td></tr>
+<tr class="memitem:a21456a9dcfb430484592c437dea46841" id="r_a21456a9dcfb430484592c437dea46841"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a21456a9dcfb430484592c437dea46841">printResults</a> (float totalCycles)</td></tr>
+<tr class="memdesc:a21456a9dcfb430484592c437dea46841"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows each toy's observed percentage on the ranking screen (free operant assessment).  <br /></td></tr>
+<tr class="separator:a21456a9dcfb430484592c437dea46841"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
-<tr class="memitem:af3f6af2e61ecb3ce11561f0512389824" id="r_af3f6af2e61ecb3ce11561f0512389824"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#af3f6af2e61ecb3ce11561f0512389824">Update</a> ()</td></tr>
-<tr class="memdesc:af3f6af2e61ecb3ce11561f0512389824"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unused; observations are recorded by ObserverCoroutine.  <br /></td></tr>
-<tr class="separator:af3f6af2e61ecb3ce11561f0512389824"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a034e85c9cb1340f359cf183c40e428eb" id="r_a034e85c9cb1340f359cf183c40e428eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a034e85c9cb1340f359cf183c40e428eb">Update</a> ()</td></tr>
+<tr class="memdesc:a034e85c9cb1340f359cf183c40e428eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unused; observations are recorded by ObserverCoroutine.  <br /></td></tr>
+<tr class="separator:a034e85c9cb1340f359cf183c40e428eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a4719e0d18fb872fbfd3370f8b09a7d3d" id="r_a4719e0d18fb872fbfd3370f8b09a7d3d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a4719e0d18fb872fbfd3370f8b09a7d3d">cyclesCount</a> = 0</td></tr>
-<tr class="separator:a4719e0d18fb872fbfd3370f8b09a7d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac602c059dc8a08dfbef9fbfffff717bb" id="r_ac602c059dc8a08dfbef9fbfffff717bb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#ac602c059dc8a08dfbef9fbfffff717bb">trialMode</a> = false</td></tr>
-<tr class="separator:ac602c059dc8a08dfbef9fbfffff717bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7ca8a717b712a92c83f57890bf9006de" id="r_a7ca8a717b712a92c83f57890bf9006de"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a7ca8a717b712a92c83f57890bf9006de">choiceLocked</a> = false</td></tr>
-<tr class="separator:a7ca8a717b712a92c83f57890bf9006de"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a53b703ae6786ea6728f4c0b6f008b223" id="r_a53b703ae6786ea6728f4c0b6f008b223"><td class="memItemLeft" align="right" valign="top">int[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a53b703ae6786ea6728f4c0b6f008b223">offered</a> = new int[0]</td></tr>
-<tr class="separator:a53b703ae6786ea6728f4c0b6f008b223"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afcd2d9c20537e2804daa4c575d55f7a0" id="r_afcd2d9c20537e2804daa4c575d55f7a0"><td class="memItemLeft" align="right" valign="top">TMP_Text[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#afcd2d9c20537e2804daa4c575d55f7a0">obseredResults</a></td></tr>
+<tr class="separator:afcd2d9c20537e2804daa4c575d55f7a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3585f5e28bbc2da17471fac204a7d515" id="r_a3585f5e28bbc2da17471fac204a7d515"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a3585f5e28bbc2da17471fac204a7d515">pencilSound</a></td></tr>
+<tr class="separator:a3585f5e28bbc2da17471fac204a7d515"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54451ec5e061300ba027fdd01c815f92" id="r_a54451ec5e061300ba027fdd01c815f92"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a54451ec5e061300ba027fdd01c815f92">ding</a></td></tr>
+<tr class="separator:a54451ec5e061300ba027fdd01c815f92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0c54694561e37b2fb24f4ff2c8f224a" id="r_ae0c54694561e37b2fb24f4ff2c8f224a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSimulationManager.html">SimulationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#ae0c54694561e37b2fb24f4ff2c8f224a">simulationManager</a></td></tr>
+<tr class="separator:ae0c54694561e37b2fb24f4ff2c8f224a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2296553cedfaa67c28e5c5eadb7306a7" id="r_a2296553cedfaa67c28e5c5eadb7306a7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a2296553cedfaa67c28e5c5eadb7306a7">cyclesCount</a> = 0</td></tr>
+<tr class="separator:a2296553cedfaa67c28e5c5eadb7306a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a191a031f189ae53f5ee2c2d7edc2634f" id="r_a191a031f189ae53f5ee2c2d7edc2634f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a191a031f189ae53f5ee2c2d7edc2634f">trialMode</a> = false</td></tr>
+<tr class="separator:a191a031f189ae53f5ee2c2d7edc2634f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1e9f8eeedbfb174a8f73504359dc5bc" id="r_ad1e9f8eeedbfb174a8f73504359dc5bc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#ad1e9f8eeedbfb174a8f73504359dc5bc">choiceLocked</a> = false</td></tr>
+<tr class="separator:ad1e9f8eeedbfb174a8f73504359dc5bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d45aa806ca711edb0a83b08c456b2c6" id="r_a7d45aa806ca711edb0a83b08c456b2c6"><td class="memItemLeft" align="right" valign="top">int[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classObservationManager.html#a7d45aa806ca711edb0a83b08c456b2c6">offered</a> = new int[0]</td></tr>
+<tr class="separator:a7d45aa806ca711edb0a83b08c456b2c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Records the user's observations from the clipboard buttons. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="af3f6af2e61ecb3ce11561f0512389824" name="af3f6af2e61ecb3ce11561f0512389824"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af3f6af2e61ecb3ce11561f0512389824">&#9670;&#160;</a></span>Update()</h2>
+<a id="a034e85c9cb1340f359cf183c40e428eb" name="a034e85c9cb1340f359cf183c40e428eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a034e85c9cb1340f359cf183c40e428eb">&#9670;&#160;</a></span>Update()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -196,7 +200,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ObservationManager::Update </td>
+          <td class="memname">void ObservationManager.Update </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -213,14 +217,14 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ade28f21df6e9e84ac268747563b0e43e" name="ade28f21df6e9e84ac268747563b0e43e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade28f21df6e9e84ac268747563b0e43e">&#9670;&#160;</a></span>SetupTrial()</h2>
+<a id="ae2647f48c3db67ecfb94dd42c6411598" name="ae2647f48c3db67ecfb94dd42c6411598"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2647f48c3db67ecfb94dd42c6411598">&#9670;&#160;</a></span>SetupTrial()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ObservationManager::SetupTrial </td>
+          <td class="memname">void ObservationManager.SetupTrial </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>pairA</em>, </td>
@@ -248,25 +252,25 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classObservationManager.html#aaa8f4398247aaeebe742c4937007e31a">buttons</a>, <a class="el" href="classObservationManager.html#a7ca8a717b712a92c83f57890bf9006de">choiceLocked</a>, <a class="el" href="classObservationManager.html#a745e7f6fc410ec6499fdbfbe0c4672c7">lastButton</a>, <a class="el" href="classObservationManager.html#af486416c241bf9373784a52a7666155a">observationIndex</a>, <a class="el" href="classObservationManager.html#a53b703ae6786ea6728f4c0b6f008b223">offered</a>, and <a class="el" href="classObservationManager.html#ac602c059dc8a08dfbef9fbfffff717bb">trialMode</a>.</p>
+<p class="reference">References <a class="el" href="classObservationManager.html#a6714769676524507b6262cff0853d0eb">buttons</a>, <a class="el" href="classObservationManager.html#ad1e9f8eeedbfb174a8f73504359dc5bc">choiceLocked</a>, <a class="el" href="classObservationManager.html#a3f4fec3f4e83437fd81a437fb21cc97e">lastButton</a>, <a class="el" href="classObservationManager.html#a47e57bc3bffdc4e2c25235c5aaf73889">observationIndex</a>, <a class="el" href="classObservationManager.html#a7d45aa806ca711edb0a83b08c456b2c6">offered</a>, and <a class="el" href="classObservationManager.html#a191a031f189ae53f5ee2c2d7edc2634f">trialMode</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">PairedChoiceTrial::RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">PairedChoiceTrial.RunTrial()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_ade28f21df6e9e84ac268747563b0e43e_icgraph.svg" width="548" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_ae2647f48c3db67ecfb94dd42c6411598_icgraph.svg" width="984" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a0f7587e7b05a36ddc70c9cd4aef7e7b9" name="a0f7587e7b05a36ddc70c9cd4aef7e7b9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0f7587e7b05a36ddc70c9cd4aef7e7b9">&#9670;&#160;</a></span>setObservationIndex()</h2>
+<a id="aed4817d24d9f6e9bb1122e995f59b0c2" name="aed4817d24d9f6e9bb1122e995f59b0c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed4817d24d9f6e9bb1122e995f59b0c2">&#9670;&#160;</a></span>setObservationIndex()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ObservationManager::setObservationIndex </td>
+          <td class="memname">void ObservationManager.setObservationIndex </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>index</em></td><td>)</td>
@@ -284,31 +288,39 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classObservationManager.html#aaa8f4398247aaeebe742c4937007e31a">buttons</a>, <a class="el" href="classObservationManager.html#a7ca8a717b712a92c83f57890bf9006de">choiceLocked</a>, <a class="el" href="classObservationManager.html#a745e7f6fc410ec6499fdbfbe0c4672c7">lastButton</a>, <a class="el" href="classObservationManager.html#af486416c241bf9373784a52a7666155a">observationIndex</a>, <a class="el" href="classObservationManager.html#a53b703ae6786ea6728f4c0b6f008b223">offered</a>, <a class="el" href="classObservationManager.html#af691d5766678d49afb6dd2ea42770a9c">pencilSound</a>, and <a class="el" href="classObservationManager.html#ac602c059dc8a08dfbef9fbfffff717bb">trialMode</a>.</p>
+<p class="reference">References <a class="el" href="classObservationManager.html#a6714769676524507b6262cff0853d0eb">buttons</a>, <a class="el" href="classObservationManager.html#ad1e9f8eeedbfb174a8f73504359dc5bc">choiceLocked</a>, <a class="el" href="classObservationManager.html#a3f4fec3f4e83437fd81a437fb21cc97e">lastButton</a>, <a class="el" href="classObservationManager.html#a47e57bc3bffdc4e2c25235c5aaf73889">observationIndex</a>, <a class="el" href="classObservationManager.html#a7d45aa806ca711edb0a83b08c456b2c6">offered</a>, <a class="el" href="classObservationManager.html#a3585f5e28bbc2da17471fac204a7d515">pencilSound</a>, and <a class="el" href="classObservationManager.html#a191a031f189ae53f5ee2c2d7edc2634f">trialMode</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classButtonWalkthrough.html#a90358541d745e2115b4e1eecb889959d">ButtonWalkthrough::ResetWalkthrough()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classButtonWalkthrough.html#a37eb0d67968885d0e221d6a0ee379318">ButtonWalkthrough.ResetWalkthrough()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a0f7587e7b05a36ddc70c9cd4aef7e7b9_icgraph.svg" width="379" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_aed4817d24d9f6e9bb1122e995f59b0c2_icgraph.svg" width="590" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a0ea50f5ae0f47c4e2757fd7b9ab510ff" name="a0ea50f5ae0f47c4e2757fd7b9ab510ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0ea50f5ae0f47c4e2757fd7b9ab510ff">&#9670;&#160;</a></span>printResults()</h2>
+<a id="a21456a9dcfb430484592c437dea46841" name="a21456a9dcfb430484592c437dea46841"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21456a9dcfb430484592c437dea46841">&#9670;&#160;</a></span>printResults()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">internal void ObservationManager::printResults </td>
+          <td class="memname">void ObservationManager.printResults </td>
           <td>(</td>
           <td class="paramtype">float&#160;</td>
           <td class="paramname"><em>totalCycles</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">package</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Shows each toy's observed percentage on the ranking screen (free operant assessment). </p>
@@ -319,25 +331,25 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classObservationManager.html#a4dbdea6994b11d19c46b15cee134e70f">calculator</a>, <a class="el" href="classObservationManager.html#abedb50d2f27dfd2c97d25b8217685342">entries</a>, <a class="el" href="classObservationManager.html#a1207f60b4ef5c910532275bf6b3e3478">obseredResults</a>, <a class="el" href="classSimulationManager.html#a858ce09b345518f3454d0428bfa52794">SimulationManager::observedPercentCycles</a>, and <a class="el" href="classObservationManager.html#a5065b08eaa37f4999f0ee6db305c26a7">simulationManager</a>.</p>
+<p class="reference">References <a class="el" href="classCalculatorManager.html#addc9106916218c75a14502309b178f41">CalculatorManager.calcProbs</a>, <a class="el" href="classObservationManager.html#a52998cb2f9c76b0ae7635a4d0dad36f5">calculator</a>, <a class="el" href="classObservationManager.html#adf138b8f7b458eb0326e91ed202224d5">entries</a>, <a class="el" href="classObservationManager.html#afcd2d9c20537e2804daa4c575d55f7a0">obseredResults</a>, <a class="el" href="classSimulationManager.html#a4bced74b55aa07165f6b959bd9f12216">SimulationManager.observedPercentCycles</a>, and <a class="el" href="classObservationManager.html#ae0c54694561e37b2fb24f4ff2c8f224a">simulationManager</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">CalculatorManager::Calculate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">CalculatorManager.Calculate()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a0ea50f5ae0f47c4e2757fd7b9ab510ff_icgraph.svg" width="371" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a21456a9dcfb430484592c437dea46841_icgraph.svg" width="459" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a57f0d6a5c74918b84de42caf46bab791" name="a57f0d6a5c74918b84de42caf46bab791"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a57f0d6a5c74918b84de42caf46bab791">&#9670;&#160;</a></span>ObserverCoroutine()</h2>
+<a id="a495b7951052cc369ef5b40eb8e38c481" name="a495b7951052cc369ef5b40eb8e38c481"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a495b7951052cc369ef5b40eb8e38c481">&#9670;&#160;</a></span>ObserverCoroutine()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator ObservationManager::ObserverCoroutine </td>
+          <td class="memname">IEnumerator ObservationManager.ObserverCoroutine </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -348,30 +360,30 @@ Here is the caller graph for this function:</div>
 <p>Free operant observation loop: every interval, credits the selected toy with play time and logs the correct answer. </p>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">References <a class="el" href="classObservationManager.html#a4dbdea6994b11d19c46b15cee134e70f">calculator</a>, <a class="el" href="classObservationManager.html#a12af45a79f45107a434ad440606e4e5c">currentIndex</a>, <a class="el" href="classObservationManager.html#a4719e0d18fb872fbfd3370f8b09a7d3d">cyclesCount</a>, <a class="el" href="classObservationManager.html#abedb50d2f27dfd2c97d25b8217685342">entries</a>, <a class="el" href="classSimulationManager.html#a252601c582666c4cb31427204af3dc70">SimulationManager::entries</a>, <a class="el" href="classObservationManager.html#a745e7f6fc410ec6499fdbfbe0c4672c7">lastButton</a>, <a class="el" href="classObservationManager.html#af486416c241bf9373784a52a7666155a">observationIndex</a>, <a class="el" href="classSimulationManager.html#a19fd1faea0c0f736cd71c6e3d5546e46">SimulationManager::overtime</a>, <a class="el" href="classObservationManager.html#a2053bcc4289a3f46b065ab430f64fe16">persistentSelection</a>, <a class="el" href="classObservationManager.html#adedd81c56314f791763cf4ac7a927b4a">recordedEntry</a>, <a class="el" href="classSimulationManager.html#adf88a826137742aeae81dc263b537c3a">SimulationManager::secondsPerCycle</a>, <a class="el" href="classObservationManager.html#a5065b08eaa37f4999f0ee6db305c26a7">simulationManager</a>, <a class="el" href="classSimulationManager.html#a8886a579439717e5558941724ec7f22d">SimulationManager::timeStarted</a>, <a class="el" href="classSimulationManager.html#adae4c21c2d76479b0cd8a9ad726a1a95">SimulationManager::totalCycles</a>, <a class="el" href="classLogData.html#a63a64c80e2ed10104a751a2247781f2c">LogData::WriteSimulator()</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classObservationManager.html#a52998cb2f9c76b0ae7635a4d0dad36f5">calculator</a>, <a class="el" href="classObservationManager.html#a19cdffe3583f0ebed5ea97384dec64cb">currentIndex</a>, <a class="el" href="classObservationManager.html#a2296553cedfaa67c28e5c5eadb7306a7">cyclesCount</a>, <a class="el" href="classObservationManager.html#adf138b8f7b458eb0326e91ed202224d5">entries</a>, <a class="el" href="classSimulationManager.html#a0d2d759b811ba789b80fd984479c2665">SimulationManager.entries</a>, <a class="el" href="classCalculatorManager.html#aeec969fbdae574e0c53205601b077a1d">CalculatorManager.IncreseBlockIndex()</a>, <a class="el" href="classObservationManager.html#a3f4fec3f4e83437fd81a437fb21cc97e">lastButton</a>, <a class="el" href="classObservationManager.html#a47e57bc3bffdc4e2c25235c5aaf73889">observationIndex</a>, <a class="el" href="classSimulationManager.html#a6abb0e5186f9a0505a2cbe656f85a120">SimulationManager.overtime</a>, <a class="el" href="classObservationManager.html#a6da0314934840925dea99dffc0127904">persistentSelection</a>, <a class="el" href="classObservationManager.html#a547a82e683ca2ec19ed13273877cbecf">recordedEntry</a>, <a class="el" href="classSimulationManager.html#a3a10f1c0db25421f0eb7da6eeea550c2">SimulationManager.secondsPerCycle</a>, <a class="el" href="classCalculatorManager.html#a3cd9bbee64d09c10b2b15d929f08dce8">CalculatorManager.SelectToy()</a>, <a class="el" href="classObservationManager.html#ae0c54694561e37b2fb24f4ff2c8f224a">simulationManager</a>, <a class="el" href="classSimulationManager.html#a7b65c309b3c2b4df02489595c93d1cd6">SimulationManager.timeStarted</a>, <a class="el" href="classSimulationManager.html#aa7c533717f1b097fecf59aa372b9232e">SimulationManager.totalCycles</a>, <a class="el" href="classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2">LogData.WriteSimulator()</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classSimulationManager.html#a02b535b507b519fda7196b6185e545f4">SimulationManager::DelayedStart()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classSimulationManager.html#a607dc2044a468834f963b50fa47110c2">SimulationManager.DelayedStart()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a57f0d6a5c74918b84de42caf46bab791_cgraph.svg" width="400" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a495b7951052cc369ef5b40eb8e38c481_cgraph.svg" width="490" height="200"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a57f0d6a5c74918b84de42caf46bab791_icgraph.svg" width="580" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a495b7951052cc369ef5b40eb8e38c481_icgraph.svg" width="786" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ab7a99791d3ee73d7f61c699570421496" name="ab7a99791d3ee73d7f61c699570421496"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7a99791d3ee73d7f61c699570421496">&#9670;&#160;</a></span>LogTrialResult()</h2>
+<a id="a5244001335b1d437be9d548aecda412f" name="a5244001335b1d437be9d548aecda412f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5244001335b1d437be9d548aecda412f">&#9670;&#160;</a></span>LogTrialResult()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ObservationManager::LogTrialResult </td>
+          <td class="memname">void ObservationManager.LogTrialResult </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>trialNumber</em>, </td>
@@ -406,217 +418,107 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classObservationManager.html#aaa8f4398247aaeebe742c4937007e31a">buttons</a>, <a class="el" href="classObservationManager.html#a7ca8a717b712a92c83f57890bf9006de">choiceLocked</a>, <a class="el" href="classObservationManager.html#a745e7f6fc410ec6499fdbfbe0c4672c7">lastButton</a>, <a class="el" href="classObservationManager.html#af486416c241bf9373784a52a7666155a">observationIndex</a>, <a class="el" href="classObservationManager.html#a53b703ae6786ea6728f4c0b6f008b223">offered</a>, <a class="el" href="classObservationManager.html#ac602c059dc8a08dfbef9fbfffff717bb">trialMode</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classObservationManager.html#a6714769676524507b6262cff0853d0eb">buttons</a>, <a class="el" href="classObservationManager.html#ad1e9f8eeedbfb174a8f73504359dc5bc">choiceLocked</a>, <a class="el" href="classObservationManager.html#a3f4fec3f4e83437fd81a437fb21cc97e">lastButton</a>, <a class="el" href="classObservationManager.html#a47e57bc3bffdc4e2c25235c5aaf73889">observationIndex</a>, <a class="el" href="classObservationManager.html#a7d45aa806ca711edb0a83b08c456b2c6">offered</a>, <a class="el" href="classObservationManager.html#a191a031f189ae53f5ee2c2d7edc2634f">trialMode</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">PairedChoiceTrial::RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">PairedChoiceTrial.RunTrial()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_ab7a99791d3ee73d7f61c699570421496_cgraph.svg" width="367" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a5244001335b1d437be9d548aecda412f_cgraph.svg" width="415" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_ab7a99791d3ee73d7f61c699570421496_icgraph.svg" width="548" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classObservationManager_a5244001335b1d437be9d548aecda412f_icgraph.svg" width="996" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a4dbdea6994b11d19c46b15cee134e70f" name="a4dbdea6994b11d19c46b15cee134e70f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4dbdea6994b11d19c46b15cee134e70f">&#9670;&#160;</a></span>calculator</h2>
+<a id="a52998cb2f9c76b0ae7635a4d0dad36f5" name="a52998cb2f9c76b0ae7635a4d0dad36f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52998cb2f9c76b0ae7635a4d0dad36f5">&#9670;&#160;</a></span>calculator</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">class <a class="el" href="classObservationManager_1_1Entry.html">ObservationManager::Entry</a> ObservationManager::calculator</td>
+          <td class="memname"><a class="el" href="classCalculatorManager.html">CalculatorManager</a> ObservationManager.calculator</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>, and <a class="el" href="classObservationManager.html#a0ea50f5ae0f47c4e2757fd7b9ab510ff">printResults()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>, and <a class="el" href="classObservationManager.html#a21456a9dcfb430484592c437dea46841">printResults()</a>.</p>
 
 </div>
 </div>
-<a id="abedb50d2f27dfd2c97d25b8217685342" name="abedb50d2f27dfd2c97d25b8217685342"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abedb50d2f27dfd2c97d25b8217685342">&#9670;&#160;</a></span>entries</h2>
+<a id="adf138b8f7b458eb0326e91ed202224d5" name="adf138b8f7b458eb0326e91ed202224d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf138b8f7b458eb0326e91ed202224d5">&#9670;&#160;</a></span>entries</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;<a class="el" href="classObservationManager_1_1Entry.html">Entry</a>&gt; ObservationManager::entries = new List&lt;<a class="el" href="classObservationManager_1_1Entry.html">Entry</a>&gt;()</td>
+          <td class="memname">List&lt;<a class="el" href="classObservationManager_1_1Entry.html">Entry</a>&gt; ObservationManager.entries = new List&lt;<a class="el" href="classObservationManager_1_1Entry.html">Entry</a>&gt;()</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classSimulationManager.html#aa7f8c52b0d1253fb4ce04ba745cb9bda">SimulationManager::copyEntriesToObserver()</a>, <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>, and <a class="el" href="classObservationManager.html#a0ea50f5ae0f47c4e2757fd7b9ab510ff">printResults()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classSimulationManager.html#a43f0ba4c5b24bc148471462fc5353ab7">SimulationManager.copyEntriesToObserver()</a>, <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>, and <a class="el" href="classObservationManager.html#a21456a9dcfb430484592c437dea46841">printResults()</a>.</p>
 
 </div>
 </div>
-<a id="af486416c241bf9373784a52a7666155a" name="af486416c241bf9373784a52a7666155a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af486416c241bf9373784a52a7666155a">&#9670;&#160;</a></span>observationIndex</h2>
+<a id="a47e57bc3bffdc4e2c25235c5aaf73889" name="a47e57bc3bffdc4e2c25235c5aaf73889"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47e57bc3bffdc4e2c25235c5aaf73889">&#9670;&#160;</a></span>observationIndex</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int ObservationManager::observationIndex = -1</td>
+          <td class="memname">int ObservationManager.observationIndex = -1</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>The 0 based index of the toy being observed. </p>
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>, <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">PairedChoiceTrial::RunTrial()</a>, <a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">SetupTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>, <a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">SetupTrial()</a>.</p>
 
 </div>
 </div>
-<a id="aaa8f4398247aaeebe742c4937007e31a" name="aaa8f4398247aaeebe742c4937007e31a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaa8f4398247aaeebe742c4937007e31a">&#9670;&#160;</a></span>buttons</h2>
+<a id="a6714769676524507b6262cff0853d0eb" name="a6714769676524507b6262cff0853d0eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6714769676524507b6262cff0853d0eb">&#9670;&#160;</a></span>buttons</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;Image&gt; ObservationManager::buttons</td>
+          <td class="memname">List&lt;Image&gt; ObservationManager.buttons</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">SetupTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">SetupTrial()</a>.</p>
 
 </div>
 </div>
-<a id="a745e7f6fc410ec6499fdbfbe0c4672c7" name="a745e7f6fc410ec6499fdbfbe0c4672c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a745e7f6fc410ec6499fdbfbe0c4672c7">&#9670;&#160;</a></span>lastButton</h2>
+<a id="a3f4fec3f4e83437fd81a437fb21cc97e" name="a3f4fec3f4e83437fd81a437fb21cc97e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f4fec3f4e83437fd81a437fb21cc97e">&#9670;&#160;</a></span>lastButton</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Image ObservationManager::lastButton</td>
+          <td class="memname">Image ObservationManager.lastButton</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>, <a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">SetupTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>, <a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">SetupTrial()</a>.</p>
 
 </div>
 </div>
-<a id="a1207f60b4ef5c910532275bf6b3e3478" name="a1207f60b4ef5c910532275bf6b3e3478"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1207f60b4ef5c910532275bf6b3e3478">&#9670;&#160;</a></span>obseredResults</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">TMP_Text [] ObservationManager::obseredResults</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a0ea50f5ae0f47c4e2757fd7b9ab510ff">printResults()</a>.</p>
-
-</div>
-</div>
-<a id="af691d5766678d49afb6dd2ea42770a9c" name="af691d5766678d49afb6dd2ea42770a9c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af691d5766678d49afb6dd2ea42770a9c">&#9670;&#160;</a></span>pencilSound</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">AudioSource ObservationManager::pencilSound</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex()</a>.</p>
-
-</div>
-</div>
-<a id="af3df9745339562809c60f99fae935a61" name="af3df9745339562809c60f99fae935a61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af3df9745339562809c60f99fae935a61">&#9670;&#160;</a></span>ding</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">AudioSource ObservationManager::ding</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a5065b08eaa37f4999f0ee6db305c26a7" name="a5065b08eaa37f4999f0ee6db305c26a7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5065b08eaa37f4999f0ee6db305c26a7">&#9670;&#160;</a></span>simulationManager</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classSimulationManager.html">SimulationManager</a> ObservationManager::simulationManager</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>, and <a class="el" href="classObservationManager.html#a0ea50f5ae0f47c4e2757fd7b9ab510ff">printResults()</a>.</p>
-
-</div>
-</div>
-<a id="adedd81c56314f791763cf4ac7a927b4a" name="adedd81c56314f791763cf4ac7a927b4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adedd81c56314f791763cf4ac7a927b4a">&#9670;&#160;</a></span>recordedEntry</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classSimulationManager.html">SimulationManager</a> <a class="el" href="classObservationManager_1_1Entry.html">Entry</a> ObservationManager::recordedEntry</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classSimulationManager.html#a3736a36657edc61f4a00d30f0f2f0ff3">SimulationManager::GameCoroutine()</a>, and <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>.</p>
-
-</div>
-</div>
-<a id="a12af45a79f45107a434ad440606e4e5c" name="a12af45a79f45107a434ad440606e4e5c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a12af45a79f45107a434ad440606e4e5c">&#9670;&#160;</a></span>currentIndex</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int ObservationManager::currentIndex = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classSimulationManager.html#a02b535b507b519fda7196b6185e545f4">SimulationManager::DelayedStart()</a>, <a class="el" href="classSimulationManager.html#a3736a36657edc61f4a00d30f0f2f0ff3">SimulationManager::GameCoroutine()</a>, and <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>.</p>
-
-</div>
-</div>
-<a id="a2053bcc4289a3f46b065ab430f64fe16" name="a2053bcc4289a3f46b065ab430f64fe16"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2053bcc4289a3f46b065ab430f64fe16">&#9670;&#160;</a></span>persistentSelection</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool ObservationManager::persistentSelection = false</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>.</p>
-
-</div>
-</div>
-<a id="a4719e0d18fb872fbfd3370f8b09a7d3d" name="a4719e0d18fb872fbfd3370f8b09a7d3d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4719e0d18fb872fbfd3370f8b09a7d3d">&#9670;&#160;</a></span>cyclesCount</h2>
+<a id="afcd2d9c20537e2804daa4c575d55f7a0" name="afcd2d9c20537e2804daa4c575d55f7a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcd2d9c20537e2804daa4c575d55f7a0">&#9670;&#160;</a></span>obseredResults</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -625,7 +527,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int ObservationManager::cyclesCount = 0</td>
+          <td class="memname">TMP_Text [] ObservationManager.obseredResults</td>
         </tr>
       </table>
   </td>
@@ -635,12 +537,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791">ObserverCoroutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a21456a9dcfb430484592c437dea46841">printResults()</a>.</p>
 
 </div>
 </div>
-<a id="ac602c059dc8a08dfbef9fbfffff717bb" name="ac602c059dc8a08dfbef9fbfffff717bb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac602c059dc8a08dfbef9fbfffff717bb">&#9670;&#160;</a></span>trialMode</h2>
+<a id="a3585f5e28bbc2da17471fac204a7d515" name="a3585f5e28bbc2da17471fac204a7d515"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3585f5e28bbc2da17471fac204a7d515">&#9670;&#160;</a></span>pencilSound</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -649,7 +551,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool ObservationManager::trialMode = false</td>
+          <td class="memname">AudioSource ObservationManager.pencilSound</td>
         </tr>
       </table>
   </td>
@@ -659,12 +561,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">SetupTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex()</a>.</p>
 
 </div>
 </div>
-<a id="a7ca8a717b712a92c83f57890bf9006de" name="a7ca8a717b712a92c83f57890bf9006de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7ca8a717b712a92c83f57890bf9006de">&#9670;&#160;</a></span>choiceLocked</h2>
+<a id="a54451ec5e061300ba027fdd01c815f92" name="a54451ec5e061300ba027fdd01c815f92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54451ec5e061300ba027fdd01c815f92">&#9670;&#160;</a></span>ding</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -673,7 +575,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool ObservationManager::choiceLocked = false</td>
+          <td class="memname">AudioSource ObservationManager.ding</td>
         </tr>
       </table>
   </td>
@@ -683,12 +585,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">SetupTrial()</a>.</p>
-
 </div>
 </div>
-<a id="a53b703ae6786ea6728f4c0b6f008b223" name="a53b703ae6786ea6728f4c0b6f008b223"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a53b703ae6786ea6728f4c0b6f008b223">&#9670;&#160;</a></span>offered</h2>
+<a id="ae0c54694561e37b2fb24f4ff2c8f224a" name="ae0c54694561e37b2fb24f4ff2c8f224a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0c54694561e37b2fb24f4ff2c8f224a">&#9670;&#160;</a></span>simulationManager</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -697,7 +597,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int [] ObservationManager::offered = new int[0]</td>
+          <td class="memname"><a class="el" href="classSimulationManager.html">SimulationManager</a> ObservationManager.simulationManager</td>
         </tr>
       </table>
   </td>
@@ -707,7 +607,151 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">SetupTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>, and <a class="el" href="classObservationManager.html#a21456a9dcfb430484592c437dea46841">printResults()</a>.</p>
+
+</div>
+</div>
+<a id="a547a82e683ca2ec19ed13273877cbecf" name="a547a82e683ca2ec19ed13273877cbecf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a547a82e683ca2ec19ed13273877cbecf">&#9670;&#160;</a></span>recordedEntry</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSimulationManager_1_1Entry.html">SimulationManager.Entry</a> ObservationManager.recordedEntry</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>.</p>
+
+</div>
+</div>
+<a id="a19cdffe3583f0ebed5ea97384dec64cb" name="a19cdffe3583f0ebed5ea97384dec64cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19cdffe3583f0ebed5ea97384dec64cb">&#9670;&#160;</a></span>currentIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ObservationManager.currentIndex = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>.</p>
+
+</div>
+</div>
+<a id="a6da0314934840925dea99dffc0127904" name="a6da0314934840925dea99dffc0127904"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6da0314934840925dea99dffc0127904">&#9670;&#160;</a></span>persistentSelection</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ObservationManager.persistentSelection = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>.</p>
+
+</div>
+</div>
+<a id="a2296553cedfaa67c28e5c5eadb7306a7" name="a2296553cedfaa67c28e5c5eadb7306a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2296553cedfaa67c28e5c5eadb7306a7">&#9670;&#160;</a></span>cyclesCount</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ObservationManager.cyclesCount = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481">ObserverCoroutine()</a>.</p>
+
+</div>
+</div>
+<a id="a191a031f189ae53f5ee2c2d7edc2634f" name="a191a031f189ae53f5ee2c2d7edc2634f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a191a031f189ae53f5ee2c2d7edc2634f">&#9670;&#160;</a></span>trialMode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ObservationManager.trialMode = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">SetupTrial()</a>.</p>
+
+</div>
+</div>
+<a id="ad1e9f8eeedbfb174a8f73504359dc5bc" name="ad1e9f8eeedbfb174a8f73504359dc5bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1e9f8eeedbfb174a8f73504359dc5bc">&#9670;&#160;</a></span>choiceLocked</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ObservationManager.choiceLocked = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">SetupTrial()</a>.</p>
+
+</div>
+</div>
+<a id="a7d45aa806ca711edb0a83b08c456b2c6" name="a7d45aa806ca711edb0a83b08c456b2c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d45aa806ca711edb0a83b08c456b2c6">&#9670;&#160;</a></span>offered</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int [] ObservationManager.offered = new int[0]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">LogTrialResult()</a>, <a class="el" href="classObservationManager.html#aed4817d24d9f6e9bb1122e995f59b0c2">setObservationIndex()</a>, and <a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">SetupTrial()</a>.</p>
 
 </div>
 </div>

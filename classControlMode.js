@@ -1,4 +1,4 @@
 var classControlMode =
 [
-    [ "DesktopInput", "classControlMode.html#a262983c3ef5346f4e0b590cfdf402237", null ]
+    [ "DesktopInput", "classControlMode.html#a4b920f1c26745295c06b8bba47a36894", null ]
 ];

@@ -1,5 +1,0 @@
-<map id="DataSheetManager::FillDataSheet" name="DataSheetManager::FillDataSheet">
-<area shape="rect" id="Node000001" title="Swaps the blank sheet for the filled sheet, plays a sound and logs the action." alt="" coords="5,5,211,45"/>
-<area shape="rect" id="Node000002" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="259,13,408,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,23,245,23,245,28,211,28"/>
-</map>

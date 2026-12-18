@@ -93,6 +93,7 @@ $(document).ready(function(){initNavTree('classInterviewManager.html',''); initR
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classInterviewManager-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">InterviewManager Class Reference</div></div>
@@ -114,130 +115,141 @@ Collaboration diagram for InterviewManager:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a8481ac95e304e872ff5fb4c560729e81" id="r_a8481ac95e304e872ff5fb4c560729e81"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start</a> ()</td></tr>
-<tr class="memdesc:a8481ac95e304e872ff5fb4c560729e81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hides the responses and swaps one random question for a poorly worded one the user should avoid.  <br /></td></tr>
-<tr class="separator:a8481ac95e304e872ff5fb4c560729e81"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa2c257e03bb41b870f7183bf3a3ae245" id="r_aa2c257e03bb41b870f7183bf3a3ae245"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aa2c257e03bb41b870f7183bf3a3ae245">toggleQuestion</a> (int question)</td></tr>
-<tr class="memdesc:aa2c257e03bb41b870f7183bf3a3ae245"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects or deselects a question button.  <br /></td></tr>
-<tr class="separator:aa2c257e03bb41b870f7183bf3a3ae245"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a97f247157e2c921b6356d4a88de69ef5" id="r_a97f247157e2c921b6356d4a88de69ef5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions</a> ()</td></tr>
-<tr class="memdesc:a97f247157e2c921b6356d4a88de69ef5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the selected questions.  <br /></td></tr>
-<tr class="separator:a97f247157e2c921b6356d4a88de69ef5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a187dc562fbfdffca8daf6138e60d004a" id="r_a187dc562fbfdffca8daf6138e60d004a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse</a> ()</td></tr>
-<tr class="memdesc:a187dc562fbfdffca8daf6138e60d004a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the caregiver's answers, naming the child's preferred and non-preferred toys from <a class="el" href="classInterviewData.html" title="Ranks toys by selection weight to give the caregiver&#39;s preferred and non-preferred toys,...">InterviewData</a>.  <br /></td></tr>
-<tr class="separator:a187dc562fbfdffca8daf6138e60d004a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8ca678ddd7689e881a31ed9ecfd72636" id="r_a8ca678ddd7689e881a31ed9ecfd72636"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview</a> ()</td></tr>
-<tr class="memdesc:a8ca678ddd7689e881a31ed9ecfd72636"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the interview, playing the guided intro video first when in guided mode.  <br /></td></tr>
-<tr class="separator:a8ca678ddd7689e881a31ed9ecfd72636"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7f1db405909f04aec093b651b7baed64" id="r_a7f1db405909f04aec093b651b7baed64"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a7f1db405909f04aec093b651b7baed64">ContinueToAssessment</a> ()</td></tr>
-<tr class="memdesc:a7f1db405909f04aec093b651b7baed64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the Main Scene for the preference assessment.  <br /></td></tr>
-<tr class="separator:a7f1db405909f04aec093b651b7baed64"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a086b1593291c4b384ac84dbf92793ffd" id="r_a086b1593291c4b384ac84dbf92793ffd"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a086b1593291c4b384ac84dbf92793ffd">LoadAsyncScene</a> ()</td></tr>
-<tr class="memdesc:a086b1593291c4b384ac84dbf92793ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the Main Scene in the background.  <br /></td></tr>
-<tr class="separator:a086b1593291c4b384ac84dbf92793ffd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7066a2feff8e4676a261194fe9f69791" id="r_a7066a2feff8e4676a261194fe9f69791"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a7066a2feff8e4676a261194fe9f69791">EnableButtons</a> ()</td></tr>
-<tr class="memdesc:a7066a2feff8e4676a261194fe9f69791"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unlocks the question buttons and the Select button after the intro.  <br /></td></tr>
-<tr class="separator:a7066a2feff8e4676a261194fe9f69791"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6dbb31a163d7318bc293053c442333e6" id="r_a6dbb31a163d7318bc293053c442333e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a6dbb31a163d7318bc293053c442333e6">EndReached</a> (VideoPlayer vp)</td></tr>
-<tr class="memdesc:a6dbb31a163d7318bc293053c442333e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hides the intro video when it finishes.  <br /></td></tr>
-<tr class="separator:a6dbb31a163d7318bc293053c442333e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab86a4b175d2c26d8ba3210e357458ed5" id="r_ab86a4b175d2c26d8ba3210e357458ed5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#ab86a4b175d2c26d8ba3210e357458ed5">toggleQuestion</a> (int question)</td></tr>
+<tr class="memdesc:ab86a4b175d2c26d8ba3210e357458ed5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects or deselects a question button.  <br /></td></tr>
+<tr class="separator:ab86a4b175d2c26d8ba3210e357458ed5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a436a7274df3dc84e1f273033fab83eff" id="r_a436a7274df3dc84e1f273033fab83eff"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions</a> ()</td></tr>
+<tr class="memdesc:a436a7274df3dc84e1f273033fab83eff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the selected questions.  <br /></td></tr>
+<tr class="separator:a436a7274df3dc84e1f273033fab83eff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2180c3e2af78f433a206851e398f2fed" id="r_a2180c3e2af78f433a206851e398f2fed"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse</a> ()</td></tr>
+<tr class="memdesc:a2180c3e2af78f433a206851e398f2fed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the caregiver's answers, naming the child's preferred and non-preferred toys from <a class="el" href="classInterviewData.html" title="Ranks toys by selection weight to give the caregiver&#39;s preferred and non-preferred toys,...">InterviewData</a>.  <br /></td></tr>
+<tr class="separator:a2180c3e2af78f433a206851e398f2fed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa67a304ad7a2af38ffb7a2ed77f116e" id="r_aaa67a304ad7a2af38ffb7a2ed77f116e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview</a> ()</td></tr>
+<tr class="memdesc:aaa67a304ad7a2af38ffb7a2ed77f116e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the interview, playing the guided intro video first when in guided mode.  <br /></td></tr>
+<tr class="separator:aaa67a304ad7a2af38ffb7a2ed77f116e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e54dc8bd4bc04fdba3457e08b4b51db" id="r_a2e54dc8bd4bc04fdba3457e08b4b51db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a2e54dc8bd4bc04fdba3457e08b4b51db">ContinueToAssessment</a> ()</td></tr>
+<tr class="memdesc:a2e54dc8bd4bc04fdba3457e08b4b51db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the Main Scene for the preference assessment.  <br /></td></tr>
+<tr class="separator:a2e54dc8bd4bc04fdba3457e08b4b51db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ea203dbae60fd64ba581776bdccfcb0" id="r_a9ea203dbae60fd64ba581776bdccfcb0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a9ea203dbae60fd64ba581776bdccfcb0">EnableButtons</a> ()</td></tr>
+<tr class="memdesc:a9ea203dbae60fd64ba581776bdccfcb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unlocks the question buttons and the Select button after the intro.  <br /></td></tr>
+<tr class="separator:a9ea203dbae60fd64ba581776bdccfcb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a85beac1d17e1a40b2b9f83467a6a7bda" id="r_a85beac1d17e1a40b2b9f83467a6a7bda"><td class="memItemLeft" align="right" valign="top">VideoPlayer&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a85beac1d17e1a40b2b9f83467a6a7bda">videoPlayer</a></td></tr>
-<tr class="separator:a85beac1d17e1a40b2b9f83467a6a7bda"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac6911a683addcd71302fec5f17439373" id="r_ac6911a683addcd71302fec5f17439373"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#ac6911a683addcd71302fec5f17439373">badQuestionIndex</a> = 0</td></tr>
-<tr class="separator:ac6911a683addcd71302fec5f17439373"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a173b0e7e90bf63dd112ee6be3dc0b273" id="r_a173b0e7e90bf63dd112ee6be3dc0b273"><td class="memItemLeft" align="right" valign="top">bool[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a173b0e7e90bf63dd112ee6be3dc0b273">questionToggled</a> = { false, false, false }</td></tr>
-<tr class="separator:a173b0e7e90bf63dd112ee6be3dc0b273"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab39816c64e8f98c8e4eca17668b6d644" id="r_ab39816c64e8f98c8e4eca17668b6d644"><td class="memItemLeft" align="right" valign="top">VideoPlayer&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#ab39816c64e8f98c8e4eca17668b6d644">videoPlayer</a></td></tr>
+<tr class="separator:ab39816c64e8f98c8e4eca17668b6d644"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a72649ebd86c0fb87ca4cd76b0e8a586e" id="r_a72649ebd86c0fb87ca4cd76b0e8a586e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start</a> ()</td></tr>
+<tr class="memdesc:a72649ebd86c0fb87ca4cd76b0e8a586e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hides the responses and swaps one random question for a poorly worded one the user should avoid.  <br /></td></tr>
+<tr class="separator:a72649ebd86c0fb87ca4cd76b0e8a586e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e15bcdf843ccb220913414d8f5da8d8" id="r_a1e15bcdf843ccb220913414d8f5da8d8"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a1e15bcdf843ccb220913414d8f5da8d8">LoadAsyncScene</a> ()</td></tr>
+<tr class="memdesc:a1e15bcdf843ccb220913414d8f5da8d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the Main Scene in the background.  <br /></td></tr>
+<tr class="separator:a1e15bcdf843ccb220913414d8f5da8d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a405bc52701d57e52727eef721f935a9a" id="r_a405bc52701d57e52727eef721f935a9a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a405bc52701d57e52727eef721f935a9a">EndReached</a> (VideoPlayer vp)</td></tr>
+<tr class="memdesc:a405bc52701d57e52727eef721f935a9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hides the intro video when it finishes.  <br /></td></tr>
+<tr class="separator:a405bc52701d57e52727eef721f935a9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a22fc8110c9682569ae65e8b4c2081361" id="r_a22fc8110c9682569ae65e8b4c2081361"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a22fc8110c9682569ae65e8b4c2081361">interviewCanvas</a></td></tr>
-<tr class="separator:a22fc8110c9682569ae65e8b4c2081361"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a186d37b6226bb934c313a9ad9b516c04" id="r_a186d37b6226bb934c313a9ad9b516c04"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a186d37b6226bb934c313a9ad9b516c04">responseCanvas</a></td></tr>
-<tr class="separator:a186d37b6226bb934c313a9ad9b516c04"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a228c69870dbf4e05973c9ebd624a9b36" id="r_a228c69870dbf4e05973c9ebd624a9b36"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a228c69870dbf4e05973c9ebd624a9b36">exploreResponseCanvas</a></td></tr>
-<tr class="separator:a228c69870dbf4e05973c9ebd624a9b36"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae3d3e18bf6d980c2fd019a879f101ab5" id="r_ae3d3e18bf6d980c2fd019a879f101ab5"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#ae3d3e18bf6d980c2fd019a879f101ab5">welcomeCanvas</a></td></tr>
-<tr class="separator:ae3d3e18bf6d980c2fd019a879f101ab5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a57cb155a640eb68e5195190c7560181f" id="r_a57cb155a640eb68e5195190c7560181f"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a57cb155a640eb68e5195190c7560181f">modeSelectCanvas</a></td></tr>
-<tr class="separator:a57cb155a640eb68e5195190c7560181f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aad2fddfadecca827665c6110bced2f43" id="r_aad2fddfadecca827665c6110bced2f43"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aad2fddfadecca827665c6110bced2f43">interviewProps</a></td></tr>
-<tr class="separator:aad2fddfadecca827665c6110bced2f43"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6236733005a536e52926f2fe5b2960c5" id="r_a6236733005a536e52926f2fe5b2960c5"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a6236733005a536e52926f2fe5b2960c5">feedbackWhiteboard</a></td></tr>
-<tr class="separator:a6236733005a536e52926f2fe5b2960c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a39ba72a00dd668f41e12da163d4a4ae5" id="r_a39ba72a00dd668f41e12da163d4a4ae5"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a39ba72a00dd668f41e12da163d4a4ae5">leftTutorialCanvas</a></td></tr>
-<tr class="separator:a39ba72a00dd668f41e12da163d4a4ae5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a86f87a2fdf0af5c8af9db04537834dc4" id="r_a86f87a2fdf0af5c8af9db04537834dc4"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a86f87a2fdf0af5c8af9db04537834dc4">rightTutorialCanvas</a></td></tr>
-<tr class="separator:a86f87a2fdf0af5c8af9db04537834dc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a91aced5c0ebb6075ae4319b2efcc2607" id="r_a91aced5c0ebb6075ae4319b2efcc2607"><td class="memItemLeft" align="right" valign="top">List&lt; GameObject &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a91aced5c0ebb6075ae4319b2efcc2607">questionButtons</a></td></tr>
-<tr class="separator:a91aced5c0ebb6075ae4319b2efcc2607"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5ad7688319542f75c3158a9642903fce" id="r_a5ad7688319542f75c3158a9642903fce"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a5ad7688319542f75c3158a9642903fce">selectButton</a></td></tr>
-<tr class="separator:a5ad7688319542f75c3158a9642903fce"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af324a5066e2968ffa295b2f899c2d483" id="r_af324a5066e2968ffa295b2f899c2d483"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#af324a5066e2968ffa295b2f899c2d483">continueButton</a></td></tr>
-<tr class="separator:af324a5066e2968ffa295b2f899c2d483"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a33bd761b90ff2e337fbfa5ba86ae4615" id="r_a33bd761b90ff2e337fbfa5ba86ae4615"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a33bd761b90ff2e337fbfa5ba86ae4615">goodQuestions</a></td></tr>
-<tr class="separator:a33bd761b90ff2e337fbfa5ba86ae4615"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64be57e2b07a06d31d848434dad9c144" id="r_a64be57e2b07a06d31d848434dad9c144"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a64be57e2b07a06d31d848434dad9c144">badQuestions</a></td></tr>
-<tr class="separator:a64be57e2b07a06d31d848434dad9c144"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a74609191372579262085495a5b735af7" id="r_a74609191372579262085495a5b735af7"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a74609191372579262085495a5b735af7">responses</a></td></tr>
-<tr class="separator:a74609191372579262085495a5b735af7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a85093c0d8a2f5e2ddc6bf1a2d3f1daa8" id="r_a85093c0d8a2f5e2ddc6bf1a2d3f1daa8"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a85093c0d8a2f5e2ddc6bf1a2d3f1daa8">badResponses</a></td></tr>
-<tr class="separator:a85093c0d8a2f5e2ddc6bf1a2d3f1daa8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5d0deb6f66569136b1b56c074a0b06ee" id="r_a5d0deb6f66569136b1b56c074a0b06ee"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a5d0deb6f66569136b1b56c074a0b06ee">goodQ1Index</a></td></tr>
-<tr class="separator:a5d0deb6f66569136b1b56c074a0b06ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1f52eb1a508b8e9f94c542e40694d32c" id="r_a1f52eb1a508b8e9f94c542e40694d32c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a1f52eb1a508b8e9f94c542e40694d32c">goodQ2Index</a></td></tr>
-<tr class="separator:a1f52eb1a508b8e9f94c542e40694d32c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a579bf39d37be07c7a99cb83199729fee" id="r_a579bf39d37be07c7a99cb83199729fee"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a579bf39d37be07c7a99cb83199729fee">badQuestionNumber</a></td></tr>
-<tr class="separator:a579bf39d37be07c7a99cb83199729fee"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a27a8d64205f44d236549e363f299abbb" id="r_a27a8d64205f44d236549e363f299abbb"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a27a8d64205f44d236549e363f299abbb">userFeedbackText</a></td></tr>
-<tr class="separator:a27a8d64205f44d236549e363f299abbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a92cd33278f53ccd3647e46c8a68d6440" id="r_a92cd33278f53ccd3647e46c8a68d6440"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classInterviewData.html">InterviewData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a92cd33278f53ccd3647e46c8a68d6440">interviewData</a></td></tr>
-<tr class="separator:a92cd33278f53ccd3647e46c8a68d6440"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64d5f724e07a55236b03b3c461a8e897" id="r_a64d5f724e07a55236b03b3c461a8e897"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a64d5f724e07a55236b03b3c461a8e897">response1</a></td></tr>
-<tr class="separator:a64d5f724e07a55236b03b3c461a8e897"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae588d6d00fbdb79c4c8d994729385d29" id="r_ae588d6d00fbdb79c4c8d994729385d29"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#ae588d6d00fbdb79c4c8d994729385d29">response2</a></td></tr>
-<tr class="separator:ae588d6d00fbdb79c4c8d994729385d29"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a05232bf56f6a89203703d1f98dd1f8ec" id="r_a05232bf56f6a89203703d1f98dd1f8ec"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a05232bf56f6a89203703d1f98dd1f8ec">exploreResponse</a></td></tr>
-<tr class="separator:a05232bf56f6a89203703d1f98dd1f8ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5e16f4d891bd00e2d4f986af1b7915ae" id="r_a5e16f4d891bd00e2d4f986af1b7915ae"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a5e16f4d891bd00e2d4f986af1b7915ae">correctSound</a></td></tr>
-<tr class="separator:a5e16f4d891bd00e2d4f986af1b7915ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af928fd49a2bc81f7f19cd9b50795c1bd" id="r_af928fd49a2bc81f7f19cd9b50795c1bd"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#af928fd49a2bc81f7f19cd9b50795c1bd">incorrectSound</a></td></tr>
-<tr class="separator:af928fd49a2bc81f7f19cd9b50795c1bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24f9085504abb478724d311158e21280" id="r_a24f9085504abb478724d311158e21280"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a24f9085504abb478724d311158e21280">interviewCanvas</a></td></tr>
+<tr class="separator:a24f9085504abb478724d311158e21280"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af09a4fca81f2045bf7fa68a91907faee" id="r_af09a4fca81f2045bf7fa68a91907faee"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#af09a4fca81f2045bf7fa68a91907faee">responseCanvas</a></td></tr>
+<tr class="separator:af09a4fca81f2045bf7fa68a91907faee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a227cc8f4943b2184464ec5a52551d6bb" id="r_a227cc8f4943b2184464ec5a52551d6bb"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a227cc8f4943b2184464ec5a52551d6bb">exploreResponseCanvas</a></td></tr>
+<tr class="separator:a227cc8f4943b2184464ec5a52551d6bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d8871b65067d3976d694a928eb3ddaf" id="r_a7d8871b65067d3976d694a928eb3ddaf"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a7d8871b65067d3976d694a928eb3ddaf">welcomeCanvas</a></td></tr>
+<tr class="separator:a7d8871b65067d3976d694a928eb3ddaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aacb21fb9ba4fcbe0019d27c53509b0a0" id="r_aacb21fb9ba4fcbe0019d27c53509b0a0"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aacb21fb9ba4fcbe0019d27c53509b0a0">modeSelectCanvas</a></td></tr>
+<tr class="separator:aacb21fb9ba4fcbe0019d27c53509b0a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d04be5a223ba1d98d67be2eebe05cf0" id="r_a5d04be5a223ba1d98d67be2eebe05cf0"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a5d04be5a223ba1d98d67be2eebe05cf0">interviewProps</a></td></tr>
+<tr class="separator:a5d04be5a223ba1d98d67be2eebe05cf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebe13c6dd6cc14684d87ca2be0de26d2" id="r_aebe13c6dd6cc14684d87ca2be0de26d2"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aebe13c6dd6cc14684d87ca2be0de26d2">feedbackWhiteboard</a></td></tr>
+<tr class="separator:aebe13c6dd6cc14684d87ca2be0de26d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f1b4e3250bed02769d2df45b3a90923" id="r_a2f1b4e3250bed02769d2df45b3a90923"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a2f1b4e3250bed02769d2df45b3a90923">leftTutorialCanvas</a></td></tr>
+<tr class="separator:a2f1b4e3250bed02769d2df45b3a90923"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adff5c623df8d74e1372a9bee537b4ef7" id="r_adff5c623df8d74e1372a9bee537b4ef7"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#adff5c623df8d74e1372a9bee537b4ef7">rightTutorialCanvas</a></td></tr>
+<tr class="separator:adff5c623df8d74e1372a9bee537b4ef7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8ab5fae1c0ca0f82a37c5510f204844" id="r_ac8ab5fae1c0ca0f82a37c5510f204844"><td class="memItemLeft" align="right" valign="top">List&lt; GameObject &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#ac8ab5fae1c0ca0f82a37c5510f204844">questionButtons</a></td></tr>
+<tr class="separator:ac8ab5fae1c0ca0f82a37c5510f204844"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f5dc88f4ce392b50e05453ed0c92645" id="r_a7f5dc88f4ce392b50e05453ed0c92645"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a7f5dc88f4ce392b50e05453ed0c92645">selectButton</a></td></tr>
+<tr class="separator:a7f5dc88f4ce392b50e05453ed0c92645"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9105d3339d58e943f516f448e7c5782d" id="r_a9105d3339d58e943f516f448e7c5782d"><td class="memItemLeft" align="right" valign="top">Button&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a9105d3339d58e943f516f448e7c5782d">continueButton</a></td></tr>
+<tr class="separator:a9105d3339d58e943f516f448e7c5782d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7773a969f3bee946722e2bd2d81873d6" id="r_a7773a969f3bee946722e2bd2d81873d6"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a7773a969f3bee946722e2bd2d81873d6">goodQuestions</a></td></tr>
+<tr class="separator:a7773a969f3bee946722e2bd2d81873d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a147d5fab76a646734377f0882a12b262" id="r_a147d5fab76a646734377f0882a12b262"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a147d5fab76a646734377f0882a12b262">badQuestions</a></td></tr>
+<tr class="separator:a147d5fab76a646734377f0882a12b262"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa93e4b1911f273e2f74d00186deabcb7" id="r_aa93e4b1911f273e2f74d00186deabcb7"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aa93e4b1911f273e2f74d00186deabcb7">responses</a></td></tr>
+<tr class="separator:aa93e4b1911f273e2f74d00186deabcb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4f000df45665c88b8d61fe84d8f0ce5" id="r_af4f000df45665c88b8d61fe84d8f0ce5"><td class="memItemLeft" align="right" valign="top">List&lt; string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#af4f000df45665c88b8d61fe84d8f0ce5">badResponses</a></td></tr>
+<tr class="separator:af4f000df45665c88b8d61fe84d8f0ce5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59db96b569602e56ff434f1468cf19db" id="r_a59db96b569602e56ff434f1468cf19db"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a59db96b569602e56ff434f1468cf19db">goodQ1Index</a></td></tr>
+<tr class="separator:a59db96b569602e56ff434f1468cf19db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d8e15081f73eec70fd54eb20829fe6c" id="r_a1d8e15081f73eec70fd54eb20829fe6c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a1d8e15081f73eec70fd54eb20829fe6c">goodQ2Index</a></td></tr>
+<tr class="separator:a1d8e15081f73eec70fd54eb20829fe6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20cb3f0b62ed75a5cff8d10befae7384" id="r_a20cb3f0b62ed75a5cff8d10befae7384"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a20cb3f0b62ed75a5cff8d10befae7384">badQuestionNumber</a></td></tr>
+<tr class="separator:a20cb3f0b62ed75a5cff8d10befae7384"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4068ed589a3b3a07f1f53260f139820" id="r_aa4068ed589a3b3a07f1f53260f139820"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aa4068ed589a3b3a07f1f53260f139820">userFeedbackText</a></td></tr>
+<tr class="separator:aa4068ed589a3b3a07f1f53260f139820"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefafcd040090bbe373fc541e6923350e" id="r_aefafcd040090bbe373fc541e6923350e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classInterviewData.html">InterviewData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#aefafcd040090bbe373fc541e6923350e">interviewData</a></td></tr>
+<tr class="separator:aefafcd040090bbe373fc541e6923350e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c6817559b1604651621035927d614f5" id="r_a6c6817559b1604651621035927d614f5"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a6c6817559b1604651621035927d614f5">response1</a></td></tr>
+<tr class="separator:a6c6817559b1604651621035927d614f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86df949f9c972928b2bcf7c957d85720" id="r_a86df949f9c972928b2bcf7c957d85720"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a86df949f9c972928b2bcf7c957d85720">response2</a></td></tr>
+<tr class="separator:a86df949f9c972928b2bcf7c957d85720"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a382e8801bcf9a1dea6960654fe201468" id="r_a382e8801bcf9a1dea6960654fe201468"><td class="memItemLeft" align="right" valign="top">TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a382e8801bcf9a1dea6960654fe201468">exploreResponse</a></td></tr>
+<tr class="separator:a382e8801bcf9a1dea6960654fe201468"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd9d294f1d54cedf03362d6aee779dc9" id="r_afd9d294f1d54cedf03362d6aee779dc9"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#afd9d294f1d54cedf03362d6aee779dc9">correctSound</a></td></tr>
+<tr class="separator:afd9d294f1d54cedf03362d6aee779dc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ac8af76c65831618ae49427d1433aeb" id="r_a5ac8af76c65831618ae49427d1433aeb"><td class="memItemLeft" align="right" valign="top">AudioSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a5ac8af76c65831618ae49427d1433aeb">incorrectSound</a></td></tr>
+<tr class="separator:a5ac8af76c65831618ae49427d1433aeb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bca66eb1972521ba40408d0b6216d7c" id="r_a3bca66eb1972521ba40408d0b6216d7c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a3bca66eb1972521ba40408d0b6216d7c">badQuestionIndex</a> = 0</td></tr>
+<tr class="separator:a3bca66eb1972521ba40408d0b6216d7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a635f2fd047c8901419f7969e5d837533" id="r_a635f2fd047c8901419f7969e5d837533"><td class="memItemLeft" align="right" valign="top">bool[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classInterviewManager.html#a635f2fd047c8901419f7969e5d837533">questionToggled</a> = { false, false, false }</td></tr>
+<tr class="separator:a635f2fd047c8901419f7969e5d837533"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Runs the caregiver interview: question selection, feedback, caregiver responses and the move to the assessment. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a8481ac95e304e872ff5fb4c560729e81" name="a8481ac95e304e872ff5fb4c560729e81"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8481ac95e304e872ff5fb4c560729e81">&#9670;&#160;</a></span>Start()</h2>
+<a id="a72649ebd86c0fb87ca4cd76b0e8a586e" name="a72649ebd86c0fb87ca4cd76b0e8a586e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72649ebd86c0fb87ca4cd76b0e8a586e">&#9670;&#160;</a></span>Start()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::Start </td>
+          <td class="memname">void InterviewManager.Start </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Hides the responses and swaps one random question for a poorly worded one the user should avoid. </p>
 
-<p class="reference">References <a class="el" href="classInterviewManager.html#ac6911a683addcd71302fec5f17439373">badQuestionIndex</a>, <a class="el" href="classInterviewManager.html#a579bf39d37be07c7a99cb83199729fee">badQuestionNumber</a>, <a class="el" href="classInterviewManager.html#a64be57e2b07a06d31d848434dad9c144">badQuestions</a>, <a class="el" href="classInterviewManager.html#a5d0deb6f66569136b1b56c074a0b06ee">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a1f52eb1a508b8e9f94c542e40694d32c">goodQ2Index</a>, <a class="el" href="classInterviewManager.html#a33bd761b90ff2e337fbfa5ba86ae4615">goodQuestions</a>, <a class="el" href="classInterviewManager.html#a91aced5c0ebb6075ae4319b2efcc2607">questionButtons</a>, and <a class="el" href="classInterviewManager.html#a186d37b6226bb934c313a9ad9b516c04">responseCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classInterviewManager.html#a3bca66eb1972521ba40408d0b6216d7c">badQuestionIndex</a>, <a class="el" href="classInterviewManager.html#a20cb3f0b62ed75a5cff8d10befae7384">badQuestionNumber</a>, <a class="el" href="classInterviewManager.html#a147d5fab76a646734377f0882a12b262">badQuestions</a>, <a class="el" href="classInterviewManager.html#a59db96b569602e56ff434f1468cf19db">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a1d8e15081f73eec70fd54eb20829fe6c">goodQ2Index</a>, <a class="el" href="classInterviewManager.html#a7773a969f3bee946722e2bd2d81873d6">goodQuestions</a>, <a class="el" href="classInterviewManager.html#ac8ab5fae1c0ca0f82a37c5510f204844">questionButtons</a>, and <a class="el" href="classInterviewManager.html#af09a4fca81f2045bf7fa68a91907faee">responseCanvas</a>.</p>
 
 </div>
 </div>
-<a id="aa2c257e03bb41b870f7183bf3a3ae245" name="aa2c257e03bb41b870f7183bf3a3ae245"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa2c257e03bb41b870f7183bf3a3ae245">&#9670;&#160;</a></span>toggleQuestion()</h2>
+<a id="ab86a4b175d2c26d8ba3210e357458ed5" name="ab86a4b175d2c26d8ba3210e357458ed5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab86a4b175d2c26d8ba3210e357458ed5">&#9670;&#160;</a></span>toggleQuestion()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::toggleQuestion </td>
+          <td class="memname">void InterviewManager.toggleQuestion </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>question</em></td><td>)</td>
@@ -254,18 +266,18 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classInterviewManager.html#a91aced5c0ebb6075ae4319b2efcc2607">questionButtons</a>, and <a class="el" href="classInterviewManager.html#a173b0e7e90bf63dd112ee6be3dc0b273">questionToggled</a>.</p>
+<p class="reference">References <a class="el" href="classInterviewManager.html#ac8ab5fae1c0ca0f82a37c5510f204844">questionButtons</a>, and <a class="el" href="classInterviewManager.html#a635f2fd047c8901419f7969e5d837533">questionToggled</a>.</p>
 
 </div>
 </div>
-<a id="a97f247157e2c921b6356d4a88de69ef5" name="a97f247157e2c921b6356d4a88de69ef5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97f247157e2c921b6356d4a88de69ef5">&#9670;&#160;</a></span>SelectQuestions()</h2>
+<a id="a436a7274df3dc84e1f273033fab83eff" name="a436a7274df3dc84e1f273033fab83eff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a436a7274df3dc84e1f273033fab83eff">&#9670;&#160;</a></span>SelectQuestions()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::SelectQuestions </td>
+          <td class="memname">void InterviewManager.SelectQuestions </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -276,23 +288,23 @@ Private Attributes</h2></td></tr>
 <p>Checks the selected questions. </p>
 <p>Gives feedback if a poor question was picked; otherwise shows the caregiver's answers. </p>
 
-<p class="reference">References <a class="el" href="classInterviewManager.html#ac6911a683addcd71302fec5f17439373">badQuestionIndex</a>, <a class="el" href="classInterviewManager.html#af324a5066e2968ffa295b2f899c2d483">continueButton</a>, <a class="el" href="classInterviewManager.html#a5e16f4d891bd00e2d4f986af1b7915ae">correctSound</a>, <a class="el" href="classInterviewManager.html#a5d0deb6f66569136b1b56c074a0b06ee">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a33bd761b90ff2e337fbfa5ba86ae4615">goodQuestions</a>, <a class="el" href="classInterviewManager.html#af928fd49a2bc81f7f19cd9b50795c1bd">incorrectSound</a>, <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">ModeManager::isGuided</a>, <a class="el" href="classInterviewManager.html#a91aced5c0ebb6075ae4319b2efcc2607">questionButtons</a>, <a class="el" href="classInterviewManager.html#a173b0e7e90bf63dd112ee6be3dc0b273">questionToggled</a>, <a class="el" href="classInterviewManager.html#a5ad7688319542f75c3158a9642903fce">selectButton</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, <a class="el" href="classInterviewManager.html#a27a8d64205f44d236549e363f299abbb">userFeedbackText</a>, <a class="el" href="classLogData.html#a63a64c80e2ed10104a751a2247781f2c">LogData::WriteSimulator()</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classInterviewManager.html#a3bca66eb1972521ba40408d0b6216d7c">badQuestionIndex</a>, <a class="el" href="classInterviewManager.html#a9105d3339d58e943f516f448e7c5782d">continueButton</a>, <a class="el" href="classInterviewManager.html#afd9d294f1d54cedf03362d6aee779dc9">correctSound</a>, <a class="el" href="classInterviewManager.html#a59db96b569602e56ff434f1468cf19db">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a7773a969f3bee946722e2bd2d81873d6">goodQuestions</a>, <a class="el" href="classInterviewManager.html#a5ac8af76c65831618ae49427d1433aeb">incorrectSound</a>, <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">ModeManager.isGuided</a>, <a class="el" href="classInterviewManager.html#ac8ab5fae1c0ca0f82a37c5510f204844">questionButtons</a>, <a class="el" href="classInterviewManager.html#a635f2fd047c8901419f7969e5d837533">questionToggled</a>, <a class="el" href="classInterviewManager.html#a7f5dc88f4ce392b50e05453ed0c92645">selectButton</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, <a class="el" href="classInterviewManager.html#aa4068ed589a3b3a07f1f53260f139820">userFeedbackText</a>, <a class="el" href="classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2">LogData.WriteSimulator()</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a97f247157e2c921b6356d4a88de69ef5_cgraph.svg" width="724" height="138"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a436a7274df3dc84e1f273033fab83eff_cgraph.svg" width="775" height="138"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a187dc562fbfdffca8daf6138e60d004a" name="a187dc562fbfdffca8daf6138e60d004a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a187dc562fbfdffca8daf6138e60d004a">&#9670;&#160;</a></span>ShowResponse()</h2>
+<a id="a2180c3e2af78f433a206851e398f2fed" name="a2180c3e2af78f433a206851e398f2fed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2180c3e2af78f433a206851e398f2fed">&#9670;&#160;</a></span>ShowResponse()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::ShowResponse </td>
+          <td class="memname">void InterviewManager.ShowResponse </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -302,30 +314,30 @@ Here is the call graph for this function:</div>
 
 <p>Shows the caregiver's answers, naming the child's preferred and non-preferred toys from <a class="el" href="classInterviewData.html" title="Ranks toys by selection weight to give the caregiver&#39;s preferred and non-preferred toys,...">InterviewData</a>. </p>
 
-<p class="reference">References <a class="el" href="classInterviewManager.html#ac6911a683addcd71302fec5f17439373">badQuestionIndex</a>, <a class="el" href="classInterviewManager.html#a579bf39d37be07c7a99cb83199729fee">badQuestionNumber</a>, <a class="el" href="classInterviewManager.html#a64be57e2b07a06d31d848434dad9c144">badQuestions</a>, <a class="el" href="classInterviewManager.html#a85093c0d8a2f5e2ddc6bf1a2d3f1daa8">badResponses</a>, <a class="el" href="classInterviewManager.html#a05232bf56f6a89203703d1f98dd1f8ec">exploreResponse</a>, <a class="el" href="classInterviewManager.html#a228c69870dbf4e05973c9ebd624a9b36">exploreResponseCanvas</a>, <a class="el" href="classInterviewManager.html#a5d0deb6f66569136b1b56c074a0b06ee">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a1f52eb1a508b8e9f94c542e40694d32c">goodQ2Index</a>, <a class="el" href="classInterviewManager.html#a33bd761b90ff2e337fbfa5ba86ae4615">goodQuestions</a>, <a class="el" href="classInterviewManager.html#a22fc8110c9682569ae65e8b4c2081361">interviewCanvas</a>, <a class="el" href="classInterviewManager.html#a92cd33278f53ccd3647e46c8a68d6440">interviewData</a>, <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">ModeManager::isGuided</a>, <a class="el" href="classInterviewData.html#ae6543a8e69fbfda0c0a8a1eae8667acb">InterviewData::nonpreferredToys</a>, <a class="el" href="classInterviewData.html#aea3c3408597febb0285db1d9c6554ac0">InterviewData::preferredToys</a>, <a class="el" href="classInterviewManager.html#a91aced5c0ebb6075ae4319b2efcc2607">questionButtons</a>, <a class="el" href="classInterviewManager.html#a173b0e7e90bf63dd112ee6be3dc0b273">questionToggled</a>, <a class="el" href="classInterviewManager.html#a64d5f724e07a55236b03b3c461a8e897">response1</a>, <a class="el" href="classInterviewManager.html#ae588d6d00fbdb79c4c8d994729385d29">response2</a>, <a class="el" href="classInterviewManager.html#a186d37b6226bb934c313a9ad9b516c04">responseCanvas</a>, <a class="el" href="classInterviewManager.html#a74609191372579262085495a5b735af7">responses</a>, and <a class="el" href="classLogData.html#a63a64c80e2ed10104a751a2247781f2c">LogData::WriteSimulator()</a>.</p>
+<p class="reference">References <a class="el" href="classInterviewManager.html#a3bca66eb1972521ba40408d0b6216d7c">badQuestionIndex</a>, <a class="el" href="classInterviewManager.html#a20cb3f0b62ed75a5cff8d10befae7384">badQuestionNumber</a>, <a class="el" href="classInterviewManager.html#a147d5fab76a646734377f0882a12b262">badQuestions</a>, <a class="el" href="classInterviewManager.html#af4f000df45665c88b8d61fe84d8f0ce5">badResponses</a>, <a class="el" href="classInterviewManager.html#a227cc8f4943b2184464ec5a52551d6bb">exploreResponseCanvas</a>, <a class="el" href="classInterviewManager.html#a59db96b569602e56ff434f1468cf19db">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a1d8e15081f73eec70fd54eb20829fe6c">goodQ2Index</a>, <a class="el" href="classInterviewManager.html#a7773a969f3bee946722e2bd2d81873d6">goodQuestions</a>, <a class="el" href="classInterviewManager.html#a24f9085504abb478724d311158e21280">interviewCanvas</a>, <a class="el" href="classInterviewManager.html#aefafcd040090bbe373fc541e6923350e">interviewData</a>, <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">ModeManager.isGuided</a>, <a class="el" href="classInterviewData.html#a79733402df880738f7c483780b112d81">InterviewData.nonpreferredToys</a>, <a class="el" href="classInterviewData.html#a7b273dfe8df5781a009af9fe6afadee8">InterviewData.preferredToys</a>, <a class="el" href="classInterviewManager.html#ac8ab5fae1c0ca0f82a37c5510f204844">questionButtons</a>, <a class="el" href="classInterviewManager.html#a635f2fd047c8901419f7969e5d837533">questionToggled</a>, <a class="el" href="classInterviewManager.html#af09a4fca81f2045bf7fa68a91907faee">responseCanvas</a>, <a class="el" href="classInterviewManager.html#aa93e4b1911f273e2f74d00186deabcb7">responses</a>, and <a class="el" href="classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2">LogData.WriteSimulator()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a187dc562fbfdffca8daf6138e60d004a_cgraph.svg" width="488" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a2180c3e2af78f433a206851e398f2fed_cgraph.svg" width="479" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a187dc562fbfdffca8daf6138e60d004a_icgraph.svg" width="494" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a2180c3e2af78f433a206851e398f2fed_icgraph.svg" width="548" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a8ca678ddd7689e881a31ed9ecfd72636" name="a8ca678ddd7689e881a31ed9ecfd72636"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8ca678ddd7689e881a31ed9ecfd72636">&#9670;&#160;</a></span>ContinueToInterview()</h2>
+<a id="aaa67a304ad7a2af38ffb7a2ed77f116e" name="aaa67a304ad7a2af38ffb7a2ed77f116e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa67a304ad7a2af38ffb7a2ed77f116e">&#9670;&#160;</a></span>ContinueToInterview()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::ContinueToInterview </td>
+          <td class="memname">void InterviewManager.ContinueToInterview </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -335,23 +347,23 @@ Here is the caller graph for this function:</div>
 
 <p>Starts the interview, playing the guided intro video first when in guided mode. </p>
 
-<p class="reference">References <a class="el" href="classInterviewManager.html#a579bf39d37be07c7a99cb83199729fee">badQuestionNumber</a>, <a class="el" href="classInterviewManager.html#a64be57e2b07a06d31d848434dad9c144">badQuestions</a>, <a class="el" href="classStageTracker.html#ad358b0ddc4e7f517416ce7cb182e34ae">StageTracker::currentStage</a>, <a class="el" href="classInterviewManager.html#a6236733005a536e52926f2fe5b2960c5">feedbackWhiteboard</a>, <a class="el" href="classInterviewManager.html#a5d0deb6f66569136b1b56c074a0b06ee">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a1f52eb1a508b8e9f94c542e40694d32c">goodQ2Index</a>, <a class="el" href="classInterviewManager.html#a33bd761b90ff2e337fbfa5ba86ae4615">goodQuestions</a>, <a class="el" href="classInterviewManager.html#a22fc8110c9682569ae65e8b4c2081361">interviewCanvas</a>, <a class="el" href="classInterviewManager.html#aad2fddfadecca827665c6110bced2f43">interviewProps</a>, <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">ModeManager::isGuided</a>, <a class="el" href="classInterviewManager.html#a39ba72a00dd668f41e12da163d4a4ae5">leftTutorialCanvas</a>, <a class="el" href="classInterviewManager.html#a57cb155a640eb68e5195190c7560181f">modeSelectCanvas</a>, <a class="el" href="classInterviewManager.html#a91aced5c0ebb6075ae4319b2efcc2607">questionButtons</a>, <a class="el" href="classInterviewManager.html#a86f87a2fdf0af5c8af9db04537834dc4">rightTutorialCanvas</a>, <a class="el" href="classInterviewManager.html#a5ad7688319542f75c3158a9642903fce">selectButton</a>, <a class="el" href="classInterviewManager.html#a85beac1d17e1a40b2b9f83467a6a7bda">videoPlayer</a>, <a class="el" href="classInterviewManager.html#ae3d3e18bf6d980c2fd019a879f101ab5">welcomeCanvas</a>, and <a class="el" href="classLogData.html#a63a64c80e2ed10104a751a2247781f2c">LogData::WriteSimulator()</a>.</p>
+<p class="reference">References <a class="el" href="classInterviewManager.html#a20cb3f0b62ed75a5cff8d10befae7384">badQuestionNumber</a>, <a class="el" href="classInterviewManager.html#a147d5fab76a646734377f0882a12b262">badQuestions</a>, <a class="el" href="classStageTracker.html#aa679581aa5225e45d561924fd3d4b49f">StageTracker.currentStage</a>, <a class="el" href="classInterviewManager.html#aebe13c6dd6cc14684d87ca2be0de26d2">feedbackWhiteboard</a>, <a class="el" href="classInterviewManager.html#a59db96b569602e56ff434f1468cf19db">goodQ1Index</a>, <a class="el" href="classInterviewManager.html#a1d8e15081f73eec70fd54eb20829fe6c">goodQ2Index</a>, <a class="el" href="classInterviewManager.html#a7773a969f3bee946722e2bd2d81873d6">goodQuestions</a>, <a class="el" href="classInterviewManager.html#a24f9085504abb478724d311158e21280">interviewCanvas</a>, <a class="el" href="classInterviewManager.html#a5d04be5a223ba1d98d67be2eebe05cf0">interviewProps</a>, <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">ModeManager.isGuided</a>, <a class="el" href="classInterviewManager.html#a2f1b4e3250bed02769d2df45b3a90923">leftTutorialCanvas</a>, <a class="el" href="classInterviewManager.html#aacb21fb9ba4fcbe0019d27c53509b0a0">modeSelectCanvas</a>, <a class="el" href="classInterviewManager.html#ac8ab5fae1c0ca0f82a37c5510f204844">questionButtons</a>, <a class="el" href="classInterviewManager.html#adff5c623df8d74e1372a9bee537b4ef7">rightTutorialCanvas</a>, <a class="el" href="classInterviewManager.html#ab39816c64e8f98c8e4eca17668b6d644">videoPlayer</a>, <a class="el" href="classInterviewManager.html#a7d8871b65067d3976d694a928eb3ddaf">welcomeCanvas</a>, and <a class="el" href="classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2">LogData.WriteSimulator()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a8ca678ddd7689e881a31ed9ecfd72636_cgraph.svg" width="448" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_aaa67a304ad7a2af38ffb7a2ed77f116e_cgraph.svg" width="439" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a7f1db405909f04aec093b651b7baed64" name="a7f1db405909f04aec093b651b7baed64"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f1db405909f04aec093b651b7baed64">&#9670;&#160;</a></span>ContinueToAssessment()</h2>
+<a id="a2e54dc8bd4bc04fdba3457e08b4b51db" name="a2e54dc8bd4bc04fdba3457e08b4b51db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e54dc8bd4bc04fdba3457e08b4b51db">&#9670;&#160;</a></span>ContinueToAssessment()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::ContinueToAssessment </td>
+          <td class="memname">void InterviewManager.ContinueToAssessment </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -361,50 +373,58 @@ Here is the call graph for this function:</div>
 
 <p>Loads the Main Scene for the preference assessment. </p>
 
-<p class="reference">References <a class="el" href="classInterviewManager.html#a086b1593291c4b384ac84dbf92793ffd">LoadAsyncScene()</a>.</p>
+<p class="reference">References <a class="el" href="classInterviewManager.html#a1e15bcdf843ccb220913414d8f5da8d8">LoadAsyncScene()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a7f1db405909f04aec093b651b7baed64_cgraph.svg" width="484" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a2e54dc8bd4bc04fdba3457e08b4b51db_cgraph.svg" width="474" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a086b1593291c4b384ac84dbf92793ffd" name="a086b1593291c4b384ac84dbf92793ffd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a086b1593291c4b384ac84dbf92793ffd">&#9670;&#160;</a></span>LoadAsyncScene()</h2>
+<a id="a1e15bcdf843ccb220913414d8f5da8d8" name="a1e15bcdf843ccb220913414d8f5da8d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e15bcdf843ccb220913414d8f5da8d8">&#9670;&#160;</a></span>LoadAsyncScene()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator InterviewManager::LoadAsyncScene </td>
+          <td class="memname">IEnumerator InterviewManager.LoadAsyncScene </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Loads the Main Scene in the background. </p>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a7f1db405909f04aec093b651b7baed64">ContinueToAssessment()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a2e54dc8bd4bc04fdba3457e08b4b51db">ContinueToAssessment()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a086b1593291c4b384ac84dbf92793ffd_icgraph.svg" width="484" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classInterviewManager_a1e15bcdf843ccb220913414d8f5da8d8_icgraph.svg" width="474" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a7066a2feff8e4676a261194fe9f69791" name="a7066a2feff8e4676a261194fe9f69791"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7066a2feff8e4676a261194fe9f69791">&#9670;&#160;</a></span>EnableButtons()</h2>
+<a id="a9ea203dbae60fd64ba581776bdccfcb0" name="a9ea203dbae60fd64ba581776bdccfcb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ea203dbae60fd64ba581776bdccfcb0">&#9670;&#160;</a></span>EnableButtons()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::EnableButtons </td>
+          <td class="memname">void InterviewManager.EnableButtons </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -414,24 +434,32 @@ Here is the caller graph for this function:</div>
 
 <p>Unlocks the question buttons and the Select button after the intro. </p>
 
-<p class="reference">References <a class="el" href="classInterviewManager.html#a91aced5c0ebb6075ae4319b2efcc2607">questionButtons</a>, and <a class="el" href="classInterviewManager.html#a5ad7688319542f75c3158a9642903fce">selectButton</a>.</p>
+<p class="reference">References <a class="el" href="classInterviewManager.html#ac8ab5fae1c0ca0f82a37c5510f204844">questionButtons</a>.</p>
 
 </div>
 </div>
-<a id="a6dbb31a163d7318bc293053c442333e6" name="a6dbb31a163d7318bc293053c442333e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6dbb31a163d7318bc293053c442333e6">&#9670;&#160;</a></span>EndReached()</h2>
+<a id="a405bc52701d57e52727eef721f935a9a" name="a405bc52701d57e52727eef721f935a9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a405bc52701d57e52727eef721f935a9a">&#9670;&#160;</a></span>EndReached()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void InterviewManager::EndReached </td>
+          <td class="memname">void InterviewManager.EndReached </td>
           <td>(</td>
           <td class="paramtype">VideoPlayer&#160;</td>
           <td class="paramname"><em>vp</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Hides the intro video when it finishes. </p>
@@ -445,8 +473,8 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a22fc8110c9682569ae65e8b4c2081361" name="a22fc8110c9682569ae65e8b4c2081361"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a22fc8110c9682569ae65e8b4c2081361">&#9670;&#160;</a></span>interviewCanvas</h2>
+<a id="a24f9085504abb478724d311158e21280" name="a24f9085504abb478724d311158e21280"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24f9085504abb478724d311158e21280">&#9670;&#160;</a></span>interviewCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -455,7 +483,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas InterviewManager::interviewCanvas</td>
+          <td class="memname">Canvas InterviewManager.interviewCanvas</td>
         </tr>
       </table>
   </td>
@@ -465,12 +493,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, and <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>, and <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>.</p>
 
 </div>
 </div>
-<a id="a186d37b6226bb934c313a9ad9b516c04" name="a186d37b6226bb934c313a9ad9b516c04"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a186d37b6226bb934c313a9ad9b516c04">&#9670;&#160;</a></span>responseCanvas</h2>
+<a id="af09a4fca81f2045bf7fa68a91907faee" name="af09a4fca81f2045bf7fa68a91907faee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af09a4fca81f2045bf7fa68a91907faee">&#9670;&#160;</a></span>responseCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -479,7 +507,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas InterviewManager::responseCanvas</td>
+          <td class="memname">Canvas InterviewManager.responseCanvas</td>
         </tr>
       </table>
   </td>
@@ -489,12 +517,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a228c69870dbf4e05973c9ebd624a9b36" name="a228c69870dbf4e05973c9ebd624a9b36"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a228c69870dbf4e05973c9ebd624a9b36">&#9670;&#160;</a></span>exploreResponseCanvas</h2>
+<a id="a227cc8f4943b2184464ec5a52551d6bb" name="a227cc8f4943b2184464ec5a52551d6bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a227cc8f4943b2184464ec5a52551d6bb">&#9670;&#160;</a></span>exploreResponseCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -503,7 +531,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas InterviewManager::exploreResponseCanvas</td>
+          <td class="memname">Canvas InterviewManager.exploreResponseCanvas</td>
         </tr>
       </table>
   </td>
@@ -513,12 +541,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>.</p>
 
 </div>
 </div>
-<a id="ae3d3e18bf6d980c2fd019a879f101ab5" name="ae3d3e18bf6d980c2fd019a879f101ab5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae3d3e18bf6d980c2fd019a879f101ab5">&#9670;&#160;</a></span>welcomeCanvas</h2>
+<a id="a7d8871b65067d3976d694a928eb3ddaf" name="a7d8871b65067d3976d694a928eb3ddaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d8871b65067d3976d694a928eb3ddaf">&#9670;&#160;</a></span>welcomeCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -527,7 +555,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas InterviewManager::welcomeCanvas</td>
+          <td class="memname">Canvas InterviewManager.welcomeCanvas</td>
         </tr>
       </table>
   </td>
@@ -537,12 +565,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>.</p>
 
 </div>
 </div>
-<a id="a57cb155a640eb68e5195190c7560181f" name="a57cb155a640eb68e5195190c7560181f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a57cb155a640eb68e5195190c7560181f">&#9670;&#160;</a></span>modeSelectCanvas</h2>
+<a id="aacb21fb9ba4fcbe0019d27c53509b0a0" name="aacb21fb9ba4fcbe0019d27c53509b0a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacb21fb9ba4fcbe0019d27c53509b0a0">&#9670;&#160;</a></span>modeSelectCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -551,7 +579,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas InterviewManager::modeSelectCanvas</td>
+          <td class="memname">Canvas InterviewManager.modeSelectCanvas</td>
         </tr>
       </table>
   </td>
@@ -561,12 +589,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>.</p>
 
 </div>
 </div>
-<a id="aad2fddfadecca827665c6110bced2f43" name="aad2fddfadecca827665c6110bced2f43"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aad2fddfadecca827665c6110bced2f43">&#9670;&#160;</a></span>interviewProps</h2>
+<a id="a5d04be5a223ba1d98d67be2eebe05cf0" name="a5d04be5a223ba1d98d67be2eebe05cf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d04be5a223ba1d98d67be2eebe05cf0">&#9670;&#160;</a></span>interviewProps</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -575,7 +603,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject InterviewManager::interviewProps</td>
+          <td class="memname">GameObject InterviewManager.interviewProps</td>
         </tr>
       </table>
   </td>
@@ -585,12 +613,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>.</p>
 
 </div>
 </div>
-<a id="a6236733005a536e52926f2fe5b2960c5" name="a6236733005a536e52926f2fe5b2960c5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6236733005a536e52926f2fe5b2960c5">&#9670;&#160;</a></span>feedbackWhiteboard</h2>
+<a id="aebe13c6dd6cc14684d87ca2be0de26d2" name="aebe13c6dd6cc14684d87ca2be0de26d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aebe13c6dd6cc14684d87ca2be0de26d2">&#9670;&#160;</a></span>feedbackWhiteboard</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -599,7 +627,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject InterviewManager::feedbackWhiteboard</td>
+          <td class="memname">GameObject InterviewManager.feedbackWhiteboard</td>
         </tr>
       </table>
   </td>
@@ -609,12 +637,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>.</p>
 
 </div>
 </div>
-<a id="a39ba72a00dd668f41e12da163d4a4ae5" name="a39ba72a00dd668f41e12da163d4a4ae5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39ba72a00dd668f41e12da163d4a4ae5">&#9670;&#160;</a></span>leftTutorialCanvas</h2>
+<a id="a2f1b4e3250bed02769d2df45b3a90923" name="a2f1b4e3250bed02769d2df45b3a90923"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f1b4e3250bed02769d2df45b3a90923">&#9670;&#160;</a></span>leftTutorialCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -623,7 +651,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas InterviewManager::leftTutorialCanvas</td>
+          <td class="memname">Canvas InterviewManager.leftTutorialCanvas</td>
         </tr>
       </table>
   </td>
@@ -633,12 +661,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>.</p>
 
 </div>
 </div>
-<a id="a86f87a2fdf0af5c8af9db04537834dc4" name="a86f87a2fdf0af5c8af9db04537834dc4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a86f87a2fdf0af5c8af9db04537834dc4">&#9670;&#160;</a></span>rightTutorialCanvas</h2>
+<a id="adff5c623df8d74e1372a9bee537b4ef7" name="adff5c623df8d74e1372a9bee537b4ef7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adff5c623df8d74e1372a9bee537b4ef7">&#9670;&#160;</a></span>rightTutorialCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -647,7 +675,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas InterviewManager::rightTutorialCanvas</td>
+          <td class="memname">Canvas InterviewManager.rightTutorialCanvas</td>
         </tr>
       </table>
   </td>
@@ -657,12 +685,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>.</p>
 
 </div>
 </div>
-<a id="a91aced5c0ebb6075ae4319b2efcc2607" name="a91aced5c0ebb6075ae4319b2efcc2607"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a91aced5c0ebb6075ae4319b2efcc2607">&#9670;&#160;</a></span>questionButtons</h2>
+<a id="ac8ab5fae1c0ca0f82a37c5510f204844" name="ac8ab5fae1c0ca0f82a37c5510f204844"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8ab5fae1c0ca0f82a37c5510f204844">&#9670;&#160;</a></span>questionButtons</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -671,7 +699,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;GameObject&gt; InterviewManager::questionButtons</td>
+          <td class="memname">List&lt;GameObject&gt; InterviewManager.questionButtons</td>
         </tr>
       </table>
   </td>
@@ -681,12 +709,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a7066a2feff8e4676a261194fe9f69791">EnableButtons()</a>, <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>, and <a class="el" href="classInterviewManager.html#aa2c257e03bb41b870f7183bf3a3ae245">toggleQuestion()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a9ea203dbae60fd64ba581776bdccfcb0">EnableButtons()</a>, <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>, and <a class="el" href="classInterviewManager.html#ab86a4b175d2c26d8ba3210e357458ed5">toggleQuestion()</a>.</p>
 
 </div>
 </div>
-<a id="a5ad7688319542f75c3158a9642903fce" name="a5ad7688319542f75c3158a9642903fce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5ad7688319542f75c3158a9642903fce">&#9670;&#160;</a></span>selectButton</h2>
+<a id="a7f5dc88f4ce392b50e05453ed0c92645" name="a7f5dc88f4ce392b50e05453ed0c92645"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f5dc88f4ce392b50e05453ed0c92645">&#9670;&#160;</a></span>selectButton</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -695,7 +723,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Button InterviewManager::selectButton</td>
+          <td class="memname">Button InterviewManager.selectButton</td>
         </tr>
       </table>
   </td>
@@ -705,12 +733,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a7066a2feff8e4676a261194fe9f69791">EnableButtons()</a>, and <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>.</p>
 
 </div>
 </div>
-<a id="af324a5066e2968ffa295b2f899c2d483" name="af324a5066e2968ffa295b2f899c2d483"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af324a5066e2968ffa295b2f899c2d483">&#9670;&#160;</a></span>continueButton</h2>
+<a id="a9105d3339d58e943f516f448e7c5782d" name="a9105d3339d58e943f516f448e7c5782d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9105d3339d58e943f516f448e7c5782d">&#9670;&#160;</a></span>continueButton</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -719,7 +747,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Button InterviewManager::continueButton</td>
+          <td class="memname">Button InterviewManager.continueButton</td>
         </tr>
       </table>
   </td>
@@ -729,12 +757,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>.</p>
 
 </div>
 </div>
-<a id="a33bd761b90ff2e337fbfa5ba86ae4615" name="a33bd761b90ff2e337fbfa5ba86ae4615"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a33bd761b90ff2e337fbfa5ba86ae4615">&#9670;&#160;</a></span>goodQuestions</h2>
+<a id="a7773a969f3bee946722e2bd2d81873d6" name="a7773a969f3bee946722e2bd2d81873d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7773a969f3bee946722e2bd2d81873d6">&#9670;&#160;</a></span>goodQuestions</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -743,7 +771,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;string&gt; InterviewManager::goodQuestions</td>
+          <td class="memname">List&lt;string&gt; InterviewManager.goodQuestions</td>
         </tr>
       </table>
   </td>
@@ -753,12 +781,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a64be57e2b07a06d31d848434dad9c144" name="a64be57e2b07a06d31d848434dad9c144"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a64be57e2b07a06d31d848434dad9c144">&#9670;&#160;</a></span>badQuestions</h2>
+<a id="a147d5fab76a646734377f0882a12b262" name="a147d5fab76a646734377f0882a12b262"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a147d5fab76a646734377f0882a12b262">&#9670;&#160;</a></span>badQuestions</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -767,7 +795,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;string&gt; InterviewManager::badQuestions</td>
+          <td class="memname">List&lt;string&gt; InterviewManager.badQuestions</td>
         </tr>
       </table>
   </td>
@@ -777,12 +805,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a74609191372579262085495a5b735af7" name="a74609191372579262085495a5b735af7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a74609191372579262085495a5b735af7">&#9670;&#160;</a></span>responses</h2>
+<a id="aa93e4b1911f273e2f74d00186deabcb7" name="aa93e4b1911f273e2f74d00186deabcb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa93e4b1911f273e2f74d00186deabcb7">&#9670;&#160;</a></span>responses</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -791,7 +819,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;string&gt; InterviewManager::responses</td>
+          <td class="memname">List&lt;string&gt; InterviewManager.responses</td>
         </tr>
       </table>
   </td>
@@ -801,12 +829,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>.</p>
 
 </div>
 </div>
-<a id="a85093c0d8a2f5e2ddc6bf1a2d3f1daa8" name="a85093c0d8a2f5e2ddc6bf1a2d3f1daa8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85093c0d8a2f5e2ddc6bf1a2d3f1daa8">&#9670;&#160;</a></span>badResponses</h2>
+<a id="af4f000df45665c88b8d61fe84d8f0ce5" name="af4f000df45665c88b8d61fe84d8f0ce5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4f000df45665c88b8d61fe84d8f0ce5">&#9670;&#160;</a></span>badResponses</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -815,7 +843,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;string&gt; InterviewManager::badResponses</td>
+          <td class="memname">List&lt;string&gt; InterviewManager.badResponses</td>
         </tr>
       </table>
   </td>
@@ -825,12 +853,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>.</p>
 
 </div>
 </div>
-<a id="a5d0deb6f66569136b1b56c074a0b06ee" name="a5d0deb6f66569136b1b56c074a0b06ee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5d0deb6f66569136b1b56c074a0b06ee">&#9670;&#160;</a></span>goodQ1Index</h2>
+<a id="a59db96b569602e56ff434f1468cf19db" name="a59db96b569602e56ff434f1468cf19db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59db96b569602e56ff434f1468cf19db">&#9670;&#160;</a></span>goodQ1Index</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -839,7 +867,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int InterviewManager::goodQ1Index</td>
+          <td class="memname">int InterviewManager.goodQ1Index</td>
         </tr>
       </table>
   </td>
@@ -849,12 +877,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a1f52eb1a508b8e9f94c542e40694d32c" name="a1f52eb1a508b8e9f94c542e40694d32c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1f52eb1a508b8e9f94c542e40694d32c">&#9670;&#160;</a></span>goodQ2Index</h2>
+<a id="a1d8e15081f73eec70fd54eb20829fe6c" name="a1d8e15081f73eec70fd54eb20829fe6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d8e15081f73eec70fd54eb20829fe6c">&#9670;&#160;</a></span>goodQ2Index</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -863,7 +891,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int InterviewManager::goodQ2Index</td>
+          <td class="memname">int InterviewManager.goodQ2Index</td>
         </tr>
       </table>
   </td>
@@ -873,12 +901,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a579bf39d37be07c7a99cb83199729fee" name="a579bf39d37be07c7a99cb83199729fee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a579bf39d37be07c7a99cb83199729fee">&#9670;&#160;</a></span>badQuestionNumber</h2>
+<a id="a20cb3f0b62ed75a5cff8d10befae7384" name="a20cb3f0b62ed75a5cff8d10befae7384"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20cb3f0b62ed75a5cff8d10befae7384">&#9670;&#160;</a></span>badQuestionNumber</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -887,7 +915,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int InterviewManager::badQuestionNumber</td>
+          <td class="memname">int InterviewManager.badQuestionNumber</td>
         </tr>
       </table>
   </td>
@@ -897,12 +925,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a27a8d64205f44d236549e363f299abbb" name="a27a8d64205f44d236549e363f299abbb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a27a8d64205f44d236549e363f299abbb">&#9670;&#160;</a></span>userFeedbackText</h2>
+<a id="aa4068ed589a3b3a07f1f53260f139820" name="aa4068ed589a3b3a07f1f53260f139820"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4068ed589a3b3a07f1f53260f139820">&#9670;&#160;</a></span>userFeedbackText</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -911,7 +939,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TMP_Text InterviewManager::userFeedbackText</td>
+          <td class="memname">TMP_Text InterviewManager.userFeedbackText</td>
         </tr>
       </table>
   </td>
@@ -921,12 +949,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>.</p>
 
 </div>
 </div>
-<a id="a92cd33278f53ccd3647e46c8a68d6440" name="a92cd33278f53ccd3647e46c8a68d6440"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a92cd33278f53ccd3647e46c8a68d6440">&#9670;&#160;</a></span>interviewData</h2>
+<a id="aefafcd040090bbe373fc541e6923350e" name="aefafcd040090bbe373fc541e6923350e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefafcd040090bbe373fc541e6923350e">&#9670;&#160;</a></span>interviewData</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -935,7 +963,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classInterviewData.html">InterviewData</a> InterviewManager::interviewData</td>
+          <td class="memname"><a class="el" href="classInterviewData.html">InterviewData</a> InterviewManager.interviewData</td>
         </tr>
       </table>
   </td>
@@ -945,12 +973,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>.</p>
 
 </div>
 </div>
-<a id="a64d5f724e07a55236b03b3c461a8e897" name="a64d5f724e07a55236b03b3c461a8e897"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a64d5f724e07a55236b03b3c461a8e897">&#9670;&#160;</a></span>response1</h2>
+<a id="a6c6817559b1604651621035927d614f5" name="a6c6817559b1604651621035927d614f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c6817559b1604651621035927d614f5">&#9670;&#160;</a></span>response1</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -959,7 +987,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TMP_Text InterviewManager::response1</td>
+          <td class="memname">TMP_Text InterviewManager.response1</td>
         </tr>
       </table>
   </td>
@@ -969,12 +997,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
-
 </div>
 </div>
-<a id="ae588d6d00fbdb79c4c8d994729385d29" name="ae588d6d00fbdb79c4c8d994729385d29"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae588d6d00fbdb79c4c8d994729385d29">&#9670;&#160;</a></span>response2</h2>
+<a id="a86df949f9c972928b2bcf7c957d85720" name="a86df949f9c972928b2bcf7c957d85720"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86df949f9c972928b2bcf7c957d85720">&#9670;&#160;</a></span>response2</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -983,7 +1009,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TMP_Text InterviewManager::response2</td>
+          <td class="memname">TMP_Text InterviewManager.response2</td>
         </tr>
       </table>
   </td>
@@ -993,12 +1019,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
-
 </div>
 </div>
-<a id="a05232bf56f6a89203703d1f98dd1f8ec" name="a05232bf56f6a89203703d1f98dd1f8ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a05232bf56f6a89203703d1f98dd1f8ec">&#9670;&#160;</a></span>exploreResponse</h2>
+<a id="a382e8801bcf9a1dea6960654fe201468" name="a382e8801bcf9a1dea6960654fe201468"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a382e8801bcf9a1dea6960654fe201468">&#9670;&#160;</a></span>exploreResponse</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1007,7 +1031,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">TMP_Text InterviewManager::exploreResponse</td>
+          <td class="memname">TMP_Text InterviewManager.exploreResponse</td>
         </tr>
       </table>
   </td>
@@ -1017,12 +1041,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>.</p>
-
 </div>
 </div>
-<a id="a5e16f4d891bd00e2d4f986af1b7915ae" name="a5e16f4d891bd00e2d4f986af1b7915ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e16f4d891bd00e2d4f986af1b7915ae">&#9670;&#160;</a></span>correctSound</h2>
+<a id="afd9d294f1d54cedf03362d6aee779dc9" name="afd9d294f1d54cedf03362d6aee779dc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd9d294f1d54cedf03362d6aee779dc9">&#9670;&#160;</a></span>correctSound</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1031,7 +1053,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AudioSource InterviewManager::correctSound</td>
+          <td class="memname">AudioSource InterviewManager.correctSound</td>
         </tr>
       </table>
   </td>
@@ -1041,12 +1063,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>.</p>
 
 </div>
 </div>
-<a id="af928fd49a2bc81f7f19cd9b50795c1bd" name="af928fd49a2bc81f7f19cd9b50795c1bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af928fd49a2bc81f7f19cd9b50795c1bd">&#9670;&#160;</a></span>incorrectSound</h2>
+<a id="a5ac8af76c65831618ae49427d1433aeb" name="a5ac8af76c65831618ae49427d1433aeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ac8af76c65831618ae49427d1433aeb">&#9670;&#160;</a></span>incorrectSound</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1055,7 +1077,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AudioSource InterviewManager::incorrectSound</td>
+          <td class="memname">AudioSource InterviewManager.incorrectSound</td>
         </tr>
       </table>
   </td>
@@ -1065,55 +1087,71 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>.</p>
 
 </div>
 </div>
-<a id="a85beac1d17e1a40b2b9f83467a6a7bda" name="a85beac1d17e1a40b2b9f83467a6a7bda"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85beac1d17e1a40b2b9f83467a6a7bda">&#9670;&#160;</a></span>videoPlayer</h2>
+<a id="ab39816c64e8f98c8e4eca17668b6d644" name="ab39816c64e8f98c8e4eca17668b6d644"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab39816c64e8f98c8e4eca17668b6d644">&#9670;&#160;</a></span>videoPlayer</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">VideoPlayer InterviewManager::videoPlayer</td>
+          <td class="memname">VideoPlayer InterviewManager.videoPlayer</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">ContinueToInterview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">ContinueToInterview()</a>.</p>
 
 </div>
 </div>
-<a id="ac6911a683addcd71302fec5f17439373" name="ac6911a683addcd71302fec5f17439373"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac6911a683addcd71302fec5f17439373">&#9670;&#160;</a></span>badQuestionIndex</h2>
+<a id="a3bca66eb1972521ba40408d0b6216d7c" name="a3bca66eb1972521ba40408d0b6216d7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bca66eb1972521ba40408d0b6216d7c">&#9670;&#160;</a></span>badQuestionIndex</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int InterviewManager::badQuestionIndex = 0</td>
+          <td class="memname">int InterviewManager.badQuestionIndex = 0</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a8481ac95e304e872ff5fb4c560729e81">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#a72649ebd86c0fb87ca4cd76b0e8a586e">Start()</a>.</p>
 
 </div>
 </div>
-<a id="a173b0e7e90bf63dd112ee6be3dc0b273" name="a173b0e7e90bf63dd112ee6be3dc0b273"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a173b0e7e90bf63dd112ee6be3dc0b273">&#9670;&#160;</a></span>questionToggled</h2>
+<a id="a635f2fd047c8901419f7969e5d837533" name="a635f2fd047c8901419f7969e5d837533"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a635f2fd047c8901419f7969e5d837533">&#9670;&#160;</a></span>questionToggled</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool [] InterviewManager::questionToggled = { false, false, false }</td>
+          <td class="memname">bool [] InterviewManager.questionToggled = { false, false, false }</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#aa2c257e03bb41b870f7183bf3a3ae245">toggleQuestion()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">SelectQuestions()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">ShowResponse()</a>, and <a class="el" href="classInterviewManager.html#ab86a4b175d2c26d8ba3210e357458ed5">toggleQuestion()</a>.</p>
 
 </div>
 </div>

@@ -1,0 +1,9 @@
+<map id="VRThumbstickLocomotion.Update" name="VRThumbstickLocomotion.Update">
+<area shape="rect" id="Node000001" title="Reads both thumbsticks and applies movement and turning." alt="" coords="5,63,248,88"/>
+<area shape="rect" id="Node000002" href="$classVRThumbstickLocomotion.html#a371c50e0af3d3467531c0ce03f79513b" title="Moves the rig along the floor in the direction the head faces." alt="" coords="296,5,527,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,60,334,31,335,36,191,65"/>
+<area shape="rect" id="Node000003" href="$classVRThumbstickLocomotion.html#a4c1cf34e2bf447f407c0d91836292361" title="Reads the primary thumbstick of a controller." alt="" coords="297,55,525,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="248,73,284,73,284,78,248,78"/>
+<area shape="rect" id="Node000004" href="$classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead" title="Snap&#45;turns the rig around the head once per push; the stick must return to centre before the next tur..." alt="" coords="300,120,523,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="191,85,335,115,334,120,190,91"/>
+</map>

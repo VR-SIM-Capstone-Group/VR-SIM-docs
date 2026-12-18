@@ -1,0 +1,5 @@
+<map id="VRThumbstickLocomotion.Turn" name="VRThumbstickLocomotion.Turn">
+<area shape="rect" id="Node000001" title="Snap&#45;turns the rig around the head once per push; the stick must return to centre before the next tur..." alt="" coords="296,5,519,31"/>
+<area shape="rect" id="Node000002" href="$classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2" title="Reads both thumbsticks and applies movement and turning." alt="" coords="5,5,248,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="282,21,248,21,248,15,282,15"/>
+</map>

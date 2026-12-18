@@ -1,0 +1,5 @@
+<map id="ToySelectionTable.OnTriggerExit" name="ToySelectionTable.OnTriggerExit">
+<area shape="rect" id="Node000001" title="Removes a toy from the selection when it leaves the table." alt="" coords="5,5,235,31"/>
+<area shape="rect" id="Node000002" href="$classToySelectionManager.html#ae8c9046de8b39b861f8419bc2660d6b7" title="Removes a toy from the selection and returns it to the shelf." alt="" coords="283,5,523,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,15,269,15,269,21,235,21"/>
+</map>

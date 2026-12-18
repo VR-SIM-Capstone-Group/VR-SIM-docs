@@ -1,0 +1,5 @@
+<map id="PairedChoiceTrial.PrintRecords" name="PairedChoiceTrial.PrintRecords">
+<area shape="rect" id="Node000001" title="Writes every stored trial record to the debug log." alt="" coords="5,5,224,31"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceRecord.html#a6d9a8c147abe04b37d0a6c1c4e3b495f" title="Formats the record for the debug log." alt="" coords="272,5,479,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,15,258,15,258,21,224,21"/>
+</map>

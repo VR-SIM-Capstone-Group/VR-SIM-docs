@@ -1,0 +1,17 @@
+<map id="OrbSocket.OnItemExited" name="OrbSocket.OnItemExited">
+<area shape="rect" id="Node000001" title="Clears the held item when a toy leaves the orb and notifies the manager." alt="" coords="5,63,187,88"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a" title="Called by OrbSocket when an orb gains or loses a toy." alt="" coords="235,63,481,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,73,221,73,221,78,187,78"/>
+<area shape="rect" id="Node000003" href="$classPairUtil.html#a7139cfe65fcc39fa4eaa8edd5220ea1a" title="Checks, in any order, whether the placed items are exactly the two target items." alt="" coords="557,5,703,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="419,60,555,31,556,36,420,65"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458" title="Shows a message in the floating prompt above the orbs." alt="" coords="529,55,731,95"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="481,73,516,73,516,78,481,78"/>
+<area shape="rect" id="Node000007" href="$classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55" title="Starts a trial for the given pair." alt="" coords="533,120,727,145"/>
+<area shape="poly" id="edge5_Node000002_Node000007" title=" " alt="" coords="420,85,556,114,555,120,419,91"/>
+<area shape="rect" id="Node000005" href="$classPairPromptDisplay.html#ae7899564434cb9b4fe78e65120acf0ed" title="Sets the prompt text and shows it." alt="" coords="800,63,979,88"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="731,73,786,73,786,78,731,78"/>
+<area shape="rect" id="Node000008" href="$classPairedChoiceChild.html#a65ed3847cdf6134b55ebc4cc5abc8fc7" title="Clears the previous trial&#39;s choice." alt="" coords="779,116,1000,141"/>
+<area shape="poly" id="edge6_Node000007_Node000008" title=" " alt="" coords="728,128,765,128,765,133,728,134"/>
+<area shape="rect" id="Node000009" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="795,165,984,191"/>
+<area shape="poly" id="edge7_Node000007_Node000009" title=" " alt="" coords="704,143,803,160,802,166,703,148"/>
+</map>

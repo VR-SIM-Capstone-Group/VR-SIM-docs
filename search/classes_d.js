@@ -1,12 +1,10 @@
 var searchData=
 [
-  ['tableslots_0',['TableSlots',['../classTableSlots.html',1,'']]],
-  ['targettoy_1',['TargetToy',['../classTargetToy.html',1,'']]],
-  ['timeblock_2',['TimeBlock',['../classTimeBlock.html',1,'']]],
-  ['toggleactive_3',['ToggleActive',['../classToggleActive.html',1,'']]],
-  ['toymanager_4',['ToyManager',['../classToyManager.html',1,'']]],
-  ['toyprobablity_5',['ToyProbablity',['../classToyProbablity.html',1,'']]],
-  ['toyselectionmanager_6',['ToySelectionManager',['../classToySelectionManager.html',1,'']]],
-  ['toyselectiontable_7',['ToySelectionTable',['../classToySelectionTable.html',1,'']]],
-  ['toysocket_8',['ToySocket',['../classToySocket.html',1,'']]]
+  ['setinspect_0',['SetInspect',['../classSetInspect.html',1,'']]],
+  ['simulationmanager_1',['SimulationManager',['../classSimulationManager.html',1,'']]],
+  ['slot_2',['Slot',['../classTableSlots_1_1Slot.html',1,'TableSlots']]],
+  ['stagedetect_3',['StageDetect',['../classStageDetect.html',1,'']]],
+  ['stagemanager_4',['StageManager',['../classStageManager.html',1,'']]],
+  ['stagerandomize_5',['StageRandomize',['../classStageRandomize.html',1,'']]],
+  ['stagetracker_6',['StageTracker',['../classStageTracker.html',1,'']]]
 ];

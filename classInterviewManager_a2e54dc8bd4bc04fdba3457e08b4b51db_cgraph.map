@@ -1,0 +1,5 @@
+<map id="InterviewManager.ContinueToAssessment" name="InterviewManager.ContinueToAssessment">
+<area shape="rect" id="Node000001" title="Loads the Main Scene for the preference assessment." alt="" coords="5,5,207,45"/>
+<area shape="rect" id="Node000002" href="$classInterviewManager.html#a1e15bcdf843ccb220913414d8f5da8d8" title="Loads the Main Scene in the background." alt="" coords="255,5,468,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,23,241,23,241,28,207,28"/>
+</map>

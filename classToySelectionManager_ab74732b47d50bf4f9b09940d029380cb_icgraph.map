@@ -1,0 +1,5 @@
+<map id="ToySelectionManager.StartToySelection" name="ToySelectionManager.StartToySelection">
+<area shape="rect" id="Node000001" title="Shows the toy selection prompt." alt="" coords="191,5,385,45"/>
+<area shape="rect" id="Node000002" href="$classStageDetect.html#af62cb3710a23b63d5f6a9f955f0c6492" title="This script is only used in the case that data analysis is selected from the main scene." alt="" coords="5,13,143,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,28,143,28,143,23,177,23"/>
+</map>

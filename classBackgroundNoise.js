@@ -1,11 +1,11 @@
 var classBackgroundNoise =
 [
-    [ "StartFade", "classBackgroundNoise.html#a4dbd58790d25aae92421ccd7807069c0", null ],
-    [ "Start", "classBackgroundNoise.html#abf9bb232ae3877733d367d9541f784e9", null ],
-    [ "SetVolume", "classBackgroundNoise.html#ac442f20a9cf58906d097568d8b92d089", null ],
-    [ "ResetVolume", "classBackgroundNoise.html#ada4df6ab1dedd69876c034ecabcf2e54", null ],
-    [ "Instance", "classBackgroundNoise.html#ab20f9d989dec594393940db7727a6271", null ],
-    [ "backgroundAudio", "classBackgroundNoise.html#a572f78c33ae2834620cfec34b5580d18", null ],
-    [ "startVolume", "classBackgroundNoise.html#a586058a6046ac472730944c90ed5911b", null ],
-    [ "fadeDuration", "classBackgroundNoise.html#aa435b9da2eaa5e1cf55064216b13cd98", null ]
+    [ "StartFade", "classBackgroundNoise.html#a8d2a69c8a69c4873531cb8ad3499c961", null ],
+    [ "Start", "classBackgroundNoise.html#a887808ad2ecc7407d5bce5466555976d", null ],
+    [ "SetVolume", "classBackgroundNoise.html#ad336ae40055b1ae70496bb11e353ad21", null ],
+    [ "ResetVolume", "classBackgroundNoise.html#a2ad7e7f5e38146b3a8091c93bbebf689", null ],
+    [ "Instance", "classBackgroundNoise.html#a19e57b3c4ca984cb0e8a849ce4dd714c", null ],
+    [ "backgroundAudio", "classBackgroundNoise.html#aa1a37525f30d37f43a8636ab8e216cf0", null ],
+    [ "startVolume", "classBackgroundNoise.html#ac04010ebe4c2362a7853a3e2159ad8d7", null ],
+    [ "fadeDuration", "classBackgroundNoise.html#a3ab86652a38dc69f7e4ac6c0edfe71bb", null ]
 ];

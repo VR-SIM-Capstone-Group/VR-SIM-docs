@@ -1,0 +1,7 @@
+<map id="ControllerTutorial.Update" name="ControllerTutorial.Update">
+<area shape="rect" id="Node000001" title="Watches the menu button (or T on the keyboard): toggles the walkthrough while it is enabled,..." alt="" coords="5,35,191,60"/>
+<area shape="rect" id="Node000002" href="$classControllerTutorial.html#a39d3d876ed0a3c90c62eaee5b1c8aeb2" title="Ignores the menu button for half a second after a press." alt="" coords="239,5,441,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,33,225,29,225,35,191,39"/>
+<area shape="rect" id="Node000003" href="$classControllerTutorial.html#a31db6469895ae3002b623aa32fba3f8e" title="Shows or hides the left and right controller reference canvases." alt="" coords="251,55,429,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,55,237,61,237,66,191,61"/>
+</map>

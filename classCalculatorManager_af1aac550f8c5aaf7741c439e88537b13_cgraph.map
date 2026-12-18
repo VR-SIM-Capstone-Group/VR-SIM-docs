@@ -1,0 +1,5 @@
+<map id="CalculatorManager.DecrementCount" name="CalculatorManager.DecrementCount">
+<area shape="rect" id="Node000001" title="Subtracts one from a counter, down to zero." alt="" coords="5,5,225,45"/>
+<area shape="rect" id="Node000002" href="$classCalculatorManager.html#ad08d8ec19c68da9eeba6a4d0f1e0601b" title="Sets one counter and its label." alt="" coords="273,13,480,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,23,259,23,259,28,226,28"/>
+</map>

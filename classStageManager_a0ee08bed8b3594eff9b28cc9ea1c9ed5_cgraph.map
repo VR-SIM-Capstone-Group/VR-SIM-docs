@@ -1,0 +1,5 @@
+<map id="StageManager.OpenStageSelect" name="StageManager.OpenStageSelect">
+<area shape="rect" id="Node000001" title="Opens the stage menu, with a close button when opened from the in&#45;game menu." alt="" coords="5,5,236,31"/>
+<area shape="rect" id="Node000002" href="$classStageManager.html#a315b8ad8d491b9a38b0729636bfa2613" title="Selects a stage and highlights its button." alt="" coords="284,5,461,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,15,270,15,270,21,236,21"/>
+</map>

@@ -1,17 +1,17 @@
 var classVRThumbstickLocomotion =
 [
-    [ "Bootstrap", "classVRThumbstickLocomotion.html#aa69489800848a950b29b472469ad52ec", null ],
-    [ "AttachToOrigins", "classVRThumbstickLocomotion.html#a93760914c2ebe7eace6d6e9baa2ce1d9", null ],
-    [ "Awake", "classVRThumbstickLocomotion.html#a5162c59a592b5c7c46dc3a362a883440", null ],
-    [ "Update", "classVRThumbstickLocomotion.html#aa637ec56ba8de0ad22b7dc2e997f5b93", null ],
-    [ "ReadStick", "classVRThumbstickLocomotion.html#abf1a4f1465a94ada13db2c1b2f26a04b", null ],
-    [ "Move", "classVRThumbstickLocomotion.html#af1536597947cb7d6b84ab98eb6de55df", null ],
-    [ "Turn", "classVRThumbstickLocomotion.html#aaa31ce7660700dc75621ca8855821ae9", null ],
-    [ "moveSpeed", "classVRThumbstickLocomotion.html#a139e8dfb98a0e09b26ae73e43dbe3973", null ],
-    [ "snapAngle", "classVRThumbstickLocomotion.html#a3473cb938e8af2a67631350f59aa4de7", null ],
-    [ "deadZone", "classVRThumbstickLocomotion.html#a554301f918d8112aea98c1616b74133f", null ],
-    [ "turnThreshold", "classVRThumbstickLocomotion.html#a2976b444e69f20ddf3062addf77ded9e", null ],
-    [ "origin", "classVRThumbstickLocomotion.html#a8649df3ef16b297e2466da3f2a3b330b", null ],
-    [ "turnLatched", "classVRThumbstickLocomotion.html#a102884c49cd9714ffda30ef1e0f7c5f6", null ],
-    [ "devices", "classVRThumbstickLocomotion.html#ab223957fd4ddfa388db4123954ada153", null ]
+    [ "Bootstrap", "classVRThumbstickLocomotion.html#ae4af63d00049e3bc6056b0d061731edf", null ],
+    [ "AttachToOrigins", "classVRThumbstickLocomotion.html#a16170aa233e66b53f0d87c9ac7c5287d", null ],
+    [ "Awake", "classVRThumbstickLocomotion.html#ab6ecab2593562a1766d1370843685efb", null ],
+    [ "Update", "classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2", null ],
+    [ "ReadStick", "classVRThumbstickLocomotion.html#a4c1cf34e2bf447f407c0d91836292361", null ],
+    [ "Move", "classVRThumbstickLocomotion.html#a371c50e0af3d3467531c0ce03f79513b", null ],
+    [ "Turn", "classVRThumbstickLocomotion.html#ad94511563218befbf93905cda2662ead", null ],
+    [ "moveSpeed", "classVRThumbstickLocomotion.html#acb88f75a9cb155a8e0c121bd9d902410", null ],
+    [ "snapAngle", "classVRThumbstickLocomotion.html#ab35da83c2fd86796a6033cb404e81acc", null ],
+    [ "deadZone", "classVRThumbstickLocomotion.html#aa73f8b2b1a08d7c26d041db75568d225", null ],
+    [ "turnThreshold", "classVRThumbstickLocomotion.html#ae60b2b41d4315b17d7de3276f6891dbc", null ],
+    [ "origin", "classVRThumbstickLocomotion.html#abc9c690448690cf1077ce18575ac7b07", null ],
+    [ "turnLatched", "classVRThumbstickLocomotion.html#a75277bb3bbbf8aaaac64fcc06a4712da", null ],
+    [ "devices", "classVRThumbstickLocomotion.html#a841adeb9ec213fa9590242550ad527d2", null ]
 ];

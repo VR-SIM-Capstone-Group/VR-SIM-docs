@@ -1,10 +1,10 @@
 var searchData=
 [
-  ['dataanalysistutorial_0',['DataAnalysisTutorial',['../classSimulationManager.html#a38b537b997480be090bceaec64d57072',1,'SimulationManager']]],
-  ['debounce_1',['debounce',['../classControllerMain.html#a5f2f5ecb254bc4c0c9b48df2504a48ec',1,'ControllerMain::Debounce()'],['../classControllerTutorial.html#a15d1f61f9f85449f7ff444de1bc17300',1,'ControllerTutorial::Debounce()']]],
-  ['decrementcount_2',['DecrementCount',['../classCalculatorManager.html#a5aece63f9220d28c844b6812181078f2',1,'CalculatorManager']]],
-  ['delayedstart_3',['delayedstart',['../classInterviewData.html#a768751d64f151c3620243ee054dd72ab',1,'InterviewData::delayedStart()'],['../classSimulationManager.html#a02b535b507b519fda7196b6185e545f4',1,'SimulationManager::DelayedStart()']]],
-  ['disableinteractionprompt_4',['DisableInteractionPrompt',['../classChildInteractionManager.html#ac809005efbbb9ab16aff58d2ce75fb1f',1,'ChildInteractionManager']]],
-  ['disableunsusedsockets_5',['DisableUnsusedSockets',['../classToyManager.html#adb3565548de7c7d60cb93ca51e62a8b2',1,'ToyManager']]],
-  ['disablewalkthrough_6',['DisableWalkthrough',['../classControllerTutorial.html#a8bf60c025d9d285ac75466ec06a002d2',1,'ControllerTutorial']]]
+  ['dataanalysistutorial_0',['DataAnalysisTutorial',['../classSimulationManager.html#a2f3fe8487ab45c2f12b5f0160890ccf9',1,'SimulationManager']]],
+  ['debounce_1',['debounce',['../classControllerMain.html#add5d57904df39a04f55151113ac65ab4',1,'ControllerMain.Debounce()'],['../classControllerTutorial.html#a39d3d876ed0a3c90c62eaee5b1c8aeb2',1,'ControllerTutorial.Debounce()']]],
+  ['decrementcount_2',['DecrementCount',['../classCalculatorManager.html#af1aac550f8c5aaf7741c439e88537b13',1,'CalculatorManager']]],
+  ['delayedstart_3',['delayedstart',['../classSimulationManager.html#a607dc2044a468834f963b50fa47110c2',1,'SimulationManager.DelayedStart()'],['../classInterviewData.html#ae1b4c5f45a793b9a75b434c347e79973',1,'InterviewData.delayedStart()']]],
+  ['disableinteractionprompt_4',['DisableInteractionPrompt',['../classChildInteractionManager.html#a47c0e2f4def86792f99cdbdd4fd52255',1,'ChildInteractionManager']]],
+  ['disableunsusedsockets_5',['DisableUnsusedSockets',['../classToyManager.html#ac125c57cbe45ac1ace4a2ba60b1134e8',1,'ToyManager']]],
+  ['disablewalkthrough_6',['DisableWalkthrough',['../classControllerTutorial.html#a119b9fb71fe7f2382090288655807519',1,'ControllerTutorial']]]
 ];

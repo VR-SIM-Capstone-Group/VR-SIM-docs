@@ -1,0 +1,5 @@
+<map id="PairedChoiceManager.AutoStartWhenTableFull" name="PairedChoiceManager.AutoStartWhenTableFull">
+<area shape="rect" id="Node000001" title="Starts the first pair once all six table slots have held a toy for autoStartDelay seconds." alt="" coords="267,5,463,45"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9" title="Handles the desktop test keys (T checks numbering, R starts the next pair) and auto&#45;starts the assess..." alt="" coords="5,13,219,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="253,28,219,28,219,23,253,23"/>
+</map>

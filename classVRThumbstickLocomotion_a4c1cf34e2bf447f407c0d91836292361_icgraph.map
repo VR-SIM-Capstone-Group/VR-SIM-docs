@@ -1,0 +1,5 @@
+<map id="VRThumbstickLocomotion.ReadStick" name="VRThumbstickLocomotion.ReadStick">
+<area shape="rect" id="Node000001" title="Reads the primary thumbstick of a controller." alt="" coords="296,5,524,45"/>
+<area shape="rect" id="Node000002" href="$classVRThumbstickLocomotion.html#ac8a8ae33d16fd31b43abc5a3102cfaa2" title="Reads both thumbsticks and applies movement and turning." alt="" coords="5,13,248,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="282,28,248,28,248,23,282,23"/>
+</map>

@@ -1,5 +1,0 @@
-<map id="ButtonWalkthrough::ResetWalkthrough" name="ButtonWalkthrough::ResetWalkthrough">
-<area shape="rect" id="Node000001" title="Resets the step so it can be played again: clears success, clears the clipboard selection and locks C..." alt="" coords="5,5,160,45"/>
-<area shape="rect" id="Node000002" href="$classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9" title="Clipboard button handler." alt="" coords="208,5,373,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,23,195,23,195,28,160,28"/>
-</map>

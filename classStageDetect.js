@@ -1,17 +1,17 @@
 var classStageDetect =
 [
-    [ "Start", "classStageDetect.html#a0f6af2443b06c75b4964a84951aecd2a", null ],
-    [ "fakeCalculate", "classStageDetect.html#a2eaa1599d8bf4519b1bc4daf5fc00513", null ],
-    [ "fakeContinue", "classStageDetect.html#a04bbbee9fad5188e7880269f7060eec5", null ],
-    [ "prefSimProps", "classStageDetect.html#a6742998988995f4e841ebfdcd1339b0e", null ],
-    [ "clipboard", "classStageDetect.html#ad5295e6bd9d9a7a6000910d9c2c55c01", null ],
-    [ "selectTable", "classStageDetect.html#a7665d97e72b6cd7e5c47c30c19dfb371", null ],
-    [ "presessionChild", "classStageDetect.html#a17aa13b456bf1e17f7bef83d44b31b0a", null ],
-    [ "fakeObserverCanvas", "classStageDetect.html#a80eecd20d24ee10d1ccaafa09172f5bb", null ],
-    [ "fakeResultsCanvas", "classStageDetect.html#ae8ea10ed75a8980de2151e4066f55813", null ],
-    [ "fakeCalculatorCanvas", "classStageDetect.html#abc71ce0ed0af24cbf3f751ff5668b76a", null ],
-    [ "fakeCalculatorManager", "classStageDetect.html#ad01229045c97d103e660bfc12bb2a05a", null ],
-    [ "videoPlayer", "classStageDetect.html#a25445d41f30c4c87414b59d6f2adfdcd", null ],
-    [ "blockToys", "classStageDetect.html#ac75a0ac79f1cc3737aab07084d6d63ea", null ],
-    [ "toySelectionManager", "classStageDetect.html#a6c512f3b4d476e659011a838e4fe4fe8", null ]
+    [ "Start", "classStageDetect.html#af62cb3710a23b63d5f6a9f955f0c6492", null ],
+    [ "fakeCalculate", "classStageDetect.html#ab93c6c2cd8dd594be524ea3c245681c8", null ],
+    [ "fakeContinue", "classStageDetect.html#add2ddea92b62af9f36e272b0f4a8ddeb", null ],
+    [ "prefSimProps", "classStageDetect.html#afb603c01ac888a76cb0ae1a9b46f1244", null ],
+    [ "clipboard", "classStageDetect.html#ad8e12ba943fdffed698d760f02797ed0", null ],
+    [ "selectTable", "classStageDetect.html#afa8de97d4d27948c631d312da1dc2d5a", null ],
+    [ "presessionChild", "classStageDetect.html#a47fa3a2dd8c125e94608f52135c7c514", null ],
+    [ "fakeObserverCanvas", "classStageDetect.html#a85c1e8e398f903ac103eb98f853953f0", null ],
+    [ "fakeResultsCanvas", "classStageDetect.html#afc73117ce9fbd6dfc1e127b4b002a0f1", null ],
+    [ "fakeCalculatorCanvas", "classStageDetect.html#ac34f54710616afbf9f4918d9c0e06569", null ],
+    [ "fakeCalculatorManager", "classStageDetect.html#aed72b57e1201105fe7a3f0b117d5401a", null ],
+    [ "videoPlayer", "classStageDetect.html#a8c531e9e0dfda12ce9c2bb117a25b021", null ],
+    [ "blockToys", "classStageDetect.html#a06557c1d949331015476ac36b13d173e", null ],
+    [ "toySelectionManager", "classStageDetect.html#a75105e170b8436e08852616f689cc7fb", null ]
 ];

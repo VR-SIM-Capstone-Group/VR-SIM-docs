@@ -1,5 +1,0 @@
-<map id="SimulationManager::SelectReinforcer" name="SimulationManager::SelectReinforcer">
-<area shape="rect" id="Node000001" title="Records the toy the user picks as the reinforcer, with guided&#45;mode feedback." alt="" coords="5,5,163,45"/>
-<area shape="rect" id="Node000002" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="211,13,360,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,23,197,23,197,28,163,28"/>
-</map>

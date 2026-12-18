@@ -1,0 +1,5 @@
+<map id="ControllerTutorial.Debounce" name="ControllerTutorial.Debounce">
+<area shape="rect" id="Node000001" title="Ignores the menu button for half a second after a press." alt="" coords="239,5,441,31"/>
+<area shape="rect" id="Node000002" href="$classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac" title="Watches the menu button (or T on the keyboard): toggles the walkthrough while it is enabled,..." alt="" coords="5,5,191,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,21,191,21,191,15,225,15"/>
+</map>

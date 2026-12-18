@@ -1,5 +1,0 @@
-<map id="ToySelectionManager::StartToySelection" name="ToySelectionManager::StartToySelection">
-<area shape="rect" id="Node000001" title="Shows the toy selection prompt." alt="" coords="195,5,356,45"/>
-<area shape="rect" id="Node000002" href="$classStageDetect.html#a0f6af2443b06c75b4964a84951aecd2a" title="This script is only used in the case that data analysis is selected from the main scene." alt="" coords="5,13,147,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,28,147,28,147,23,181,23"/>
-</map>

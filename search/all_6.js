@@ -1,19 +1,19 @@
 var searchData=
 [
-  ['gamecoroutine_0',['GameCoroutine',['../classSimulationManager.html#a3736a36657edc61f4a00d30f0f2f0ff3',1,'SimulationManager']]],
-  ['getallinslotorder_1',['GetAllInSlotOrder',['../classTableSlots.html#ab804a7fab9f7da7be94fd5791202fe94',1,'TableSlots']]],
-  ['getnonpreferredtoys_2',['getNonpreferredToys',['../classInterviewData.html#a898f2187ffe6df5102bfde35901ee4ba',1,'InterviewData']]],
-  ['getpreferredtoys_3',['getPreferredToys',['../classInterviewData.html#a41083e25d54269572ee31d9858bf8eb4',1,'InterviewData']]],
-  ['getrandom_4',['GetRandom',['../classSimulationManager.html#aa6f566a84a65201639254cf4d91e3cc3',1,'SimulationManager']]],
-  ['gettoy_5',['GetToy',['../classTableSlots.html#a50ea0ad04a637be5d1d4ca21906ba3c6',1,'TableSlots']]],
-  ['gettoynumber_6',['GetToyNumber',['../classTableSlots.html#a2cbc47fe3635bb3fb2cf758cec98f899',1,'TableSlots']]],
-  ['goodfeedback_7',['goodFeedback',['../classChildInteractionManager.html#ac8e031ad2d14a1b818470e8de48327ee',1,'ChildInteractionManager']]],
-  ['goodq1index_8',['goodQ1Index',['../classInterviewManager.html#a5d0deb6f66569136b1b56c074a0b06ee',1,'InterviewManager']]],
-  ['goodq2index_9',['goodQ2Index',['../classInterviewManager.html#a1f52eb1a508b8e9f94c542e40694d32c',1,'InterviewManager']]],
-  ['goodquestions_10',['goodQuestions',['../classInterviewManager.html#a33bd761b90ff2e337fbfa5ba86ae4615',1,'InterviewManager']]],
-  ['grabbingokbutton_11',['grabbingOKButton',['../classGrabbingWalkthrough.html#add22e49ba416e79567c9d903dc8f1d7c',1,'GrabbingWalkthrough']]],
+  ['gamecoroutine_0',['GameCoroutine',['../classSimulationManager.html#aca059dd5abf977f998202406a50b70eb',1,'SimulationManager']]],
+  ['getallinslotorder_1',['GetAllInSlotOrder',['../classTableSlots.html#aa9f2a07946f13aaf318e14f6797bc985',1,'TableSlots']]],
+  ['getnonpreferredtoys_2',['getNonpreferredToys',['../classInterviewData.html#ad668c77314d93f55680a6dfec3d7be7d',1,'InterviewData']]],
+  ['getpreferredtoys_3',['getPreferredToys',['../classInterviewData.html#a06948adde175582d3440163a74b9ee9f',1,'InterviewData']]],
+  ['getrandom_4',['GetRandom',['../classSimulationManager.html#ac3bb66e9d747e3938324207fcdae22f8',1,'SimulationManager']]],
+  ['gettoy_5',['GetToy',['../classTableSlots.html#ab12b894c90c5f5a0ccecc0c195cfb9ae',1,'TableSlots']]],
+  ['gettoynumber_6',['GetToyNumber',['../classTableSlots.html#accdba28a60ee1ee1a6fb2342c8bb02f5',1,'TableSlots']]],
+  ['goodfeedback_7',['goodFeedback',['../classChildInteractionManager.html#a85c69128111a568773b4653444b9ebe8',1,'ChildInteractionManager']]],
+  ['goodq1index_8',['goodQ1Index',['../classInterviewManager.html#a59db96b569602e56ff434f1468cf19db',1,'InterviewManager']]],
+  ['goodq2index_9',['goodQ2Index',['../classInterviewManager.html#a1d8e15081f73eec70fd54eb20829fe6c',1,'InterviewManager']]],
+  ['goodquestions_10',['goodQuestions',['../classInterviewManager.html#a7773a969f3bee946722e2bd2d81873d6',1,'InterviewManager']]],
+  ['grabbingokbutton_11',['grabbingOKButton',['../classGrabbingWalkthrough.html#a1f5234fb76bec5c3bebb4c9c624fbee3',1,'GrabbingWalkthrough']]],
   ['grabbingwalkthrough_12',['GrabbingWalkthrough',['../classGrabbingWalkthrough.html',1,'']]],
   ['grabbingwalkthrough_2ecs_13',['GrabbingWalkthrough.cs',['../GrabbingWalkthrough_8cs.html',1,'']]],
-  ['greycolor_14',['GreyColor',['../classResultRow.html#ac52af0d81f5bcf8249e4f8804450bb70',1,'ResultRow']]],
-  ['guidedmodebutton_15',['guidedModeButton',['../classModeManager.html#ada66d151c0c64a715bb2e206688cfc5e',1,'ModeManager']]]
+  ['greycolor_14',['GreyColor',['../classResultRow.html#a3fcc62674f631d0985bc7014f432945f',1,'ResultRow']]],
+  ['guidedmodebutton_15',['guidedModeButton',['../classModeManager.html#ae915423a22d9a7982cfc1fea5f01d9d6',1,'ModeManager']]]
 ];

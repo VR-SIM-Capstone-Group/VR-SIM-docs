@@ -1,0 +1,7 @@
+<map id="GrabbingWalkthrough.OnGrab" name="GrabbingWalkthrough.OnGrab">
+<area shape="rect" id="Node000001" title="Called when the practice toy is grabbed." alt="" coords="5,13,221,38"/>
+<area shape="rect" id="Node000002" href="$classGrabbingWalkthrough.html#a602c23ce37813e3b0bbc1c92e59eee60" title="Waits two seconds after a successful grab, then shows the place step." alt="" coords="269,5,467,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,23,256,23,256,28,222,28"/>
+<area shape="rect" id="Node000003" href="$classGrabbingWalkthrough.html#a2b88659bddfce96745dfa8791df3d355" title="Swaps the pick&#45;up instructions for the place instructions." alt="" coords="515,5,740,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="467,23,501,23,501,28,467,28"/>
+</map>

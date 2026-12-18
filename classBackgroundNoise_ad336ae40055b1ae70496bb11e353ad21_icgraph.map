@@ -1,0 +1,7 @@
+<map id="BackgroundNoise.SetVolume" name="BackgroundNoise.SetVolume">
+<area shape="rect" id="Node000001" title="Sets the background volume immediately." alt="" coords="476,13,687,38"/>
+<area shape="rect" id="Node000002" href="$classVideoControls.html#a2733da4ae96f5045429efc4de3a1e419" title="Mutes the background noise when the video starts." alt="" coords="201,5,428,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="462,28,428,28,428,23,462,23"/>
+<area shape="rect" id="Node000003" href="$classVideoControls.html#ad828ad4096f7a061ac2a96fd5736d229" title="Hooks the video&#39;s start and end events and locks the buttons until the video ends." alt="" coords="5,13,153,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="188,28,154,28,154,23,188,23"/>
+</map>

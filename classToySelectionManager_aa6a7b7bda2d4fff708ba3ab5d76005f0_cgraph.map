@@ -1,0 +1,12 @@
+<map id="ToySelectionManager.FinishSelection" name="ToySelectionManager.FinishSelection">
+<area shape="rect" id="Node000001" title="Done button handler." alt="" coords="5,88,208,128"/>
+<area shape="rect" id="Node000002" href="$classDataSheetManager.html#af128f9d311d2114420c1fe6267de7d88" title="Shows the data sheet tutorial and locks the Fill button until it is finished (guided mode)." alt="" coords="256,5,460,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,85,283,47,284,52,169,91"/>
+<area shape="rect" id="Node000003" href="$classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7" title="Counts the filled slots." alt="" coords="508,95,673,121"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="208,105,494,105,494,111,208,111"/>
+<area shape="rect" id="Node000004" href="$classTableSlots.html#a527a09bbc515ca959fccfcca82ccf3ab" title="Checks whether all six slots hold a toy." alt="" coords="295,121,421,146"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="208,116,281,123,280,128,208,121"/>
+<area shape="rect" id="Node000005" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="285,170,431,195"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="166,126,257,155,291,164,289,169,255,160,164,131"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="421,124,494,116,494,121,422,129"/>
+</map>

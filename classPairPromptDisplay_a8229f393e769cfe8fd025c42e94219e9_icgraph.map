@@ -1,7 +1,0 @@
-<map id="PairPromptDisplay::Place" name="PairPromptDisplay::Place">
-<area shape="rect" id="Node000001" title="Places the prompt above the midpoint of the orbs and turns it to face the camera while staying uprigh..." alt="" coords="237,35,387,75"/>
-<area shape="rect" id="Node000002" href="$classPairPromptDisplay.html#a449399b93dbb57a3a685b0cdeb9e91bf" title="Repositions the prompt every frame after the camera has moved." alt="" coords="23,5,172,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,45,172,38,172,33,224,40"/>
-<area shape="rect" id="Node000003" href="$classPairPromptDisplay.html#adb478972ab81bdea80f554a85251bcf5" title="Sets the prompt text and shows it." alt="" coords="5,70,189,95"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,69,190,73,189,68,223,64"/>
-</map>

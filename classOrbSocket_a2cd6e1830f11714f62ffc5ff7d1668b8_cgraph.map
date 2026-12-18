@@ -1,0 +1,5 @@
+<map id="OrbSocket.ReleaseRoutine" name="OrbSocket.ReleaseRoutine">
+<area shape="rect" id="Node000001" title="Turns the socket off, drops its toy and waits two physics steps so the release has taken effect." alt="" coords="5,5,200,31"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="248,5,393,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,15,234,15,234,21,200,21"/>
+</map>

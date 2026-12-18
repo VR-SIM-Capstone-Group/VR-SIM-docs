@@ -1,0 +1,5 @@
+<map id="ControllerTutorial.FinishWalkthrough" name="ControllerTutorial.FinishWalkthrough">
+<area shape="rect" id="Node000001" title="Ends the walkthrough and shows the welcome screen." alt="" coords="279,5,455,45"/>
+<area shape="rect" id="Node000002" href="$classGrabbingWalkthrough.html#ad9c617d7eee36cfb8167921a5b51561d" title="Ends the step: resets the toy and flags, hides the props and tells ControllerTutorial the walkthrough..." alt="" coords="5,13,231,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="265,28,231,28,231,23,265,23"/>
+</map>

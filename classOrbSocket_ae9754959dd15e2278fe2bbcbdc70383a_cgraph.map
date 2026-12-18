@@ -1,5 +1,0 @@
-<map id="OrbSocket::ReleaseRoutine" name="OrbSocket::ReleaseRoutine">
-<area shape="rect" id="Node000001" title="Turns the socket off, drops its toy and waits two physics steps so the release has taken effect." alt="" coords="5,5,204,31"/>
-<area shape="rect" id="Node000002" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="252,5,401,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,15,238,15,238,21,204,21"/>
-</map>

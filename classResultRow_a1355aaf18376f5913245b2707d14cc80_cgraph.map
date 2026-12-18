@@ -1,7 +1,0 @@
-<map id="ResultRow::TestShow" name="ResultRow::TestShow">
-<area shape="rect" id="Node000001" title="Inspector test: shows a sample row (offered 1 and 6, correct 6, user 1)." alt="" coords="5,5,164,31"/>
-<area shape="rect" id="Node000002" href="$classResultRow.html#a38ea4055eec82463de059a165c9aa4a2" title="Colors the row for one trial." alt="" coords="212,5,345,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,15,198,15,198,21,164,21"/>
-<area shape="rect" id="Node000003" href="$classResultRow.html#a8d2a75d4e9fb2d1910a33aa44e8bb16e" title="Turns every cell grey." alt="" coords="393,5,556,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="345,15,380,15,380,21,345,21"/>
-</map>

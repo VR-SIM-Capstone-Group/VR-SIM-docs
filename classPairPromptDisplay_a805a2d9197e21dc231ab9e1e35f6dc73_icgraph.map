@@ -1,0 +1,5 @@
+<map id="PairPromptDisplay.Create" name="PairPromptDisplay.Create">
+<area shape="rect" id="Node000001" title="Creates a hidden prompt object positioned between two orbs." alt="" coords="251,5,437,31"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a1be1377788975529b5f705c81e86f265" title="Creates the floating prompt text above the two orbs." alt="" coords="5,5,203,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="237,21,203,21,203,15,237,15"/>
+</map>

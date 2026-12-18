@@ -1,0 +1,16 @@
+<map id="OrbSocket.OnEnable" name="OrbSocket.OnEnable">
+<area shape="rect" id="Node000001" title="Subscribes to the socket&#39;s select enter and exit events." alt="" coords="5,63,160,88"/>
+<area shape="rect" id="Node000002" href="$classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83" title="Records the item placed in the orb and notifies the manager." alt="" coords="208,37,399,63"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,64,194,60,195,65,161,69"/>
+<area shape="rect" id="Node000037" href="$classOrbSocket.html#a37c98368c9d703a3713f3143ec588637" title="Clears the held item when a toy leaves the orb and notifies the manager." alt="" coords="213,87,394,112"/>
+<area shape="poly" id="edge6_Node000001_Node000037" title=" " alt="" coords="161,81,199,85,199,91,160,86"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a" title="Called by OrbSocket when an orb gains or loses a toy." alt="" coords="447,63,693,88"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="399,56,433,60,433,65,399,62"/>
+<area shape="rect" id="Node000004" href="$classPairUtil.html#a7139cfe65fcc39fa4eaa8edd5220ea1a" title="Checks, in any order, whether the placed items are exactly the two target items." alt="" coords="769,5,915,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="631,60,767,31,768,36,632,65"/>
+<area shape="rect" id="Node000005" href="$classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458" title="Shows a message in the floating prompt above the orbs." alt="" coords="741,55,943,95"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="693,73,728,73,728,78,693,78"/>
+<area shape="rect" id="Node000008" href="$classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55" title="Starts a trial for the given pair." alt="" coords="745,120,939,145"/>
+<area shape="poly" id="edge5_Node000003_Node000008" title=" " alt="" coords="632,85,768,114,767,120,631,91"/>
+<area shape="poly" id="edge7_Node000037_Node000003" title=" " alt="" coords="394,89,433,85,434,90,394,94"/>
+</map>

@@ -93,7 +93,8 @@ $(document).ready(function(){initNavTree('classResultRow.html',''); initResizabl
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
-<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
+<a href="#pri-static-attribs">Static Private Attributes</a> &#124;
 <a href="classResultRow-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ResultRow Class Reference</div></div>
 </div><!--header-->
@@ -114,45 +115,48 @@ Collaboration diagram for ResultRow:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a8d2a75d4e9fb2d1910a33aa44e8bb16e" id="r_a8d2a75d4e9fb2d1910a33aa44e8bb16e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a8d2a75d4e9fb2d1910a33aa44e8bb16e">ResetRow</a> ()</td></tr>
-<tr class="memdesc:a8d2a75d4e9fb2d1910a33aa44e8bb16e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns every cell grey.  <br /></td></tr>
-<tr class="separator:a8d2a75d4e9fb2d1910a33aa44e8bb16e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a38ea4055eec82463de059a165c9aa4a2" id="r_a38ea4055eec82463de059a165c9aa4a2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a38ea4055eec82463de059a165c9aa4a2">Show</a> (int offeredA, int offeredB, int correctItem, int userItem)</td></tr>
-<tr class="memdesc:a38ea4055eec82463de059a165c9aa4a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colors the row for one trial.  <br /></td></tr>
-<tr class="separator:a38ea4055eec82463de059a165c9aa4a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1355aaf18376f5913245b2707d14cc80" id="r_a1355aaf18376f5913245b2707d14cc80"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a1355aaf18376f5913245b2707d14cc80">TestShow</a> ()</td></tr>
-<tr class="memdesc:a1355aaf18376f5913245b2707d14cc80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inspector test: shows a sample row (offered 1 and 6, correct 6, user 1).  <br /></td></tr>
-<tr class="separator:a1355aaf18376f5913245b2707d14cc80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a44556e4880d8e21fee965a28f7e11cf8" id="r_a44556e4880d8e21fee965a28f7e11cf8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a44556e4880d8e21fee965a28f7e11cf8">ResetRow</a> ()</td></tr>
+<tr class="memdesc:a44556e4880d8e21fee965a28f7e11cf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns every cell grey.  <br /></td></tr>
+<tr class="separator:a44556e4880d8e21fee965a28f7e11cf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0423f65283f02c930b82d0062d1d07b2" id="r_a0423f65283f02c930b82d0062d1d07b2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a0423f65283f02c930b82d0062d1d07b2">Show</a> (int offeredA, int offeredB, int correctItem, int userItem)</td></tr>
+<tr class="memdesc:a0423f65283f02c930b82d0062d1d07b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Colors the row for one trial.  <br /></td></tr>
+<tr class="separator:a0423f65283f02c930b82d0062d1d07b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a7e796a383c76d5435f1907f989c77123" id="r_a7e796a383c76d5435f1907f989c77123"><td class="memItemLeft" align="right" valign="top">Image[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a7e796a383c76d5435f1907f989c77123">cells</a> = new Image[6]</td></tr>
-<tr class="separator:a7e796a383c76d5435f1907f989c77123"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af344296a95df211b317bc3c091c72b6e" id="r_af344296a95df211b317bc3c091c72b6e"><td class="memItemLeft" align="right" valign="top">TMP_Text[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#af344296a95df211b317bc3c091c72b6e">labels</a> = new TMP_Text[6]</td></tr>
-<tr class="separator:af344296a95df211b317bc3c091c72b6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c631c618f6839e3deee06291c4ba58a" id="r_a0c631c618f6839e3deee06291c4ba58a"><td class="memItemLeft" align="right" valign="top">Image[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a0c631c618f6839e3deee06291c4ba58a">cells</a> = new Image[6]</td></tr>
+<tr class="separator:a0c631c618f6839e3deee06291c4ba58a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae03127a115ca40d883819df8071720c8" id="r_ae03127a115ca40d883819df8071720c8"><td class="memItemLeft" align="right" valign="top">TMP_Text[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#ae03127a115ca40d883819df8071720c8">labels</a> = new TMP_Text[6]</td></tr>
+<tr class="separator:ae03127a115ca40d883819df8071720c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
-Static Public Attributes</h2></td></tr>
-<tr class="memitem:ac52af0d81f5bcf8249e4f8804450bb70" id="r_ac52af0d81f5bcf8249e4f8804450bb70"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#ac52af0d81f5bcf8249e4f8804450bb70">GreyColor</a> = new Color(0.5f, 0.5f, 0.5f)</td></tr>
-<tr class="separator:ac52af0d81f5bcf8249e4f8804450bb70"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8286587469438bcec187a0e4acef2aaa" id="r_a8286587469438bcec187a0e4acef2aaa"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a8286587469438bcec187a0e4acef2aaa">OfferedColor</a> = Color.white</td></tr>
-<tr class="separator:a8286587469438bcec187a0e4acef2aaa"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8f6d157f6077aca900822968f02692a6" id="r_a8f6d157f6077aca900822968f02692a6"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a8f6d157f6077aca900822968f02692a6">CorrectColor</a> = new Color(0.2f, 0.8f, 0.2f)</td></tr>
-<tr class="separator:a8f6d157f6077aca900822968f02692a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac59e6e2acbe0bd1b94d19347e1772683" id="r_ac59e6e2acbe0bd1b94d19347e1772683"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#ac59e6e2acbe0bd1b94d19347e1772683">WrongColor</a> = new Color(0.9f, 0.2f, 0.2f)</td></tr>
-<tr class="separator:ac59e6e2acbe0bd1b94d19347e1772683"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a580989b8bd41cf7981d1b314183bdf52" id="r_a580989b8bd41cf7981d1b314183bdf52"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a580989b8bd41cf7981d1b314183bdf52">TestShow</a> ()</td></tr>
+<tr class="memdesc:a580989b8bd41cf7981d1b314183bdf52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inspector test: shows a sample row (offered 1 and 6, correct 6, user 1).  <br /></td></tr>
+<tr class="separator:a580989b8bd41cf7981d1b314183bdf52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Static Private Attributes</h2></td></tr>
+<tr class="memitem:a3fcc62674f631d0985bc7014f432945f" id="r_a3fcc62674f631d0985bc7014f432945f"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a3fcc62674f631d0985bc7014f432945f">GreyColor</a> = new Color(0.5f, 0.5f, 0.5f)</td></tr>
+<tr class="separator:a3fcc62674f631d0985bc7014f432945f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a3aa6c8634d2b9204d2585e5619eca4" id="r_a5a3aa6c8634d2b9204d2585e5619eca4"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a5a3aa6c8634d2b9204d2585e5619eca4">OfferedColor</a> = Color.white</td></tr>
+<tr class="separator:a5a3aa6c8634d2b9204d2585e5619eca4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee3943e7ed38d179c30009158f8ee00c" id="r_aee3943e7ed38d179c30009158f8ee00c"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#aee3943e7ed38d179c30009158f8ee00c">CorrectColor</a> = new Color(0.2f, 0.8f, 0.2f)</td></tr>
+<tr class="separator:aee3943e7ed38d179c30009158f8ee00c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b80b26111862860256d8a43a5e80b62" id="r_a8b80b26111862860256d8a43a5e80b62"><td class="memItemLeft" align="right" valign="top">static readonly Color&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classResultRow.html#a8b80b26111862860256d8a43a5e80b62">WrongColor</a> = new Color(0.9f, 0.2f, 0.2f)</td></tr>
+<tr class="separator:a8b80b26111862860256d8a43a5e80b62"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Colors six cells for one trial: white for the offered items, green for the child's choice and red for a wrong user answer. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a8d2a75d4e9fb2d1910a33aa44e8bb16e" name="a8d2a75d4e9fb2d1910a33aa44e8bb16e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d2a75d4e9fb2d1910a33aa44e8bb16e">&#9670;&#160;</a></span>ResetRow()</h2>
+<a id="a44556e4880d8e21fee965a28f7e11cf8" name="a44556e4880d8e21fee965a28f7e11cf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44556e4880d8e21fee965a28f7e11cf8">&#9670;&#160;</a></span>ResetRow()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ResultRow::ResetRow </td>
+          <td class="memname">void ResultRow.ResetRow </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -162,25 +166,25 @@ Static Public Attributes</h2></td></tr>
 
 <p>Turns every cell grey. </p>
 
-<p class="reference">References <a class="el" href="classResultRow.html#a7e796a383c76d5435f1907f989c77123">cells</a>, and <a class="el" href="classResultRow.html#ac52af0d81f5bcf8249e4f8804450bb70">GreyColor</a>.</p>
+<p class="reference">References <a class="el" href="classResultRow.html#a0c631c618f6839e3deee06291c4ba58a">cells</a>, and <a class="el" href="classResultRow.html#a3fcc62674f631d0985bc7014f432945f">GreyColor</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classResultRow.html#a38ea4055eec82463de059a165c9aa4a2">Show()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classResultRow.html#a0423f65283f02c930b82d0062d1d07b2">Show()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a8d2a75d4e9fb2d1910a33aa44e8bb16e_icgraph.svg" width="756" height="123"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a44556e4880d8e21fee965a28f7e11cf8_icgraph.svg" width="787" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a38ea4055eec82463de059a165c9aa4a2" name="a38ea4055eec82463de059a165c9aa4a2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a38ea4055eec82463de059a165c9aa4a2">&#9670;&#160;</a></span>Show()</h2>
+<a id="a0423f65283f02c930b82d0062d1d07b2" name="a0423f65283f02c930b82d0062d1d07b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0423f65283f02c930b82d0062d1d07b2">&#9670;&#160;</a></span>Show()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ResultRow::Show </td>
+          <td class="memname">void ResultRow.Show </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>offeredA</em>, </td>
@@ -222,105 +226,89 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classResultRow.html#a7e796a383c76d5435f1907f989c77123">cells</a>, <a class="el" href="classResultRow.html#a8f6d157f6077aca900822968f02692a6">CorrectColor</a>, <a class="el" href="classResultRow.html#a8286587469438bcec187a0e4acef2aaa">OfferedColor</a>, <a class="el" href="classResultRow.html#a8d2a75d4e9fb2d1910a33aa44e8bb16e">ResetRow()</a>, and <a class="el" href="classResultRow.html#ac59e6e2acbe0bd1b94d19347e1772683">WrongColor</a>.</p>
+<p class="reference">References <a class="el" href="classResultRow.html#a0c631c618f6839e3deee06291c4ba58a">cells</a>, <a class="el" href="classResultRow.html#aee3943e7ed38d179c30009158f8ee00c">CorrectColor</a>, <a class="el" href="classResultRow.html#a5a3aa6c8634d2b9204d2585e5619eca4">OfferedColor</a>, <a class="el" href="classResultRow.html#a44556e4880d8e21fee965a28f7e11cf8">ResetRow()</a>, and <a class="el" href="classResultRow.html#a8b80b26111862860256d8a43a5e80b62">WrongColor</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classResultsList.html#a0c3d815a3dc7fa82ac77ead3f4cd1770">ResultsList::ShowAll()</a>, and <a class="el" href="classResultRow.html#a1355aaf18376f5913245b2707d14cc80">TestShow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classResultsList.html#a554a9e0cf5ce25314aaee036f8eb3560">ResultsList.ShowAll()</a>, and <a class="el" href="classResultRow.html#a580989b8bd41cf7981d1b314183bdf52">TestShow()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a38ea4055eec82463de059a165c9aa4a2_cgraph.svg" width="355" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a0423f65283f02c930b82d0062d1d07b2_cgraph.svg" width="347" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a38ea4055eec82463de059a165c9aa4a2_icgraph.svg" width="735" height="122"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a0423f65283f02c930b82d0062d1d07b2_icgraph.svg" width="823" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a1355aaf18376f5913245b2707d14cc80" name="a1355aaf18376f5913245b2707d14cc80"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1355aaf18376f5913245b2707d14cc80">&#9670;&#160;</a></span>TestShow()</h2>
+<a id="a580989b8bd41cf7981d1b314183bdf52" name="a580989b8bd41cf7981d1b314183bdf52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a580989b8bd41cf7981d1b314183bdf52">&#9670;&#160;</a></span>TestShow()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ResultRow::TestShow </td>
+          <td class="memname">void ResultRow.TestShow </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Inspector test: shows a sample row (offered 1 and 6, correct 6, user 1). </p>
 
-<p class="reference">References <a class="el" href="classResultRow.html#a38ea4055eec82463de059a165c9aa4a2">Show()</a>.</p>
+<p class="reference">References <a class="el" href="classResultRow.html#a0423f65283f02c930b82d0062d1d07b2">Show()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a1355aaf18376f5913245b2707d14cc80_cgraph.svg" width="562" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classResultRow_a580989b8bd41cf7981d1b314183bdf52_cgraph.svg" width="550" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a7e796a383c76d5435f1907f989c77123" name="a7e796a383c76d5435f1907f989c77123"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7e796a383c76d5435f1907f989c77123">&#9670;&#160;</a></span>cells</h2>
+<a id="a0c631c618f6839e3deee06291c4ba58a" name="a0c631c618f6839e3deee06291c4ba58a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c631c618f6839e3deee06291c4ba58a">&#9670;&#160;</a></span>cells</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Image [] ResultRow::cells = new Image[6]</td>
+          <td class="memname">Image [] ResultRow.cells = new Image[6]</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classResultRow.html#a8d2a75d4e9fb2d1910a33aa44e8bb16e">ResetRow()</a>, and <a class="el" href="classResultRow.html#a38ea4055eec82463de059a165c9aa4a2">Show()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classResultRow.html#a44556e4880d8e21fee965a28f7e11cf8">ResetRow()</a>, and <a class="el" href="classResultRow.html#a0423f65283f02c930b82d0062d1d07b2">Show()</a>.</p>
 
 </div>
 </div>
-<a id="af344296a95df211b317bc3c091c72b6e" name="af344296a95df211b317bc3c091c72b6e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af344296a95df211b317bc3c091c72b6e">&#9670;&#160;</a></span>labels</h2>
+<a id="ae03127a115ca40d883819df8071720c8" name="ae03127a115ca40d883819df8071720c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae03127a115ca40d883819df8071720c8">&#9670;&#160;</a></span>labels</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">TMP_Text [] ResultRow::labels = new TMP_Text[6]</td>
+          <td class="memname">TMP_Text [] ResultRow.labels = new TMP_Text[6]</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ac52af0d81f5bcf8249e4f8804450bb70" name="ac52af0d81f5bcf8249e4f8804450bb70"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac52af0d81f5bcf8249e4f8804450bb70">&#9670;&#160;</a></span>GreyColor</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">readonly Color ResultRow::GreyColor = new Color(0.5f, 0.5f, 0.5f)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classResultRow.html#a8d2a75d4e9fb2d1910a33aa44e8bb16e">ResetRow()</a>.</p>
-
-</div>
-</div>
-<a id="a8286587469438bcec187a0e4acef2aaa" name="a8286587469438bcec187a0e4acef2aaa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8286587469438bcec187a0e4acef2aaa">&#9670;&#160;</a></span>OfferedColor</h2>
+<a id="a3fcc62674f631d0985bc7014f432945f" name="a3fcc62674f631d0985bc7014f432945f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fcc62674f631d0985bc7014f432945f">&#9670;&#160;</a></span>GreyColor</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -329,22 +317,22 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">readonly Color ResultRow::OfferedColor = Color.white</td>
+          <td class="memname">readonly Color ResultRow.GreyColor = new Color(0.5f, 0.5f, 0.5f)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classResultRow.html#a38ea4055eec82463de059a165c9aa4a2">Show()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classResultRow.html#a44556e4880d8e21fee965a28f7e11cf8">ResetRow()</a>.</p>
 
 </div>
 </div>
-<a id="a8f6d157f6077aca900822968f02692a6" name="a8f6d157f6077aca900822968f02692a6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8f6d157f6077aca900822968f02692a6">&#9670;&#160;</a></span>CorrectColor</h2>
+<a id="a5a3aa6c8634d2b9204d2585e5619eca4" name="a5a3aa6c8634d2b9204d2585e5619eca4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a3aa6c8634d2b9204d2585e5619eca4">&#9670;&#160;</a></span>OfferedColor</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -353,22 +341,22 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">readonly Color ResultRow::CorrectColor = new Color(0.2f, 0.8f, 0.2f)</td>
+          <td class="memname">readonly Color ResultRow.OfferedColor = Color.white</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classResultRow.html#a38ea4055eec82463de059a165c9aa4a2">Show()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classResultRow.html#a0423f65283f02c930b82d0062d1d07b2">Show()</a>.</p>
 
 </div>
 </div>
-<a id="ac59e6e2acbe0bd1b94d19347e1772683" name="ac59e6e2acbe0bd1b94d19347e1772683"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac59e6e2acbe0bd1b94d19347e1772683">&#9670;&#160;</a></span>WrongColor</h2>
+<a id="aee3943e7ed38d179c30009158f8ee00c" name="aee3943e7ed38d179c30009158f8ee00c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee3943e7ed38d179c30009158f8ee00c">&#9670;&#160;</a></span>CorrectColor</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -377,17 +365,41 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">readonly Color ResultRow::WrongColor = new Color(0.9f, 0.2f, 0.2f)</td>
+          <td class="memname">readonly Color ResultRow.CorrectColor = new Color(0.2f, 0.8f, 0.2f)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classResultRow.html#a38ea4055eec82463de059a165c9aa4a2">Show()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classResultRow.html#a0423f65283f02c930b82d0062d1d07b2">Show()</a>.</p>
+
+</div>
+</div>
+<a id="a8b80b26111862860256d8a43a5e80b62" name="a8b80b26111862860256d8a43a5e80b62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b80b26111862860256d8a43a5e80b62">&#9670;&#160;</a></span>WrongColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly Color ResultRow.WrongColor = new Color(0.9f, 0.2f, 0.2f)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classResultRow.html#a0423f65283f02c930b82d0062d1d07b2">Show()</a>.</p>
 
 </div>
 </div>

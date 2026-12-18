@@ -1,5 +1,0 @@
-<map id="ChildInteractionManager::EnableInteractionPrompt" name="ChildInteractionManager::EnableInteractionPrompt">
-<area shape="rect" id="Node000001" title="Shows the prompt asking whether to interact with the child." alt="" coords="211,5,401,45"/>
-<area shape="rect" id="Node000002" href="$classSimulationManager.html#aeb43acb2374c98b022c77afeef66d01d" title="Updates the clipboard timer while a session runs and logs every 10 seconds." alt="" coords="5,5,163,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,28,163,28,163,23,197,23"/>
-</map>

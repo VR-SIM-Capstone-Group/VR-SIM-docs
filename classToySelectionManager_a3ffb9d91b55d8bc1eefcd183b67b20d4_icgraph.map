@@ -1,0 +1,5 @@
+<map id="ToySelectionManager.AddToy" name="ToySelectionManager.AddToy">
+<area shape="rect" id="Node000001" title="Adds a toy to the selection and updates the count." alt="" coords="287,5,497,31"/>
+<area shape="rect" id="Node000002" href="$classToySelectionTable.html#ae1faf874dfed5455007eef0278d879d7" title="During toy selection, adds a toy on the table to the selection and optionally freezes it in place." alt="" coords="5,5,239,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,21,239,21,239,15,273,15"/>
+</map>

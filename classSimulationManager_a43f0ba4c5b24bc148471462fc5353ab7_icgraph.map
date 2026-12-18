@@ -1,0 +1,5 @@
+<map id="SimulationManager.copyEntriesToObserver" name="SimulationManager.copyEntriesToObserver">
+<area shape="rect" id="Node000001" title="Copies the session&#39;s toys to the ObservationManager so the user&#39;s observations can be scored." alt="" coords="305,5,533,45"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#a4cb83dace4e59958e3fabe99d1e8f98f" title="Start button handler." alt="" coords="5,13,257,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,28,258,28,258,23,292,23"/>
+</map>

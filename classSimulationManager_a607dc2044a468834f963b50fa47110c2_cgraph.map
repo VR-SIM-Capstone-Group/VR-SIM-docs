@@ -1,0 +1,26 @@
+<map id="SimulationManager.DelayedStart" name="SimulationManager.DelayedStart">
+<area shape="rect" id="Node000001" title="Hides the toy shelf, prepares the observer and starts the timer and child behaviour." alt="" coords="5,138,212,178"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#aca059dd5abf977f998202406a50b70eb" title="Main session loop: each interval, decides whether the child keeps playing or moves to another toy." alt="" coords="260,61,515,87"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,135,259,109,328,88,330,93,261,114,175,140"/>
+<area shape="rect" id="Node000003" href="$classSimulationManager.html#ac3bb66e9d747e3938324207fcdae22f8" title="Picks a toy at random, weighted by selection weight." alt="" coords="563,5,792,31"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="128,136,183,89,220,65,259,46,332,25,407,13,481,8,549,7,549,12,481,13,408,19,333,31,261,51,222,69,187,93,131,140"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#ac1997ac48778474dd190731e4c26aaac" title="Sets a child animation trigger unless the child is told to stay at the table." alt="" coords="840,106,1047,146"/>
+<area shape="poly" id="edge12_Node000001_Node000004" title=" " alt="" coords="212,162,330,167,475,169,634,167,792,155,849,146,850,152,792,161,634,172,475,175,330,172,212,167"/>
+<area shape="rect" id="Node000005" href="$classSimulationManager.html#a6a69a42abc4bd22540c0ad8c36ff7733" title="Varies the timing of the child&#39;s move to a new toy so it does not line up exactly with the intervals." alt="" coords="575,106,780,146"/>
+<area shape="poly" id="edge13_Node000001_Node000005" title=" " alt="" coords="212,150,561,130,561,135,213,155"/>
+<area shape="rect" id="Node000006" href="$classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481" title="Free operant observation loop: every interval, credits the selected toy with play time and logs the c..." alt="" coords="277,278,497,318"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="151,176,336,270,333,274,148,180"/>
+<area shape="rect" id="Node000010" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="605,384,750,409"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="124,177,145,211,176,253,215,294,261,328,301,347,344,362,432,383,517,394,591,397,591,402,516,399,431,389,342,368,299,352,259,332,212,298,172,256,141,214,119,180"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="453,59,596,31,597,36,454,64"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="515,72,649,78,792,91,847,101,846,106,792,97,649,83,515,78"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="459,84,562,103,561,108,458,89"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="780,123,826,123,826,129,780,129"/>
+<area shape="rect" id="Node000007" href="$classCalculatorManager.html#aeec969fbdae574e0c53205601b077a1d" title="Moves to the next time block, up to the 30th." alt="" coords="580,221,775,261"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="489,275,566,260,567,265,490,281"/>
+<area shape="rect" id="Node000008" href="$classCalculatorManager.html#a3cd9bbee64d09c10b2b15d929f08dce8" title="Colors the current time block&#39;s cell for a toy green (free operant data sheet)." alt="" coords="572,285,783,311"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="498,295,558,295,558,301,498,301"/>
+<area shape="rect" id="Node000009" href="$classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2" title="Writes a simulator event." alt="" coords="588,335,767,360"/>
+<area shape="poly" id="edge10_Node000006_Node000009" title=" " alt="" coords="498,314,589,330,588,335,497,319"/>
+<area shape="poly" id="edge11_Node000006_Node000010" title=" " alt="" coords="430,316,492,344,563,370,593,378,591,383,562,375,490,348,428,321"/>
+</map>

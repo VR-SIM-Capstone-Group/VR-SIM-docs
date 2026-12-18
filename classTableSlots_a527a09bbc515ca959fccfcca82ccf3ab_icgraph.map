@@ -1,0 +1,15 @@
+<map id="TableSlots.IsFull" name="TableSlots.IsFull">
+<area shape="rect" id="Node000001" title="Checks whether all six slots hold a toy." alt="" coords="755,77,881,102"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f" title="Starts the first pair once all six table slots have held a toy for autoStartDelay seconds." alt="" coords="507,5,703,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="761,75,672,48,673,43,763,70"/>
+<area shape="rect" id="Node000004" href="$classToySelectionManager.html#aa6a7b7bda2d4fff708ba3ab5d76005f0" title="Done button handler." alt="" coords="504,69,707,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="741,92,707,92,707,87,741,87"/>
+<area shape="rect" id="Node000005" href="$classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="504,133,707,173"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="763,109,673,136,672,131,761,104"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9" title="Handles the desktop test keys (T checks numbering, R starts the next pair) and auto&#45;starts the assess..." alt="" coords="243,13,456,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="494,28,456,28,456,23,494,23"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54" title="Called by PairedChoiceTrial when a trial ends." alt="" coords="244,133,455,173"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="490,156,455,156,455,151,490,151"/>
+<area shape="rect" id="Node000007" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="5,141,195,166"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="230,156,195,156,195,151,230,151"/>
+</map>

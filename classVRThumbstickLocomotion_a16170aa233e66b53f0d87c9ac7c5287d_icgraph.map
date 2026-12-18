@@ -1,0 +1,5 @@
+<map id="VRThumbstickLocomotion.AttachToOrigins" name="VRThumbstickLocomotion.AttachToOrigins">
+<area shape="rect" id="Node000001" title="Adds this component to any XR Origin that does not have it yet." alt="" coords="312,5,549,45"/>
+<area shape="rect" id="Node000002" href="$classVRThumbstickLocomotion.html#ae4af63d00049e3bc6056b0d061731edf" title="Runs after the first scene loads and attaches the component to every XR Origin, now and on each later..." alt="" coords="5,13,264,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="298,28,264,28,264,23,298,23"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="DataSheetManager.IsFilled" name="DataSheetManager.IsFilled">
+<area shape="rect" id="Node000001" title="Checks whether the data sheet has been filled out." alt="" coords="239,31,435,56"/>
+<area shape="rect" id="Node000002" href="$classToySelectionManager.html#a01560b6d1aff8d21d15c4cf76e22236a" title="No to pre&#45;session exposure." alt="" coords="7,5,189,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,34,189,30,190,25,225,29"/>
+<area shape="rect" id="Node000003" href="$classToySelectionManager.html#a178d3ddcc8a2dc79d028641da2aded85" title="Yes to pre&#45;session exposure." alt="" coords="5,55,191,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="226,57,191,61,191,55,225,52"/>
+</map>

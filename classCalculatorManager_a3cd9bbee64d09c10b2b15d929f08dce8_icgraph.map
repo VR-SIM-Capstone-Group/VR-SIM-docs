@@ -1,0 +1,11 @@
+<map id="CalculatorManager.SelectToy" name="CalculatorManager.SelectToy">
+<area shape="rect" id="Node000001" title="Colors the current time block&#39;s cell for a toy green (free operant data sheet)." alt="" coords="828,42,1039,67"/>
+<area shape="rect" id="Node000002" href="$classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481" title="Free operant observation loop: every interval, credits the selected toy with play time and logs the c..." alt="" coords="560,35,780,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="814,57,780,57,780,52,814,52"/>
+<area shape="rect" id="Node000003" href="$classSimulationManager.html#a607dc2044a468834f963b50fa47110c2" title="Hides the toy shelf, prepares the observer and starts the timer and child behaviour." alt="" coords="305,35,512,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="546,57,512,57,512,52,546,52"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#abcf4922e588446ee7cb52434a2a6a8ee" title="Starts the session after the observation tutorial." alt="" coords="24,5,239,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="291,45,238,39,239,34,292,40"/>
+<area shape="rect" id="Node000005" href="$classSimulationManager.html#a4cb83dace4e59958e3fabe99d1e8f98f" title="Start button handler." alt="" coords="5,70,257,95"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="292,69,258,73,257,67,291,64"/>
+</map>

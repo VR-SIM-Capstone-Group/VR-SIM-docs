@@ -1,7 +1,0 @@
-<map id="SimulationManager::DelayedStart" name="SimulationManager::DelayedStart">
-<area shape="rect" id="Node000001" title="Hides the toy shelf, prepares the observer and starts the timer and child behaviour." alt="" coords="211,37,368,77"/>
-<area shape="rect" id="Node000002" href="$classSimulationManager.html#ad221dfa55069d6282987421a465d2bad" title="Starts the session after the observation tutorial." alt="" coords="5,5,163,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,46,162,40,163,35,197,40"/>
-<area shape="rect" id="Node000003" href="$classSimulationManager.html#aa09dbdbe0ffbe771ac4a1d2969a8450e" title="Start button handler." alt="" coords="5,69,163,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,74,163,80,162,74,197,69"/>
-</map>

@@ -1,0 +1,5 @@
+<map id="TableSlots.OnToyEntered" name="TableSlots.OnToyEntered">
+<area shape="rect" id="Node000001" title="Records a toy in a slot and gives it that slot&#39;s item number." alt="" coords="5,5,188,31"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="236,5,381,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,15,222,15,222,21,189,21"/>
+</map>

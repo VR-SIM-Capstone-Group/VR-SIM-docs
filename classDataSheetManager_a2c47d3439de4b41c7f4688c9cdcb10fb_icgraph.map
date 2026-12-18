@@ -1,0 +1,11 @@
+<map id="DataSheetManager.CheckDataSheet" name="DataSheetManager.CheckDataSheet">
+<area shape="rect" id="Node000001" title="Logs a mistake if the sheet was not filled out, then hides the data sheet." alt="" coords="521,37,743,77"/>
+<area shape="rect" id="Node000002" href="$classToySelectionManager.html#abb02837eb4f226655ba8656bf925863e" title="Ends pre&#45;session exposure, returns the toy and enables the assessment." alt="" coords="255,5,457,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="507,46,457,40,458,34,508,40"/>
+<area shape="rect" id="Node000003" href="$classToySelectionManager.html#a7921b945b8d3364db0052ad8210c1aac" title="Starts pre&#45;session exposure, or skips it and enables the assessment props and clipboard." alt="" coords="239,69,473,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="508,74,474,78,473,73,508,69"/>
+<area shape="rect" id="Node000004" href="$classToySelectionManager.html#a01560b6d1aff8d21d15c4cf76e22236a" title="No to pre&#45;session exposure." alt="" coords="7,51,189,77"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="225,79,189,76,190,70,225,74"/>
+<area shape="rect" id="Node000005" href="$classToySelectionManager.html#a178d3ddcc8a2dc79d028641da2aded85" title="Yes to pre&#45;session exposure." alt="" coords="5,101,191,126"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="225,104,191,107,191,102,225,99"/>
+</map>

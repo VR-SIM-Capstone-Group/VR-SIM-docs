@@ -93,6 +93,7 @@ $(document).ready(function(){initNavTree('classOrbSocket.html',''); initResizabl
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="classOrbSocket-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">OrbSocket Class Reference</div></div>
 </div><!--header-->
@@ -108,113 +109,140 @@ Inheritance diagram for OrbSocket:</div>
 <div class="dynheader">
 Collaboration diagram for OrbSocket:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket__coll__graph.svg" width="803" height="491"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket__coll__graph.svg" width="946" height="579"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:af770085fb2b62ecdd3d953e66287d82e" id="r_af770085fb2b62ecdd3d953e66287d82e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#af770085fb2b62ecdd3d953e66287d82e">OnEnable</a> ()</td></tr>
-<tr class="memdesc:af770085fb2b62ecdd3d953e66287d82e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subscribes to the socket's select enter and exit events.  <br /></td></tr>
-<tr class="separator:af770085fb2b62ecdd3d953e66287d82e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7f35997e94e1f9b1f1d813b963891706" id="r_a7f35997e94e1f9b1f1d813b963891706"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a7f35997e94e1f9b1f1d813b963891706">OnDisable</a> ()</td></tr>
-<tr class="memdesc:a7f35997e94e1f9b1f1d813b963891706"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unsubscribes from the socket events.  <br /></td></tr>
-<tr class="separator:a7f35997e94e1f9b1f1d813b963891706"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c720c711188023fbb49560f53fe6f05" id="r_a8c720c711188023fbb49560f53fe6f05"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a8c720c711188023fbb49560f53fe6f05">OnItemEntered</a> (SelectEnterEventArgs args)</td></tr>
-<tr class="memdesc:a8c720c711188023fbb49560f53fe6f05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records the item placed in the orb and notifies the manager.  <br /></td></tr>
-<tr class="separator:a8c720c711188023fbb49560f53fe6f05"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe4f8e0bf7e2eaa7d79498ad81061021" id="r_afe4f8e0bf7e2eaa7d79498ad81061021"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#afe4f8e0bf7e2eaa7d79498ad81061021">OnItemExited</a> (SelectExitEventArgs args)</td></tr>
-<tr class="memdesc:afe4f8e0bf7e2eaa7d79498ad81061021"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the held item when a toy leaves the orb and notifies the manager.  <br /></td></tr>
-<tr class="separator:afe4f8e0bf7e2eaa7d79498ad81061021"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a42415fb96809a7ddb5988ca7aa2dd674" id="r_a42415fb96809a7ddb5988ca7aa2dd674"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a42415fb96809a7ddb5988ca7aa2dd674">ReleaseToy</a> ()</td></tr>
-<tr class="memdesc:a42415fb96809a7ddb5988ca7aa2dd674"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the socket off and forces it to drop its toy, so the orb cannot grab the toy back from the child's hand.  <br /></td></tr>
-<tr class="separator:a42415fb96809a7ddb5988ca7aa2dd674"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae9754959dd15e2278fe2bbcbdc70383a" id="r_ae9754959dd15e2278fe2bbcbdc70383a"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#ae9754959dd15e2278fe2bbcbdc70383a">ReleaseRoutine</a> ()</td></tr>
-<tr class="memdesc:ae9754959dd15e2278fe2bbcbdc70383a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the socket off, drops its toy and waits two physics steps so the release has taken effect.  <br /></td></tr>
-<tr class="separator:ae9754959dd15e2278fe2bbcbdc70383a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ade27dd59e6398226386ed08c28843820" id="r_ade27dd59e6398226386ed08c28843820"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#ade27dd59e6398226386ed08c28843820">EnableSocket</a> ()</td></tr>
-<tr class="memdesc:ade27dd59e6398226386ed08c28843820"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the socket back on after its toy has been moved away.  <br /></td></tr>
-<tr class="separator:ade27dd59e6398226386ed08c28843820"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58aca09f76de5d0f78313e3722d98677" id="r_a58aca09f76de5d0f78313e3722d98677"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a58aca09f76de5d0f78313e3722d98677">ReleaseToy</a> ()</td></tr>
+<tr class="memdesc:a58aca09f76de5d0f78313e3722d98677"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the socket off and forces it to drop its toy, so the orb cannot grab the toy back from the child's hand.  <br /></td></tr>
+<tr class="separator:a58aca09f76de5d0f78313e3722d98677"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2cd6e1830f11714f62ffc5ff7d1668b8" id="r_a2cd6e1830f11714f62ffc5ff7d1668b8"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a2cd6e1830f11714f62ffc5ff7d1668b8">ReleaseRoutine</a> ()</td></tr>
+<tr class="memdesc:a2cd6e1830f11714f62ffc5ff7d1668b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the socket off, drops its toy and waits two physics steps so the release has taken effect.  <br /></td></tr>
+<tr class="separator:a2cd6e1830f11714f62ffc5ff7d1668b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f2b97cc2a040b157dbf75bc7f101c1d" id="r_a7f2b97cc2a040b157dbf75bc7f101c1d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a7f2b97cc2a040b157dbf75bc7f101c1d">EnableSocket</a> ()</td></tr>
+<tr class="memdesc:a7f2b97cc2a040b157dbf75bc7f101c1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the socket back on after its toy has been moved away.  <br /></td></tr>
+<tr class="separator:a7f2b97cc2a040b157dbf75bc7f101c1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:aa3df47e40a87d2d10ef951226b769eb6" id="r_aa3df47e40a87d2d10ef951226b769eb6"><td class="memItemLeft" align="right" valign="top">XRSocketInteractor&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#aa3df47e40a87d2d10ef951226b769eb6">socket</a></td></tr>
-<tr class="separator:aa3df47e40a87d2d10ef951226b769eb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aadb94a791caf84861356e50a854f15e1" id="r_aadb94a791caf84861356e50a854f15e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#aadb94a791caf84861356e50a854f15e1">manager</a></td></tr>
-<tr class="separator:aadb94a791caf84861356e50a854f15e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab6d6f35e3596b8d844b6029dd6925885" id="r_ab6d6f35e3596b8d844b6029dd6925885"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#ab6d6f35e3596b8d844b6029dd6925885">currentItem</a> = 0</td></tr>
-<tr class="separator:ab6d6f35e3596b8d844b6029dd6925885"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a308a81b1c9b683476520925466b93913" id="r_a308a81b1c9b683476520925466b93913"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a308a81b1c9b683476520925466b93913">currentToy</a></td></tr>
-<tr class="separator:a308a81b1c9b683476520925466b93913"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac08f7a1391327f420acb988d0a793e0c" id="r_ac08f7a1391327f420acb988d0a793e0c"><td class="memItemLeft" align="right" valign="top">XRSocketInteractor&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#ac08f7a1391327f420acb988d0a793e0c">socket</a></td></tr>
+<tr class="separator:ac08f7a1391327f420acb988d0a793e0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82f43de571c4fc4c943a1670b2b264f6" id="r_a82f43de571c4fc4c943a1670b2b264f6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a82f43de571c4fc4c943a1670b2b264f6">manager</a></td></tr>
+<tr class="separator:a82f43de571c4fc4c943a1670b2b264f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8136f0f203c3f415f70c61c23b6c9c9c" id="r_a8136f0f203c3f415f70c61c23b6c9c9c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a8136f0f203c3f415f70c61c23b6c9c9c">currentItem</a> = 0</td></tr>
+<tr class="separator:a8136f0f203c3f415f70c61c23b6c9c9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac50013cd8f5135505cabb8446d76d26b" id="r_ac50013cd8f5135505cabb8446d76d26b"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#ac50013cd8f5135505cabb8446d76d26b">currentToy</a></td></tr>
+<tr class="separator:ac50013cd8f5135505cabb8446d76d26b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a44a0cba1945a8e34f60154e49463b544" id="r_a44a0cba1945a8e34f60154e49463b544"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a44a0cba1945a8e34f60154e49463b544">OnEnable</a> ()</td></tr>
+<tr class="memdesc:a44a0cba1945a8e34f60154e49463b544"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subscribes to the socket's select enter and exit events.  <br /></td></tr>
+<tr class="separator:a44a0cba1945a8e34f60154e49463b544"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a347d0ebc594f33fc4aa1b10b89c17e35" id="r_a347d0ebc594f33fc4aa1b10b89c17e35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a347d0ebc594f33fc4aa1b10b89c17e35">OnDisable</a> ()</td></tr>
+<tr class="memdesc:a347d0ebc594f33fc4aa1b10b89c17e35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unsubscribes from the socket events.  <br /></td></tr>
+<tr class="separator:a347d0ebc594f33fc4aa1b10b89c17e35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4225d584bbd66c0ecf1615e4c0f9af83" id="r_a4225d584bbd66c0ecf1615e4c0f9af83"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83">OnItemEntered</a> (SelectEnterEventArgs args)</td></tr>
+<tr class="memdesc:a4225d584bbd66c0ecf1615e4c0f9af83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records the item placed in the orb and notifies the manager.  <br /></td></tr>
+<tr class="separator:a4225d584bbd66c0ecf1615e4c0f9af83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37c98368c9d703a3713f3143ec588637" id="r_a37c98368c9d703a3713f3143ec588637"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOrbSocket.html#a37c98368c9d703a3713f3143ec588637">OnItemExited</a> (SelectExitEventArgs args)</td></tr>
+<tr class="memdesc:a37c98368c9d703a3713f3143ec588637"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the held item when a toy leaves the orb and notifies the manager.  <br /></td></tr>
+<tr class="separator:a37c98368c9d703a3713f3143ec588637"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Wraps an XR socket so the paired choice assessment knows which item is offered on each side. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="af770085fb2b62ecdd3d953e66287d82e" name="af770085fb2b62ecdd3d953e66287d82e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af770085fb2b62ecdd3d953e66287d82e">&#9670;&#160;</a></span>OnEnable()</h2>
+<a id="a44a0cba1945a8e34f60154e49463b544" name="a44a0cba1945a8e34f60154e49463b544"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44a0cba1945a8e34f60154e49463b544">&#9670;&#160;</a></span>OnEnable()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void OrbSocket::OnEnable </td>
+          <td class="memname">void OrbSocket.OnEnable </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Subscribes to the socket's select enter and exit events. </p>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#a8c720c711188023fbb49560f53fe6f05">OnItemEntered()</a>, <a class="el" href="classOrbSocket.html#afe4f8e0bf7e2eaa7d79498ad81061021">OnItemExited()</a>, and <a class="el" href="classOrbSocket.html#aa3df47e40a87d2d10ef951226b769eb6">socket</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83">OnItemEntered()</a>, <a class="el" href="classOrbSocket.html#a37c98368c9d703a3713f3143ec588637">OnItemExited()</a>, and <a class="el" href="classOrbSocket.html#ac08f7a1391327f420acb988d0a793e0c">socket</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_af770085fb2b62ecdd3d953e66287d82e_cgraph.svg" width="412" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a44a0cba1945a8e34f60154e49463b544_cgraph.svg" width="948" height="151"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a7f35997e94e1f9b1f1d813b963891706" name="a7f35997e94e1f9b1f1d813b963891706"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f35997e94e1f9b1f1d813b963891706">&#9670;&#160;</a></span>OnDisable()</h2>
+<a id="a347d0ebc594f33fc4aa1b10b89c17e35" name="a347d0ebc594f33fc4aa1b10b89c17e35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a347d0ebc594f33fc4aa1b10b89c17e35">&#9670;&#160;</a></span>OnDisable()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void OrbSocket::OnDisable </td>
+          <td class="memname">void OrbSocket.OnDisable </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Unsubscribes from the socket events. </p>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#a8c720c711188023fbb49560f53fe6f05">OnItemEntered()</a>, <a class="el" href="classOrbSocket.html#afe4f8e0bf7e2eaa7d79498ad81061021">OnItemExited()</a>, and <a class="el" href="classOrbSocket.html#aa3df47e40a87d2d10ef951226b769eb6">socket</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83">OnItemEntered()</a>, <a class="el" href="classOrbSocket.html#a37c98368c9d703a3713f3143ec588637">OnItemExited()</a>, and <a class="el" href="classOrbSocket.html#ac08f7a1391327f420acb988d0a793e0c">socket</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a7f35997e94e1f9b1f1d813b963891706_cgraph.svg" width="416" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a347d0ebc594f33fc4aa1b10b89c17e35_cgraph.svg" width="952" height="151"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a8c720c711188023fbb49560f53fe6f05" name="a8c720c711188023fbb49560f53fe6f05"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c720c711188023fbb49560f53fe6f05">&#9670;&#160;</a></span>OnItemEntered()</h2>
+<a id="a4225d584bbd66c0ecf1615e4c0f9af83" name="a4225d584bbd66c0ecf1615e4c0f9af83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4225d584bbd66c0ecf1615e4c0f9af83">&#9670;&#160;</a></span>OnItemEntered()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void OrbSocket::OnItemEntered </td>
+          <td class="memname">void OrbSocket.OnItemEntered </td>
           <td>(</td>
           <td class="paramtype">SelectEnterEventArgs&#160;</td>
           <td class="paramname"><em>args</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Records the item placed in the orb and notifies the manager. </p>
@@ -225,31 +253,44 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#ab6d6f35e3596b8d844b6029dd6925885">currentItem</a>, <a class="el" href="classOrbSocket.html#a308a81b1c9b683476520925466b93913">currentToy</a>, <a class="el" href="classItemIdentity.html#aae68bda527799ce1a46ec44268a7fa02">ItemIdentity::itemNumber</a>, and <a class="el" href="classOrbSocket.html#aadb94a791caf84861356e50a854f15e1">manager</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#a8136f0f203c3f415f70c61c23b6c9c9c">currentItem</a>, <a class="el" href="classOrbSocket.html#ac50013cd8f5135505cabb8446d76d26b">currentToy</a>, <a class="el" href="classItemIdentity.html#a19a1a21c78e9b056113681ef9c8c3f62">ItemIdentity.itemNumber</a>, <a class="el" href="classOrbSocket.html#a82f43de571c4fc4c943a1670b2b264f6">manager</a>, and <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">PairedChoiceManager.OrbChanged()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a7f35997e94e1f9b1f1d813b963891706">OnDisable()</a>, and <a class="el" href="classOrbSocket.html#af770085fb2b62ecdd3d953e66287d82e">OnEnable()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a347d0ebc594f33fc4aa1b10b89c17e35">OnDisable()</a>, and <a class="el" href="classOrbSocket.html#a44a0cba1945a8e34f60154e49463b544">OnEnable()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a4225d584bbd66c0ecf1615e4c0f9af83_cgraph.svg" width="1015" height="196"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a8c720c711188023fbb49560f53fe6f05_icgraph.svg" width="416" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a4225d584bbd66c0ecf1615e4c0f9af83_icgraph.svg" width="408" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="afe4f8e0bf7e2eaa7d79498ad81061021" name="afe4f8e0bf7e2eaa7d79498ad81061021"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afe4f8e0bf7e2eaa7d79498ad81061021">&#9670;&#160;</a></span>OnItemExited()</h2>
+<a id="a37c98368c9d703a3713f3143ec588637" name="a37c98368c9d703a3713f3143ec588637"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37c98368c9d703a3713f3143ec588637">&#9670;&#160;</a></span>OnItemExited()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void OrbSocket::OnItemExited </td>
+          <td class="memname">void OrbSocket.OnItemExited </td>
           <td>(</td>
           <td class="paramtype">SelectExitEventArgs&#160;</td>
           <td class="paramname"><em>args</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Clears the held item when a toy leaves the orb and notifies the manager. </p>
@@ -260,25 +301,30 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#ab6d6f35e3596b8d844b6029dd6925885">currentItem</a>, <a class="el" href="classOrbSocket.html#a308a81b1c9b683476520925466b93913">currentToy</a>, and <a class="el" href="classOrbSocket.html#aadb94a791caf84861356e50a854f15e1">manager</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#a8136f0f203c3f415f70c61c23b6c9c9c">currentItem</a>, <a class="el" href="classOrbSocket.html#ac50013cd8f5135505cabb8446d76d26b">currentToy</a>, <a class="el" href="classOrbSocket.html#a82f43de571c4fc4c943a1670b2b264f6">manager</a>, and <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">PairedChoiceManager.OrbChanged()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a7f35997e94e1f9b1f1d813b963891706">OnDisable()</a>, and <a class="el" href="classOrbSocket.html#af770085fb2b62ecdd3d953e66287d82e">OnEnable()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a347d0ebc594f33fc4aa1b10b89c17e35">OnDisable()</a>, and <a class="el" href="classOrbSocket.html#a44a0cba1945a8e34f60154e49463b544">OnEnable()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a37c98368c9d703a3713f3143ec588637_cgraph.svg" width="1006" height="196"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_afe4f8e0bf7e2eaa7d79498ad81061021_icgraph.svg" width="407" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a37c98368c9d703a3713f3143ec588637_icgraph.svg" width="399" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a42415fb96809a7ddb5988ca7aa2dd674" name="a42415fb96809a7ddb5988ca7aa2dd674"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a42415fb96809a7ddb5988ca7aa2dd674">&#9670;&#160;</a></span>ReleaseToy()</h2>
+<a id="a58aca09f76de5d0f78313e3722d98677" name="a58aca09f76de5d0f78313e3722d98677"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58aca09f76de5d0f78313e3722d98677">&#9670;&#160;</a></span>ReleaseToy()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void OrbSocket::ReleaseToy </td>
+          <td class="memname">void OrbSocket.ReleaseToy </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -288,25 +334,25 @@ Here is the caller graph for this function:</div>
 
 <p>Turns the socket off and forces it to drop its toy, so the orb cannot grab the toy back from the child's hand. </p>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#aa3df47e40a87d2d10ef951226b769eb6">socket</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#ac08f7a1391327f420acb988d0a793e0c">socket</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPickUp.html#af7f3115b828b32c3c1607ff0d5e36ba6">PickUp::OnStateUpdate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPickUp.html#a7e5092c0be952e7d5144969a5bf9a5de">PickUp.OnStateUpdate()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a42415fb96809a7ddb5988ca7aa2dd674_icgraph.svg" width="404" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a58aca09f76de5d0f78313e3722d98677_icgraph.svg" width="396" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ae9754959dd15e2278fe2bbcbdc70383a" name="ae9754959dd15e2278fe2bbcbdc70383a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9754959dd15e2278fe2bbcbdc70383a">&#9670;&#160;</a></span>ReleaseRoutine()</h2>
+<a id="a2cd6e1830f11714f62ffc5ff7d1668b8" name="a2cd6e1830f11714f62ffc5ff7d1668b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cd6e1830f11714f62ffc5ff7d1668b8">&#9670;&#160;</a></span>ReleaseRoutine()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator OrbSocket::ReleaseRoutine </td>
+          <td class="memname">IEnumerator OrbSocket.ReleaseRoutine </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -317,30 +363,30 @@ Here is the caller graph for this function:</div>
 <p>Turns the socket off, drops its toy and waits two physics steps so the release has taken effect. </p>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#aa3df47e40a87d2d10ef951226b769eb6">socket</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#ac08f7a1391327f420acb988d0a793e0c">socket</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">PairedChoiceManager::ResetItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">PairedChoiceManager.ResetItem()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_ae9754959dd15e2278fe2bbcbdc70383a_cgraph.svg" width="407" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a2cd6e1830f11714f62ffc5ff7d1668b8_cgraph.svg" width="399" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_ae9754959dd15e2278fe2bbcbdc70383a_icgraph.svg" width="631" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a2cd6e1830f11714f62ffc5ff7d1668b8_icgraph.svg" width="996" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ade27dd59e6398226386ed08c28843820" name="ade27dd59e6398226386ed08c28843820"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade27dd59e6398226386ed08c28843820">&#9670;&#160;</a></span>EnableSocket()</h2>
+<a id="a7f2b97cc2a040b157dbf75bc7f101c1d" name="a7f2b97cc2a040b157dbf75bc7f101c1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f2b97cc2a040b157dbf75bc7f101c1d">&#9670;&#160;</a></span>EnableSocket()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void OrbSocket::EnableSocket </td>
+          <td class="memname">void OrbSocket.EnableSocket </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -350,79 +396,79 @@ Here is the caller graph for this function:</div>
 
 <p>Turns the socket back on after its toy has been moved away. </p>
 
-<p class="reference">References <a class="el" href="classOrbSocket.html#aa3df47e40a87d2d10ef951226b769eb6">socket</a>.</p>
+<p class="reference">References <a class="el" href="classOrbSocket.html#ac08f7a1391327f420acb988d0a793e0c">socket</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">PairedChoiceManager::ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">PairedChoiceManager.ResetRoutine()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_ade27dd59e6398226386ed08c28843820_icgraph.svg" width="404" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classOrbSocket_a7f2b97cc2a040b157dbf75bc7f101c1d_icgraph.svg" width="936" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="aa3df47e40a87d2d10ef951226b769eb6" name="aa3df47e40a87d2d10ef951226b769eb6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa3df47e40a87d2d10ef951226b769eb6">&#9670;&#160;</a></span>socket</h2>
+<a id="ac08f7a1391327f420acb988d0a793e0c" name="ac08f7a1391327f420acb988d0a793e0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac08f7a1391327f420acb988d0a793e0c">&#9670;&#160;</a></span>socket</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">XRSocketInteractor OrbSocket::socket</td>
+          <td class="memname">XRSocketInteractor OrbSocket.socket</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#ade27dd59e6398226386ed08c28843820">EnableSocket()</a>, <a class="el" href="classOrbSocket.html#a7f35997e94e1f9b1f1d813b963891706">OnDisable()</a>, <a class="el" href="classOrbSocket.html#af770085fb2b62ecdd3d953e66287d82e">OnEnable()</a>, <a class="el" href="classOrbSocket.html#ae9754959dd15e2278fe2bbcbdc70383a">ReleaseRoutine()</a>, and <a class="el" href="classOrbSocket.html#a42415fb96809a7ddb5988ca7aa2dd674">ReleaseToy()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a7f2b97cc2a040b157dbf75bc7f101c1d">EnableSocket()</a>, <a class="el" href="classOrbSocket.html#a347d0ebc594f33fc4aa1b10b89c17e35">OnDisable()</a>, <a class="el" href="classOrbSocket.html#a44a0cba1945a8e34f60154e49463b544">OnEnable()</a>, <a class="el" href="classOrbSocket.html#a2cd6e1830f11714f62ffc5ff7d1668b8">ReleaseRoutine()</a>, and <a class="el" href="classOrbSocket.html#a58aca09f76de5d0f78313e3722d98677">ReleaseToy()</a>.</p>
 
 </div>
 </div>
-<a id="aadb94a791caf84861356e50a854f15e1" name="aadb94a791caf84861356e50a854f15e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aadb94a791caf84861356e50a854f15e1">&#9670;&#160;</a></span>manager</h2>
+<a id="a82f43de571c4fc4c943a1670b2b264f6" name="a82f43de571c4fc4c943a1670b2b264f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82f43de571c4fc4c943a1670b2b264f6">&#9670;&#160;</a></span>manager</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a> OrbSocket::manager</td>
+          <td class="memname"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a> OrbSocket.manager</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a8c720c711188023fbb49560f53fe6f05">OnItemEntered()</a>, and <a class="el" href="classOrbSocket.html#afe4f8e0bf7e2eaa7d79498ad81061021">OnItemExited()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83">OnItemEntered()</a>, and <a class="el" href="classOrbSocket.html#a37c98368c9d703a3713f3143ec588637">OnItemExited()</a>.</p>
 
 </div>
 </div>
-<a id="ab6d6f35e3596b8d844b6029dd6925885" name="ab6d6f35e3596b8d844b6029dd6925885"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab6d6f35e3596b8d844b6029dd6925885">&#9670;&#160;</a></span>currentItem</h2>
+<a id="a8136f0f203c3f415f70c61c23b6c9c9c" name="a8136f0f203c3f415f70c61c23b6c9c9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8136f0f203c3f415f70c61c23b6c9c9c">&#9670;&#160;</a></span>currentItem</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int OrbSocket::currentItem = 0</td>
+          <td class="memname">int OrbSocket.currentItem = 0</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a8c720c711188023fbb49560f53fe6f05">OnItemEntered()</a>, <a class="el" href="classOrbSocket.html#afe4f8e0bf7e2eaa7d79498ad81061021">OnItemExited()</a>, <a class="el" href="classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29">PairedChoiceManager::ResetItem()</a>, and <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">PairedChoiceManager::ResetRoutine()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83">OnItemEntered()</a>, <a class="el" href="classOrbSocket.html#a37c98368c9d703a3713f3143ec588637">OnItemExited()</a>, <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">PairedChoiceManager.OrbChanged()</a>, <a class="el" href="classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37">PairedChoiceManager.ResetItem()</a>, <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">PairedChoiceManager.ResetRoutine()</a>, and <a class="el" href="classPairedChoiceChild.html#a3733808d724647367f1dd98125a7608e">PairedChoiceChild.Update()</a>.</p>
 
 </div>
 </div>
-<a id="a308a81b1c9b683476520925466b93913" name="a308a81b1c9b683476520925466b93913"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a308a81b1c9b683476520925466b93913">&#9670;&#160;</a></span>currentToy</h2>
+<a id="ac50013cd8f5135505cabb8446d76d26b" name="ac50013cd8f5135505cabb8446d76d26b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac50013cd8f5135505cabb8446d76d26b">&#9670;&#160;</a></span>currentToy</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject OrbSocket::currentToy</td>
+          <td class="memname">GameObject OrbSocket.currentToy</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a8c720c711188023fbb49560f53fe6f05">OnItemEntered()</a>, and <a class="el" href="classOrbSocket.html#afe4f8e0bf7e2eaa7d79498ad81061021">OnItemExited()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classOrbSocket.html#a4225d584bbd66c0ecf1615e4c0f9af83">OnItemEntered()</a>, <a class="el" href="classOrbSocket.html#a37c98368c9d703a3713f3143ec588637">OnItemExited()</a>, and <a class="el" href="classPairedChoiceChild.html#a3733808d724647367f1dd98125a7608e">PairedChoiceChild.Update()</a>.</p>
 
 </div>
 </div>

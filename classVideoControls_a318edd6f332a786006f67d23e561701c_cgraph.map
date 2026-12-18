@@ -1,9 +1,0 @@
-<map id="VideoControls::Start" name="VideoControls::Start">
-<area shape="rect" id="Node000001" title="Hooks the video&#39;s start and end events and locks the buttons until the video ends." alt="" coords="5,35,157,60"/>
-<area shape="rect" id="Node000002" href="$classVideoControls.html#a0bfcc70e50cd290588888ced0b989397" title="Unlocks Restart and Continue when the video finishes." alt="" coords="220,5,421,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,35,206,29,207,35,158,41"/>
-<area shape="rect" id="Node000003" href="$classVideoControls.html#a58ee6e0541d7337b925c6763ee3b5caa" title="Mutes the background noise when the video starts." alt="" coords="205,55,436,95"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,54,192,58,192,63,157,59"/>
-<area shape="rect" id="Node000004" href="$classBackgroundNoise.html#ac442f20a9cf58906d097568d8b92d089" title="Sets the background volume immediately." alt="" coords="484,63,699,88"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="436,73,470,73,470,78,436,78"/>
-</map>

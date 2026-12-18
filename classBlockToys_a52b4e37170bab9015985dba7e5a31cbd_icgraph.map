@@ -1,0 +1,11 @@
+<map id="BlockToys.BlockToyInteractables" name="BlockToys.BlockToyInteractables">
+<area shape="rect" id="Node000001" title="Makes every toy ungrabbable while a tutorial runs (if blocking is enabled)." alt="" coords="512,70,747,95"/>
+<area shape="rect" id="Node000002" href="$classToySelectionManager.html#abb02837eb4f226655ba8656bf925863e" title="Ends pre&#45;session exposure, returns the toy and enables the assessment." alt="" coords="231,5,434,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="549,70,434,48,435,42,550,65"/>
+<area shape="rect" id="Node000003" href="$classStageDetect.html#af62cb3710a23b63d5f6a9f955f0c6492" title="This script is only used in the case that data analysis is selected from the main scene." alt="" coords="264,70,401,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="498,85,402,85,402,80,498,80"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#a300caa57fc790db5a1d9510c2ab415a3" title="Shows the observation tutorial and blocks the toys in guided mode." alt="" coords="201,120,464,160"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="550,101,437,123,436,117,549,95"/>
+<area shape="rect" id="Node000005" href="$classToySocket.html#aa4e210b1571a685929b5389425326b52" title="Records a toy placed in this socket." alt="" coords="5,127,153,153"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="188,143,153,143,153,137,188,137"/>
+</map>

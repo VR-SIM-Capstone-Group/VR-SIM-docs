@@ -1,0 +1,11 @@
+<map id="ResultsList.TestFill" name="ResultsList.TestFill">
+<area shape="rect" id="Node000001" title="Inspector test: fills all 15 rows with made&#45;up results to check the layout." alt="" coords="5,31,148,56"/>
+<area shape="rect" id="Node000002" href="$classResultsList.html#a554a9e0cf5ce25314aaee036f8eb3560" title="Fills one row per record, in trial order, then shows the screen." alt="" coords="196,31,345,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,41,183,41,183,46,148,46"/>
+<area shape="rect" id="Node000003" href="$classResultRow.html#a0423f65283f02c930b82d0062d1d07b2" title="Colors the row for one trial." alt="" coords="417,5,546,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="346,32,403,25,404,30,346,37"/>
+<area shape="rect" id="Node000005" href="$classResultsList.html#a855bd434df1fac9828f6326f2e4ef985" title="Activates this object and every inactive parent, since a child stays hidden while any parent is off." alt="" coords="393,55,569,80"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="346,49,380,53,380,58,346,55"/>
+<area shape="rect" id="Node000004" href="$classResultRow.html#a44556e4880d8e21fee965a28f7e11cf8" title="Turns every cell grey." alt="" coords="617,5,776,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="546,15,603,15,603,21,546,21"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ControllerTutorial.FinishWelcome" name="ControllerTutorial.FinishWelcome">
+<area shape="rect" id="Node000001" title="Closes the welcome screen and shows the guided/explore mode menu." alt="" coords="5,23,181,63"/>
+<area shape="rect" id="Node000002" href="$classModeManager.html#a5101cad3352d8760d9c6756df8d52b0e" title="Shows the guided/explore mode menu." alt="" coords="229,5,459,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,32,215,28,216,34,182,37"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="271,55,417,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="182,49,258,56,257,62,181,54"/>
+</map>

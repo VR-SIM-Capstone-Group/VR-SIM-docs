@@ -1,0 +1,95 @@
+<map id="LogData.WriteUser" name="LogData.WriteUser">
+<area shape="rect" id="Node000001" title="Writes a user action." alt="" coords="884,1005,1029,1030"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f" title="Starts the first pair once all six table slots have held a toy for autoStartDelay seconds." alt="" coords="614,5,810,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="953,990,953,806,950,672,941,525,927,379,906,245,892,186,875,134,856,91,834,59,809,41,812,36,838,55,860,89,880,132,897,184,911,244,933,378,947,525,955,671,959,806,959,990"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#a93b47061ec943ed8f60320662fe7d362" title="Closes the stop confirmation." alt="" coords="599,70,825,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="953,991,951,816,947,690,938,553,924,416,902,290,889,235,873,186,855,147,834,117,808,98,811,93,838,113,859,144,878,184,894,233,908,289,929,415,943,553,952,690,957,816,958,991"/>
+<area shape="rect" id="Node000005" href="$classDataSheetManager.html#a2c47d3439de4b41c7f4688c9cdcb10fb" title="Logs a mistake if the sheet was not filled out, then hides the data sheet." alt="" coords="601,232,823,272"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="952,991,945,848,926,638,911,529,891,430,865,348,850,316,834,292,811,274,814,270,838,289,855,314,870,346,896,429,916,528,932,637,950,847,957,991"/>
+<area shape="rect" id="Node000006" href="$classToySelectionManager.html#abb02837eb4f226655ba8656bf925863e" title="Ends pre&#45;session exposure, returns the toy and enables the assessment." alt="" coords="321,171,524,211"/>
+<area shape="poly" id="edge18_Node000001_Node000006" title=" " alt="" coords="953,991,951,832,946,720,937,599,922,478,901,369,888,321,872,280,854,246,834,222,798,196,758,177,714,165,669,160,624,159,580,161,501,173,500,168,579,156,624,153,669,154,715,160,760,172,801,191,838,218,859,243,877,278,893,319,906,367,928,477,942,598,951,720,956,832,958,991"/>
+<area shape="rect" id="Node000008" href="$classToySelectionManager.html#a01560b6d1aff8d21d15c4cf76e22236a" title="No to pre&#45;session exposure." alt="" coords="40,182,223,207"/>
+<area shape="poly" id="edge26_Node000001_Node000008" title=" " alt="" coords="953,991,953,823,949,703,941,573,927,445,905,327,891,277,875,233,856,197,834,171,816,158,792,148,732,135,660,131,582,133,426,147,306,161,240,171,181,185,180,179,239,166,305,156,425,141,582,127,661,125,733,130,794,143,818,154,838,167,860,194,880,231,896,275,910,326,932,444,946,573,955,703,958,823,959,991"/>
+<area shape="rect" id="Node000009" href="$classToySelectionManager.html#a178d3ddcc8a2dc79d028641da2aded85" title="Yes to pre&#45;session exposure." alt="" coords="39,271,224,297"/>
+<area shape="poly" id="edge51_Node000001_Node000009" title=" " alt="" coords="952,991,947,853,929,654,914,552,894,460,867,385,852,357,835,337,810,330,757,323,591,309,224,290,224,285,591,304,757,317,811,325,837,332,856,354,872,383,899,458,919,551,934,653,952,853,958,991"/>
+<area shape="rect" id="Node000010" href="$classSimulationManager.html#a578893bf017b67aa2d6df1aec40e6abf" title="Checks the chosen reinforcers against the toys with the highest observed play time and gives feedback..." alt="" coords="611,347,813,387"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="951,991,942,866,921,688,905,597,886,514,862,446,849,420,834,401,812,384,815,380,838,397,853,417,867,444,891,513,911,596,926,688,947,866,957,991"/>
+<area shape="rect" id="Node000011" href="$classSimulationManager.html#ab60cc1ffc510793344cb816ab11e51de" title="Ends the session." alt="" coords="596,411,828,437"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="951,991,940,875,919,712,903,629,884,554,861,492,848,469,834,451,818,439,821,435,838,447,852,466,866,490,889,552,908,628,924,711,946,874,956,991"/>
+<area shape="rect" id="Node000012" href="$classGrabbingWalkthrough.html#ad9c617d7eee36cfb8167921a5b51561d" title="Ends the step: resets the toy and flags, hides the props and tells ControllerTutorial the walkthrough..." alt="" coords="310,498,535,523"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="950,991,936,895,912,766,896,702,878,644,857,597,834,566,814,553,785,543,709,527,621,518,535,514,536,509,622,513,710,522,786,538,816,549,838,562,862,594,883,642,901,700,917,765,941,895,955,990"/>
+<area shape="rect" id="Node000013" href="$classModeManager.html#a5fee3e87cfb0052b6d9bcee743aaaee9" title="Confirms the mode." alt="" coords="624,577,800,602"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="953,991,951,916,945,867,935,815,921,761,899,708,871,659,834,617,818,605,799,597,801,593,821,601,838,613,875,656,904,705,926,759,941,813,950,867,956,916,959,991"/>
+<area shape="rect" id="Node000014" href="$classSimulationManager.html#a607dc2044a468834f963b50fa47110c2" title="Hides the toy shelf, prepares the observer and starts the timer and child behaviour." alt="" coords="319,656,526,696"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="950,991,941,935,922,864,906,827,887,791,863,759,834,731,812,719,782,709,703,694,613,685,526,680,526,675,613,680,704,689,783,704,815,714,838,727,867,755,892,788,911,824,927,862,946,934,956,990"/>
+<area shape="rect" id="Node000017" href="$classChildInteractionManager.html#a47c0e2f4def86792f99cdbdd4fd52255" title="Hides the prompt and logs that the user chose not to interact." alt="" coords="618,741,806,781"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="946,992,932,948,910,895,877,841,857,817,834,795,805,779,808,774,838,791,861,813,882,838,915,893,937,947,951,990"/>
+<area shape="rect" id="Node000018" href="$classDataSheetManager.html#a9e3a8a2b935e06dd94370c67ef725a5b" title="Swaps the blank sheet for the filled sheet, plays a sound and logs the action." alt="" coords="612,805,812,845"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="941,994,900,926,870,890,834,860,811,847,814,842,838,855,874,886,905,923,946,991"/>
+<area shape="rect" id="Node000019" href="$classToySelectionManager.html#aa6a7b7bda2d4fff708ba3ab5d76005f0" title="Done button handler." alt="" coords="611,869,813,909"/>
+<area shape="poly" id="edge19_Node000001_Node000019" title=" " alt="" coords="931,996,888,959,835,924,806,912,808,907,837,919,892,955,935,992"/>
+<area shape="rect" id="Node000020" href="$classControllerTutorial.html#a75618107fe732207d3c834f4fa226b45" title="Ends the walkthrough and shows the welcome screen." alt="" coords="624,461,800,501"/>
+<area shape="poly" id="edge20_Node000001_Node000020" title=" " alt="" coords="950,991,936,889,912,748,896,676,878,611,857,558,834,522,818,509,799,499,802,494,821,504,838,518,862,555,883,609,901,675,917,747,942,888,955,991"/>
+<area shape="rect" id="Node000021" href="$classControllerTutorial.html#a49939c938f098631d306872ba74b08cc" title="Closes the welcome screen and shows the guided/explore mode menu." alt="" coords="624,933,800,973"/>
+<area shape="poly" id="edge22_Node000001_Node000021" title=" " alt="" coords="894,1004,835,988,790,976,791,971,837,983,896,998"/>
+<area shape="rect" id="Node000022" href="$classObservationManager.html#a5244001335b1d437be9d548aecda412f" title="Logs the user&#39;s answer for a paired choice trial and resets the clipboard for the next one." alt="" coords="607,997,817,1037"/>
+<area shape="poly" id="edge23_Node000001_Node000022" title=" " alt="" coords="870,1020,818,1020,818,1015,870,1015"/>
+<area shape="rect" id="Node000023" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="328,1034,517,1059"/>
+<area shape="poly" id="edge42_Node000001_Node000023" title=" " alt="" coords="905,1037,836,1052,752,1060,668,1062,518,1057,518,1052,668,1057,752,1054,836,1047,904,1032"/>
+<area shape="rect" id="Node000030" href="$classObservationManager.html#a495b7951052cc369ef5b40eb8e38c481" title="Free operant observation loop: every interval, credits the selected toy with play time and logs the c..." alt="" coords="602,627,822,667"/>
+<area shape="poly" id="edge27_Node000001_Node000030" title=" " alt="" coords="951,991,943,930,924,848,909,804,889,762,864,722,834,687,807,669,810,665,838,683,869,719,894,759,913,802,929,846,948,929,956,991"/>
+<area shape="rect" id="Node000031" href="$classTableSlots.html#adfc1ab5bd7fcdb9dd2ce14c9e4b9745d" title="Records a toy in a slot and gives it that slot&#39;s item number." alt="" coords="621,1162,803,1187"/>
+<area shape="poly" id="edge29_Node000001_Node000031" title=" " alt="" coords="942,1044,900,1099,871,1128,837,1152,805,1165,803,1160,835,1147,867,1124,896,1095,938,1040"/>
+<area shape="rect" id="Node000033" href="$classTableSlots.html#a8832ac0816d0ef88f30da3eabf726567" title="Clears a slot when the recorded toy leaves it." alt="" coords="625,1113,799,1138"/>
+<area shape="poly" id="edge31_Node000001_Node000033" title=" " alt="" coords="929,1041,887,1069,837,1096,778,1115,777,1110,835,1091,884,1064,926,1036"/>
+<area shape="rect" id="Node000034" href="$classToySocket.html#aa4e210b1571a685929b5389425326b52" title="Records a toy placed in this socket." alt="" coords="638,1211,786,1237"/>
+<area shape="poly" id="edge33_Node000001_Node000034" title=" " alt="" coords="948,1044,933,1080,909,1123,877,1165,838,1201,813,1213,787,1221,786,1216,811,1208,834,1196,873,1162,904,1120,928,1077,944,1042"/>
+<area shape="rect" id="Node000035" href="$classChildInteractionManager.html#ad6deafcd7e6a367dffc6d14e272b3883" title="Logs the chosen option and shows feedback: options 0 and 1 are appropriate, 2 and 3 are not." alt="" coords="619,1261,805,1301"/>
+<area shape="poly" id="edge34_Node000001_Node000035" title=" " alt="" coords="952,1044,938,1089,916,1144,883,1201,862,1227,838,1250,807,1268,804,1263,834,1246,858,1224,878,1198,911,1142,933,1087,947,1042"/>
+<area shape="rect" id="Node000036" href="$classOrbSocket.html#a2cd6e1830f11714f62ffc5ff7d1668b8" title="Turns the socket off, drops its toy and waits two physics steps so the release has taken effect." alt="" coords="615,1326,809,1351"/>
+<area shape="poly" id="edge35_Node000001_Node000036" title=" " alt="" coords="956,1044,946,1101,926,1175,911,1213,891,1251,867,1285,838,1315,811,1331,808,1326,834,1311,863,1282,887,1248,906,1211,921,1173,941,1100,950,1043"/>
+<area shape="rect" id="Node000037" href="$classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37" title="Releases one item from whichever orb holds it and moves it back to its table slot." alt="" coords="306,1401,539,1426"/>
+<area shape="poly" id="edge38_Node000001_Node000037" title=" " alt="" coords="954,1044,939,1130,914,1242,899,1298,880,1348,860,1388,838,1414,791,1440,741,1456,688,1463,635,1463,583,1458,535,1449,460,1429,461,1424,536,1444,584,1452,635,1458,688,1458,740,1451,789,1435,834,1410,856,1385,876,1346,893,1296,909,1241,934,1129,949,1043"/>
+<area shape="rect" id="Node000038" href="$classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="30,1419,233,1459"/>
+<area shape="poly" id="edge39_Node000001_Node000038" title=" " alt="" coords="955,1044,942,1140,919,1269,903,1333,884,1391,863,1437,838,1467,817,1480,792,1489,728,1501,650,1504,564,1502,386,1484,232,1460,233,1455,387,1479,565,1496,650,1499,727,1495,790,1484,815,1475,834,1463,858,1434,879,1389,898,1331,913,1267,937,1139,950,1044"/>
+<area shape="rect" id="Node000040" href="$classTableSlots.html#a58f0064ff3b64de2a69dd7593b5693b6" title="Moves a toy back into its slot with physics frozen, then toggles the socket so it re&#45;grabs the toy." alt="" coords="619,1375,805,1401"/>
+<area shape="poly" id="edge40_Node000001_Node000040" title=" " alt="" coords="957,1044,951,1109,933,1196,918,1242,897,1287,871,1329,838,1365,806,1383,804,1378,834,1361,867,1325,893,1285,913,1240,928,1195,946,1108,952,1043"/>
+<area shape="rect" id="Node000041" href="$classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff" title="Checks the selected questions." alt="" coords="588,1527,836,1553"/>
+<area shape="poly" id="edge43_Node000001_Node000041" title=" " alt="" coords="955,1044,942,1146,918,1286,902,1356,883,1421,862,1474,838,1510,808,1529,806,1525,834,1506,857,1471,878,1419,897,1355,913,1285,937,1145,950,1044"/>
+<area shape="rect" id="Node000042" href="$classSimulationManager.html#af15c745f8a7b0331a7711290feecc8c9" title="Records the toy the user picks as the reinforcer, with guided&#45;mode feedback." alt="" coords="616,1577,808,1617"/>
+<area shape="poly" id="edge44_Node000001_Node000042" title=" " alt="" coords="956,1044,944,1157,922,1313,906,1393,887,1466,864,1526,838,1567,810,1586,807,1582,834,1563,859,1524,882,1465,901,1392,916,1312,939,1156,951,1044"/>
+<area shape="rect" id="Node000043" href="$classModeManager.html#aa99913ef760048d99520c526734c9e39" title="Selects desktop or VR controls, shows the matching objects and starts the controller tutorial." alt="" coords="598,1642,826,1667"/>
+<area shape="poly" id="edge45_Node000001_Node000043" title=" " alt="" coords="957,1044,947,1168,927,1345,911,1435,892,1518,867,1585,853,1611,838,1631,821,1644,818,1640,834,1627,849,1608,863,1583,887,1516,906,1434,922,1344,942,1168,951,1043"/>
+<area shape="rect" id="Node000044" href="$classModeManager.html#a00ec9f5dd59a80ae7b83fa06abe6560c" title="Selects guided or explore mode and highlights the matching button." alt="" coords="601,1691,823,1717"/>
+<area shape="poly" id="edge46_Node000001_Node000044" title=" " alt="" coords="957,1044,950,1177,930,1369,915,1468,895,1558,870,1632,855,1660,838,1682,823,1693,820,1689,834,1678,850,1657,865,1630,890,1556,910,1467,925,1369,944,1177,952,1043"/>
+<area shape="rect" id="Node000045" href="$classStageManager.html#a911e4ba984ad1e33c93cf1a81d747d74" title="Starts the selected stage, loading its scene and giving guided&#45;mode feedback when stages are taken ou..." alt="" coords="619,1741,805,1766"/>
+<area shape="poly" id="edge47_Node000001_Node000045" title=" " alt="" coords="957,1044,951,1187,934,1393,918,1500,898,1597,871,1677,856,1708,838,1731,823,1743,807,1751,804,1746,820,1738,834,1727,851,1705,867,1675,893,1596,913,1499,928,1393,946,1186,952,1044"/>
+<area shape="rect" id="Node000046" href="$classSimulationManager.html#a2a4a7eb7a67cdcf97033f4fa2e8ce97d" title="Stop button handler: asks the user to confirm." alt="" coords="603,1790,821,1815"/>
+<area shape="poly" id="edge48_Node000001_Node000046" title=" " alt="" coords="958,1044,953,1194,937,1416,922,1531,901,1636,873,1722,857,1755,838,1781,823,1792,820,1788,834,1777,852,1752,869,1720,896,1634,916,1530,931,1416,948,1194,952,1043"/>
+<area shape="rect" id="Node000047" href="$classToySocket.html#af1469dba36fc7e17c8d669b167e10f88" title="Clears this socket when its toy is removed." alt="" coords="641,1839,783,1865"/>
+<area shape="poly" id="edge49_Node000001_Node000047" title=" " alt="" coords="958,1044,955,1204,949,1317,940,1440,925,1563,904,1675,875,1767,858,1803,838,1830,813,1847,784,1855,782,1850,810,1842,834,1826,853,1800,870,1765,899,1674,920,1562,934,1440,944,1317,949,1204,953,1044"/>
+<area shape="rect" id="Node000048" href="$classPairedChoiceChild.html#a3733808d724647367f1dd98125a7608e" title="State machine for one trial: once the pair is validated, picks a toy with ChildChoice,..." alt="" coords="617,1889,807,1914"/>
+<area shape="poly" id="edge50_Node000001_Node000048" title=" " alt="" coords="958,1044,956,1212,952,1333,943,1464,928,1594,907,1714,893,1766,877,1812,859,1850,838,1879,824,1890,809,1898,806,1893,821,1886,834,1876,854,1848,872,1810,888,1765,902,1713,923,1593,937,1463,946,1333,951,1212,953,1044"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9" title="Handles the desktop test keys (T checks numbering, R starts the next pair) and auto&#45;starts the assess..." alt="" coords="316,13,529,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="600,28,530,28,530,23,600,23"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="603,232,517,213,518,208,604,226"/>
+<area shape="rect" id="Node000007" href="$classToySelectionManager.html#a7921b945b8d3364db0052ad8210c1aac" title="Starts pre&#45;session exposure, or skips it and enables the assessment props and clipboard." alt="" coords="305,235,540,275"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="587,256,540,256,540,251,587,250"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="311,234,193,210,194,205,312,229"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="292,270,224,277,224,272,292,265"/>
+<area shape="rect" id="Node000015" href="$classSimulationManager.html#abcf4922e588446ee7cb52434a2a6a8ee" title="Starts the session after the observation tutorial." alt="" coords="24,628,239,668"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="305,667,239,661,239,656,306,662"/>
+<area shape="rect" id="Node000016" href="$classSimulationManager.html#a4cb83dace4e59958e3fabe99d1e8f98f" title="Start button handler." alt="" coords="5,693,257,718"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="306,690,258,695,257,690,305,685"/>
+<area shape="poly" id="edge21_Node000020_Node000012" title=" " alt="" coords="611,494,536,502,535,497,610,489"/>
+<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="593,1032,518,1040,518,1034,593,1027"/>
+<area shape="rect" id="Node000024" href="$classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55" title="Starts a trial for the given pair." alt="" coords="34,1034,229,1059"/>
+<area shape="poly" id="edge25_Node000023_Node000024" title=" " alt="" coords="314,1049,229,1049,229,1044,314,1044"/>
+<area shape="poly" id="edge28_Node000030_Node000014" title=" " alt="" coords="589,662,526,668,526,663,588,657"/>
+<area shape="rect" id="Node000032" href="$classTableSlots.html#a0df62a4d1745a4802009d93c4654ce60" title="Subscribes to every slot socket&#39;s select enter and exit events." alt="" coords="355,1138,490,1163"/>
+<area shape="poly" id="edge30_Node000031_Node000032" title=" " alt="" coords="607,1169,490,1159,490,1154,607,1163"/>
+<area shape="poly" id="edge32_Node000033_Node000032" title=" " alt="" coords="612,1137,490,1147,490,1142,611,1131"/>
+<area shape="poly" id="edge36_Node000036_Node000037" title=" " alt="" coords="626,1357,589,1365,462,1403,461,1398,587,1360,625,1351"/>
+<area shape="poly" id="edge37_Node000037_Node000038" title=" " alt="" coords="292,1427,233,1433,233,1427,292,1422"/>
+<area shape="poly" id="edge41_Node000040_Node000037" title=" " alt="" coords="606,1400,540,1406,540,1400,605,1395"/>
+</map>

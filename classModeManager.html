@@ -94,6 +94,8 @@ $(document).ready(function(){initNavTree('classModeManager.html',''); initResiza
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classModeManager-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ModeManager Class Reference</div></div>
 </div><!--header-->
@@ -114,122 +116,144 @@ Collaboration diagram for ModeManager:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aab814f8aad950260a25571ebdb58574d" id="r_aab814f8aad950260a25571ebdb58574d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#aab814f8aad950260a25571ebdb58574d">Awake</a> ()</td></tr>
-<tr class="memdesc:aab814f8aad950260a25571ebdb58574d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the single instance and destroys duplicates.  <br /></td></tr>
-<tr class="separator:aab814f8aad950260a25571ebdb58574d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4cccde546193cee30300e699979f338b" id="r_a4cccde546193cee30300e699979f338b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a4cccde546193cee30300e699979f338b">Start</a> ()</td></tr>
-<tr class="memdesc:a4cccde546193cee30300e699979f338b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Highlights the current mode button and applies the control mode.  <br /></td></tr>
-<tr class="separator:a4cccde546193cee30300e699979f338b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a77441063910665823db446b748ae7ea4" id="r_a77441063910665823db446b748ae7ea4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a77441063910665823db446b748ae7ea4">SetGuidedMode</a> (bool guided)</td></tr>
-<tr class="memdesc:a77441063910665823db446b748ae7ea4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects guided or explore mode and highlights the matching button.  <br /></td></tr>
-<tr class="separator:a77441063910665823db446b748ae7ea4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9481feb8a462f76072e72c52e115299d" id="r_a9481feb8a462f76072e72c52e115299d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a9481feb8a462f76072e72c52e115299d">setDesktopMode</a> (bool desktop)</td></tr>
-<tr class="memdesc:a9481feb8a462f76072e72c52e115299d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects desktop or VR controls, shows the matching objects and starts the controller tutorial.  <br /></td></tr>
-<tr class="separator:a9481feb8a462f76072e72c52e115299d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a13cb1aef8ec9565f927389b073e31387" id="r_a13cb1aef8ec9565f927389b073e31387"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a13cb1aef8ec9565f927389b073e31387">ShowModeSelect</a> ()</td></tr>
-<tr class="memdesc:a13cb1aef8ec9565f927389b073e31387"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the guided/explore mode menu.  <br /></td></tr>
-<tr class="separator:a13cb1aef8ec9565f927389b073e31387"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a27c48085bd18ed427baf8bcace566ec0" id="r_a27c48085bd18ed427baf8bcace566ec0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a27c48085bd18ed427baf8bcace566ec0">ApplyControlMode</a> ()</td></tr>
-<tr class="memdesc:a27c48085bd18ed427baf8bcace566ec0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables desktop-only or VR-only objects to match the selected control scheme.  <br /></td></tr>
-<tr class="separator:a27c48085bd18ed427baf8bcace566ec0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a57534fa91d30fbd60f28a3e1446f399b" id="r_a57534fa91d30fbd60f28a3e1446f399b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a57534fa91d30fbd60f28a3e1446f399b">Continue</a> ()</td></tr>
-<tr class="memdesc:a57534fa91d30fbd60f28a3e1446f399b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Confirms the mode.  <br /></td></tr>
-<tr class="separator:a57534fa91d30fbd60f28a3e1446f399b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8b260ad3942d506f8f6dca41e48f555e" id="r_a8b260ad3942d506f8f6dca41e48f555e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a8b260ad3942d506f8f6dca41e48f555e">ContinueToVideo</a> ()</td></tr>
-<tr class="memdesc:a8b260ad3942d506f8f6dca41e48f555e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the welcome tutorial video.  <br /></td></tr>
-<tr class="separator:a8b260ad3942d506f8f6dca41e48f555e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8917faf1025cf3a458d02960998fadd0" id="r_a8917faf1025cf3a458d02960998fadd0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a8917faf1025cf3a458d02960998fadd0">ContinueFromVideo</a> ()</td></tr>
-<tr class="memdesc:a8917faf1025cf3a458d02960998fadd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows stage selection after the welcome video.  <br /></td></tr>
-<tr class="separator:a8917faf1025cf3a458d02960998fadd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a00ec9f5dd59a80ae7b83fa06abe6560c" id="r_a00ec9f5dd59a80ae7b83fa06abe6560c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a00ec9f5dd59a80ae7b83fa06abe6560c">SetGuidedMode</a> (bool guided)</td></tr>
+<tr class="memdesc:a00ec9f5dd59a80ae7b83fa06abe6560c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects guided or explore mode and highlights the matching button.  <br /></td></tr>
+<tr class="separator:a00ec9f5dd59a80ae7b83fa06abe6560c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa99913ef760048d99520c526734c9e39" id="r_aa99913ef760048d99520c526734c9e39"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#aa99913ef760048d99520c526734c9e39">setDesktopMode</a> (bool desktop)</td></tr>
+<tr class="memdesc:aa99913ef760048d99520c526734c9e39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects desktop or VR controls, shows the matching objects and starts the controller tutorial.  <br /></td></tr>
+<tr class="separator:aa99913ef760048d99520c526734c9e39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5101cad3352d8760d9c6756df8d52b0e" id="r_a5101cad3352d8760d9c6756df8d52b0e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a5101cad3352d8760d9c6756df8d52b0e">ShowModeSelect</a> ()</td></tr>
+<tr class="memdesc:a5101cad3352d8760d9c6756df8d52b0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the guided/explore mode menu.  <br /></td></tr>
+<tr class="separator:a5101cad3352d8760d9c6756df8d52b0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fee3e87cfb0052b6d9bcee743aaaee9" id="r_a5fee3e87cfb0052b6d9bcee743aaaee9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a5fee3e87cfb0052b6d9bcee743aaaee9">Continue</a> ()</td></tr>
+<tr class="memdesc:a5fee3e87cfb0052b6d9bcee743aaaee9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Confirms the mode.  <br /></td></tr>
+<tr class="separator:a5fee3e87cfb0052b6d9bcee743aaaee9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d138321b64690dcd60004b12e388ede" id="r_a0d138321b64690dcd60004b12e388ede"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a0d138321b64690dcd60004b12e388ede">ContinueToVideo</a> ()</td></tr>
+<tr class="memdesc:a0d138321b64690dcd60004b12e388ede"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the welcome tutorial video.  <br /></td></tr>
+<tr class="separator:a0d138321b64690dcd60004b12e388ede"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff37364d50823ff514191683394ff807" id="r_aff37364d50823ff514191683394ff807"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#aff37364d50823ff514191683394ff807">ContinueFromVideo</a> ()</td></tr>
+<tr class="memdesc:aff37364d50823ff514191683394ff807"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows stage selection after the welcome video.  <br /></td></tr>
+<tr class="separator:aff37364d50823ff514191683394ff807"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a8145530db141207e5bb8fab258dea597" id="r_a8145530db141207e5bb8fab258dea597"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">isGuided</a> = true</td></tr>
-<tr class="separator:a8145530db141207e5bb8fab258dea597"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ace7f937aaa337f75d210a1406630cbc3" id="r_ace7f937aaa337f75d210a1406630cbc3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#ace7f937aaa337f75d210a1406630cbc3">isModeSet</a> = false</td></tr>
-<tr class="separator:ace7f937aaa337f75d210a1406630cbc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ada66d151c0c64a715bb2e206688cfc5e" id="r_ada66d151c0c64a715bb2e206688cfc5e"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#ada66d151c0c64a715bb2e206688cfc5e">guidedModeButton</a></td></tr>
-<tr class="separator:ada66d151c0c64a715bb2e206688cfc5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad6130a996aaf08ff4e382b436e09414d" id="r_ad6130a996aaf08ff4e382b436e09414d"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#ad6130a996aaf08ff4e382b436e09414d">exploreModeButton</a></td></tr>
-<tr class="separator:ad6130a996aaf08ff4e382b436e09414d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad7b2460720616c092075afc341ef55b4" id="r_ad7b2460720616c092075afc341ef55b4"><td class="memItemLeft" align="right" valign="top">GameObject[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#ad7b2460720616c092075afc341ef55b4">desktopOnlyObjects</a></td></tr>
-<tr class="separator:ad7b2460720616c092075afc341ef55b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abb3e79f29da2e0c09c1f3cbba35f9f26" id="r_abb3e79f29da2e0c09c1f3cbba35f9f26"><td class="memItemLeft" align="right" valign="top">GameObject[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#abb3e79f29da2e0c09c1f3cbba35f9f26">vrOnlyObjects</a></td></tr>
-<tr class="separator:abb3e79f29da2e0c09c1f3cbba35f9f26"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64976c6848a6177835a9e5c1532f929c" id="r_a64976c6848a6177835a9e5c1532f929c"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a64976c6848a6177835a9e5c1532f929c">modeSelectCanvas</a></td></tr>
-<tr class="separator:a64976c6848a6177835a9e5c1532f929c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4935f10418d596db58c2c24fdbc1b316" id="r_a4935f10418d596db58c2c24fdbc1b316"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a4935f10418d596db58c2c24fdbc1b316">stageSelectCanvas</a></td></tr>
-<tr class="separator:a4935f10418d596db58c2c24fdbc1b316"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a30668f7e19077bc7e7d6597d8f935009" id="r_a30668f7e19077bc7e7d6597d8f935009"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a30668f7e19077bc7e7d6597d8f935009">inputSelectCanvas</a></td></tr>
-<tr class="separator:a30668f7e19077bc7e7d6597d8f935009"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a816a4af16beb2be9a88eebb0f5c99d0e" id="r_a816a4af16beb2be9a88eebb0f5c99d0e"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a816a4af16beb2be9a88eebb0f5c99d0e">welcomeTutorial</a></td></tr>
-<tr class="separator:a816a4af16beb2be9a88eebb0f5c99d0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a255a999c5f9ee0ae3ac4bdb126bacf2e" id="r_a255a999c5f9ee0ae3ac4bdb126bacf2e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classControllerTutorial.html">ControllerTutorial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a255a999c5f9ee0ae3ac4bdb126bacf2e">controllerTutorial</a></td></tr>
-<tr class="separator:a255a999c5f9ee0ae3ac4bdb126bacf2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d310ee28051c3db0ab4b70e755daf22" id="r_a5d310ee28051c3db0ab4b70e755daf22"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">isGuided</a> = true</td></tr>
+<tr class="separator:a5d310ee28051c3db0ab4b70e755daf22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9281bbe267f5d6844a4b0d3fb5fa162" id="r_aa9281bbe267f5d6844a4b0d3fb5fa162"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#aa9281bbe267f5d6844a4b0d3fb5fa162">isModeSet</a> = false</td></tr>
+<tr class="separator:aa9281bbe267f5d6844a4b0d3fb5fa162"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae915423a22d9a7982cfc1fea5f01d9d6" id="r_ae915423a22d9a7982cfc1fea5f01d9d6"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#ae915423a22d9a7982cfc1fea5f01d9d6">guidedModeButton</a></td></tr>
+<tr class="separator:ae915423a22d9a7982cfc1fea5f01d9d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a031e762eb4bb4c586a7a16dd2e1ba81a" id="r_a031e762eb4bb4c586a7a16dd2e1ba81a"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a031e762eb4bb4c586a7a16dd2e1ba81a">exploreModeButton</a></td></tr>
+<tr class="separator:a031e762eb4bb4c586a7a16dd2e1ba81a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5822a0213b55b2cb25a1aa300c5ab2bf" id="r_a5822a0213b55b2cb25a1aa300c5ab2bf"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a5822a0213b55b2cb25a1aa300c5ab2bf">modeSelectCanvas</a></td></tr>
+<tr class="separator:a5822a0213b55b2cb25a1aa300c5ab2bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfaeaa117bcf8c734be2d24a2644c216" id="r_abfaeaa117bcf8c734be2d24a2644c216"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#abfaeaa117bcf8c734be2d24a2644c216">stageSelectCanvas</a></td></tr>
+<tr class="separator:abfaeaa117bcf8c734be2d24a2644c216"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ff578e335bb629286f7dfca78a86cea" id="r_a0ff578e335bb629286f7dfca78a86cea"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a0ff578e335bb629286f7dfca78a86cea">inputSelectCanvas</a></td></tr>
+<tr class="separator:a0ff578e335bb629286f7dfca78a86cea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa5802fd3829ccce8ede401735ba3c6c9" id="r_aa5802fd3829ccce8ede401735ba3c6c9"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#aa5802fd3829ccce8ede401735ba3c6c9">welcomeTutorial</a></td></tr>
+<tr class="separator:aa5802fd3829ccce8ede401735ba3c6c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81742e7ecce60a1693e57db1202542ad" id="r_a81742e7ecce60a1693e57db1202542ad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classControllerTutorial.html">ControllerTutorial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a81742e7ecce60a1693e57db1202542ad">controllerTutorial</a></td></tr>
+<tr class="separator:a81742e7ecce60a1693e57db1202542ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:aa23dd6a90e08990084c97718fcb0c208" id="r_aa23dd6a90e08990084c97718fcb0c208"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classModeManager.html">ModeManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#aa23dd6a90e08990084c97718fcb0c208">instance</a></td></tr>
-<tr class="separator:aa23dd6a90e08990084c97718fcb0c208"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b658b7b367bfb1e1b784edba3692512" id="r_a2b658b7b367bfb1e1b784edba3692512"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classModeManager.html">ModeManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a2b658b7b367bfb1e1b784edba3692512">instance</a></td></tr>
+<tr class="separator:a2b658b7b367bfb1e1b784edba3692512"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a7a359bd0937a2c17ddad2d165070eec7" id="r_a7a359bd0937a2c17ddad2d165070eec7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a7a359bd0937a2c17ddad2d165070eec7">Awake</a> ()</td></tr>
+<tr class="memdesc:a7a359bd0937a2c17ddad2d165070eec7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the single instance and destroys duplicates.  <br /></td></tr>
+<tr class="separator:a7a359bd0937a2c17ddad2d165070eec7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4951c2ea0fe2c69a0f98ef3f53c078b1" id="r_a4951c2ea0fe2c69a0f98ef3f53c078b1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a4951c2ea0fe2c69a0f98ef3f53c078b1">Start</a> ()</td></tr>
+<tr class="memdesc:a4951c2ea0fe2c69a0f98ef3f53c078b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Highlights the current mode button and applies the control mode.  <br /></td></tr>
+<tr class="separator:a4951c2ea0fe2c69a0f98ef3f53c078b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f07bbabf4b9d283c50a08903dd5dc02" id="r_a3f07bbabf4b9d283c50a08903dd5dc02"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a3f07bbabf4b9d283c50a08903dd5dc02">ApplyControlMode</a> ()</td></tr>
+<tr class="memdesc:a3f07bbabf4b9d283c50a08903dd5dc02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables desktop-only or VR-only objects to match the selected control scheme.  <br /></td></tr>
+<tr class="separator:a3f07bbabf4b9d283c50a08903dd5dc02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:ac72742b23473e7e2c6f68a86b15ef500" id="r_ac72742b23473e7e2c6f68a86b15ef500"><td class="memItemLeft" align="right" valign="top">GameObject[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#ac72742b23473e7e2c6f68a86b15ef500">desktopOnlyObjects</a></td></tr>
+<tr class="separator:ac72742b23473e7e2c6f68a86b15ef500"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8904c8e0a1364d7264e2764a1fc259a3" id="r_a8904c8e0a1364d7264e2764a1fc259a3"><td class="memItemLeft" align="right" valign="top">GameObject[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classModeManager.html#a8904c8e0a1364d7264e2764a1fc259a3">vrOnlyObjects</a></td></tr>
+<tr class="separator:a8904c8e0a1364d7264e2764a1fc259a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Singleton holding the selected training mode and control scheme, and showing the matching menus. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="aab814f8aad950260a25571ebdb58574d" name="aab814f8aad950260a25571ebdb58574d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab814f8aad950260a25571ebdb58574d">&#9670;&#160;</a></span>Awake()</h2>
+<a id="a7a359bd0937a2c17ddad2d165070eec7" name="a7a359bd0937a2c17ddad2d165070eec7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a359bd0937a2c17ddad2d165070eec7">&#9670;&#160;</a></span>Awake()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::Awake </td>
+          <td class="memname">void ModeManager.Awake </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Registers the single instance and destroys duplicates. </p>
 
-<p class="reference">References <a class="el" href="classModeManager.html#aa23dd6a90e08990084c97718fcb0c208">instance</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#a2b658b7b367bfb1e1b784edba3692512">instance</a>.</p>
 
 </div>
 </div>
-<a id="a4cccde546193cee30300e699979f338b" name="a4cccde546193cee30300e699979f338b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4cccde546193cee30300e699979f338b">&#9670;&#160;</a></span>Start()</h2>
+<a id="a4951c2ea0fe2c69a0f98ef3f53c078b1" name="a4951c2ea0fe2c69a0f98ef3f53c078b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4951c2ea0fe2c69a0f98ef3f53c078b1">&#9670;&#160;</a></span>Start()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::Start </td>
+          <td class="memname">void ModeManager.Start </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Highlights the current mode button and applies the control mode. </p>
 
-<p class="reference">References <a class="el" href="classModeManager.html#a27c48085bd18ed427baf8bcace566ec0">ApplyControlMode()</a>, <a class="el" href="classModeManager.html#ad6130a996aaf08ff4e382b436e09414d">exploreModeButton</a>, <a class="el" href="classModeManager.html#ada66d151c0c64a715bb2e206688cfc5e">guidedModeButton</a>, and <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">isGuided</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#a3f07bbabf4b9d283c50a08903dd5dc02">ApplyControlMode()</a>, <a class="el" href="classModeManager.html#a031e762eb4bb4c586a7a16dd2e1ba81a">exploreModeButton</a>, <a class="el" href="classModeManager.html#ae915423a22d9a7982cfc1fea5f01d9d6">guidedModeButton</a>, and <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">isGuided</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a4cccde546193cee30300e699979f338b_cgraph.svg" width="456" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a4951c2ea0fe2c69a0f98ef3f53c078b1_cgraph.svg" width="447" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a77441063910665823db446b748ae7ea4" name="a77441063910665823db446b748ae7ea4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a77441063910665823db446b748ae7ea4">&#9670;&#160;</a></span>SetGuidedMode()</h2>
+<a id="a00ec9f5dd59a80ae7b83fa06abe6560c" name="a00ec9f5dd59a80ae7b83fa06abe6560c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00ec9f5dd59a80ae7b83fa06abe6560c">&#9670;&#160;</a></span>SetGuidedMode()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::SetGuidedMode </td>
+          <td class="memname">void ModeManager.SetGuidedMode </td>
           <td>(</td>
           <td class="paramtype">bool&#160;</td>
           <td class="paramname"><em>guided</em></td><td>)</td>
@@ -246,23 +270,23 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classModeManager.html#ad6130a996aaf08ff4e382b436e09414d">exploreModeButton</a>, <a class="el" href="classModeManager.html#ada66d151c0c64a715bb2e206688cfc5e">guidedModeButton</a>, <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">isGuided</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#a031e762eb4bb4c586a7a16dd2e1ba81a">exploreModeButton</a>, <a class="el" href="classModeManager.html#ae915423a22d9a7982cfc1fea5f01d9d6">guidedModeButton</a>, <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">isGuided</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a77441063910665823db446b748ae7ea4_cgraph.svg" width="435" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a00ec9f5dd59a80ae7b83fa06abe6560c_cgraph.svg" width="426" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a9481feb8a462f76072e72c52e115299d" name="a9481feb8a462f76072e72c52e115299d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9481feb8a462f76072e72c52e115299d">&#9670;&#160;</a></span>setDesktopMode()</h2>
+<a id="aa99913ef760048d99520c526734c9e39" name="aa99913ef760048d99520c526734c9e39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa99913ef760048d99520c526734c9e39">&#9670;&#160;</a></span>setDesktopMode()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::setDesktopMode </td>
+          <td class="memname">void ModeManager.setDesktopMode </td>
           <td>(</td>
           <td class="paramtype">bool&#160;</td>
           <td class="paramname"><em>desktop</em></td><td>)</td>
@@ -279,23 +303,23 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classModeManager.html#a27c48085bd18ed427baf8bcace566ec0">ApplyControlMode()</a>, <a class="el" href="classControllerTutorial.html#a172d11fb5caf58d6f811651ffea98cdf">ControllerTutorial::BeginWalkthrough()</a>, <a class="el" href="classModeManager.html#a255a999c5f9ee0ae3ac4bdb126bacf2e">controllerTutorial</a>, <a class="el" href="classControlMode.html#a262983c3ef5346f4e0b590cfdf402237">ControlMode::DesktopInput</a>, <a class="el" href="classModeManager.html#a30668f7e19077bc7e7d6597d8f935009">inputSelectCanvas</a>, <a class="el" href="classModeManager.html#a13cb1aef8ec9565f927389b073e31387">ShowModeSelect()</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#a3f07bbabf4b9d283c50a08903dd5dc02">ApplyControlMode()</a>, <a class="el" href="classControllerTutorial.html#a71fb4c0c0fc827c5e75b81f578d9b6d0">ControllerTutorial.BeginWalkthrough()</a>, <a class="el" href="classModeManager.html#a81742e7ecce60a1693e57db1202542ad">controllerTutorial</a>, <a class="el" href="classModeManager.html#a0ff578e335bb629286f7dfca78a86cea">inputSelectCanvas</a>, <a class="el" href="classModeManager.html#a5101cad3352d8760d9c6756df8d52b0e">ShowModeSelect()</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a9481feb8a462f76072e72c52e115299d_cgraph.svg" width="535" height="200"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_aa99913ef760048d99520c526734c9e39_cgraph.svg" width="526" height="200"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a13cb1aef8ec9565f927389b073e31387" name="a13cb1aef8ec9565f927389b073e31387"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a13cb1aef8ec9565f927389b073e31387">&#9670;&#160;</a></span>ShowModeSelect()</h2>
+<a id="a5101cad3352d8760d9c6756df8d52b0e" name="a5101cad3352d8760d9c6756df8d52b0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5101cad3352d8760d9c6756df8d52b0e">&#9670;&#160;</a></span>ShowModeSelect()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::ShowModeSelect </td>
+          <td class="memname">void ModeManager.ShowModeSelect </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -305,53 +329,61 @@ Here is the call graph for this function:</div>
 
 <p>Shows the guided/explore mode menu. </p>
 
-<p class="reference">References <a class="el" href="classModeManager.html#a64976c6848a6177835a9e5c1532f929c">modeSelectCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#a5822a0213b55b2cb25a1aa300c5ab2bf">modeSelectCanvas</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a98066039761ea6252a908de1d117f976">ControllerTutorial::FinishWelcome()</a>, and <a class="el" href="classModeManager.html#a9481feb8a462f76072e72c52e115299d">setDesktopMode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a49939c938f098631d306872ba74b08cc">ControllerTutorial.FinishWelcome()</a>, and <a class="el" href="classModeManager.html#aa99913ef760048d99520c526734c9e39">setDesktopMode()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a13cb1aef8ec9565f927389b073e31387_icgraph.svg" width="527" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a5101cad3352d8760d9c6756df8d52b0e_icgraph.svg" width="516" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a27c48085bd18ed427baf8bcace566ec0" name="a27c48085bd18ed427baf8bcace566ec0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a27c48085bd18ed427baf8bcace566ec0">&#9670;&#160;</a></span>ApplyControlMode()</h2>
+<a id="a3f07bbabf4b9d283c50a08903dd5dc02" name="a3f07bbabf4b9d283c50a08903dd5dc02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f07bbabf4b9d283c50a08903dd5dc02">&#9670;&#160;</a></span>ApplyControlMode()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::ApplyControlMode </td>
+          <td class="memname">void ModeManager.ApplyControlMode </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Enables desktop-only or VR-only objects to match the selected control scheme. </p>
 
-<p class="reference">References <a class="el" href="classControlMode.html#a262983c3ef5346f4e0b590cfdf402237">ControlMode::DesktopInput</a>, <a class="el" href="classModeManager.html#ad7b2460720616c092075afc341ef55b4">desktopOnlyObjects</a>, and <a class="el" href="classModeManager.html#abb3e79f29da2e0c09c1f3cbba35f9f26">vrOnlyObjects</a>.</p>
+<p class="reference">References <a class="el" href="classControlMode.html#a4b920f1c26745295c06b8bba47a36894">ControlMode.DesktopInput</a>, <a class="el" href="classModeManager.html#ac72742b23473e7e2c6f68a86b15ef500">desktopOnlyObjects</a>, and <a class="el" href="classModeManager.html#a8904c8e0a1364d7264e2764a1fc259a3">vrOnlyObjects</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a9481feb8a462f76072e72c52e115299d">setDesktopMode()</a>, and <a class="el" href="classModeManager.html#a4cccde546193cee30300e699979f338b">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#aa99913ef760048d99520c526734c9e39">setDesktopMode()</a>, and <a class="el" href="classModeManager.html#a4951c2ea0fe2c69a0f98ef3f53c078b1">Start()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a27c48085bd18ed427baf8bcace566ec0_icgraph.svg" width="535" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a3f07bbabf4b9d283c50a08903dd5dc02_icgraph.svg" width="526" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a57534fa91d30fbd60f28a3e1446f399b" name="a57534fa91d30fbd60f28a3e1446f399b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a57534fa91d30fbd60f28a3e1446f399b">&#9670;&#160;</a></span>Continue()</h2>
+<a id="a5fee3e87cfb0052b6d9bcee743aaaee9" name="a5fee3e87cfb0052b6d9bcee743aaaee9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fee3e87cfb0052b6d9bcee743aaaee9">&#9670;&#160;</a></span>Continue()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::Continue </td>
+          <td class="memname">void ModeManager.Continue </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -362,23 +394,23 @@ Here is the caller graph for this function:</div>
 <p>Confirms the mode. </p>
 <p>Guided mode plays the welcome video; explore mode goes straight to stage selection. </p>
 
-<p class="reference">References <a class="el" href="classModeManager.html#a8b260ad3942d506f8f6dca41e48f555e">ContinueToVideo()</a>, <a class="el" href="classModeManager.html#a8145530db141207e5bb8fab258dea597">isGuided</a>, <a class="el" href="classModeManager.html#ace7f937aaa337f75d210a1406630cbc3">isModeSet</a>, <a class="el" href="classModeManager.html#a64976c6848a6177835a9e5c1532f929c">modeSelectCanvas</a>, <a class="el" href="classModeManager.html#a4935f10418d596db58c2c24fdbc1b316">stageSelectCanvas</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#a0d138321b64690dcd60004b12e388ede">ContinueToVideo()</a>, <a class="el" href="classModeManager.html#a5d310ee28051c3db0ab4b70e755daf22">isGuided</a>, <a class="el" href="classModeManager.html#aa9281bbe267f5d6844a4b0d3fb5fa162">isModeSet</a>, <a class="el" href="classModeManager.html#a5822a0213b55b2cb25a1aa300c5ab2bf">modeSelectCanvas</a>, <a class="el" href="classModeManager.html#abfaeaa117bcf8c734be2d24a2644c216">stageSelectCanvas</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a57534fa91d30fbd60f28a3e1446f399b_cgraph.svg" width="472" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a5fee3e87cfb0052b6d9bcee743aaaee9_cgraph.svg" width="462" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a8b260ad3942d506f8f6dca41e48f555e" name="a8b260ad3942d506f8f6dca41e48f555e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8b260ad3942d506f8f6dca41e48f555e">&#9670;&#160;</a></span>ContinueToVideo()</h2>
+<a id="a0d138321b64690dcd60004b12e388ede" name="a0d138321b64690dcd60004b12e388ede"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d138321b64690dcd60004b12e388ede">&#9670;&#160;</a></span>ContinueToVideo()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::ContinueToVideo </td>
+          <td class="memname">void ModeManager.ContinueToVideo </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -388,25 +420,25 @@ Here is the call graph for this function:</div>
 
 <p>Shows the welcome tutorial video. </p>
 
-<p class="reference">References <a class="el" href="classModeManager.html#a816a4af16beb2be9a88eebb0f5c99d0e">welcomeTutorial</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#aa5802fd3829ccce8ede401735ba3c6c9">welcomeTutorial</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a57534fa91d30fbd60f28a3e1446f399b">Continue()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a5fee3e87cfb0052b6d9bcee743aaaee9">Continue()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a8b260ad3942d506f8f6dca41e48f555e_icgraph.svg" width="472" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classModeManager_a0d138321b64690dcd60004b12e388ede_icgraph.svg" width="462" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a8917faf1025cf3a458d02960998fadd0" name="a8917faf1025cf3a458d02960998fadd0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8917faf1025cf3a458d02960998fadd0">&#9670;&#160;</a></span>ContinueFromVideo()</h2>
+<a id="aff37364d50823ff514191683394ff807" name="aff37364d50823ff514191683394ff807"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff37364d50823ff514191683394ff807">&#9670;&#160;</a></span>ContinueFromVideo()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ModeManager::ContinueFromVideo </td>
+          <td class="memname">void ModeManager.ContinueFromVideo </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -416,173 +448,77 @@ Here is the caller graph for this function:</div>
 
 <p>Shows stage selection after the welcome video. </p>
 
-<p class="reference">References <a class="el" href="classModeManager.html#a4935f10418d596db58c2c24fdbc1b316">stageSelectCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classModeManager.html#abfaeaa117bcf8c734be2d24a2644c216">stageSelectCanvas</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a8145530db141207e5bb8fab258dea597" name="a8145530db141207e5bb8fab258dea597"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8145530db141207e5bb8fab258dea597">&#9670;&#160;</a></span>isGuided</h2>
+<a id="a5d310ee28051c3db0ab4b70e755daf22" name="a5d310ee28051c3db0ab4b70e755daf22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d310ee28051c3db0ab4b70e755daf22">&#9670;&#160;</a></span>isGuided</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool ModeManager::isGuided = true</td>
+          <td class="memname">bool ModeManager.isGuided = true</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classToySelectionManager.html#a8dc031a95a49fe3cb81e29a7f2ed785a">ToySelectionManager::ActivatePresessionTutorial()</a>, <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">CalculatorManager::Calculate()</a>, <a class="el" href="classSimulationManager.html#ad1ff7b1858ce3fa2367bd1bbbb301b25">SimulationManager::ConfirmReinforcer()</a>, <a class="el" href="classSimulationManager.html#a83ea6d2a012d7dc2ab5e657e8f26520f">SimulationManager::ConfirmStop()</a>, <a class="el" href="classModeManager.html#a57534fa91d30fbd60f28a3e1446f399b">Continue()</a>, <a class="el" href="classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636">InterviewManager::ContinueToInterview()</a>, <a class="el" href="classSimulationManager.html#a47436ff6299ad9133f87fa7f8fb42a66">SimulationManager::ContinueToSelection()</a>, <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">CalculatorManager::EnableCalculator()</a>, <a class="el" href="classSimulationManager.html#aed26858933c1c6d25a955fa858ab6bf4">SimulationManager::EndSimulation()</a>, <a class="el" href="classToySelectionManager.html#af9d7a41bb24649dee9e39a3af95ebd49">ToySelectionManager::FinishPreExposure()</a>, <a class="el" href="classToySelectionManager.html#afdc82f44b749f7ebd3759d590d4ffd1e">ToySelectionManager::FinishSelection()</a>, <a class="el" href="classToySelectionManager.html#a659db638fa837915b81fb7bf79c90fc9">ToySelectionManager::No()</a>, <a class="el" href="classStageRandomize.html#a2686ad7feab31a2b2acff9e60f435cbc">StageRandomize::OnEnable()</a>, <a class="el" href="classStageManager.html#a1e2d50afe50a1f17166b5377b169c843">StageManager::OpenStageSelect()</a>, <a class="el" href="classToySocket.html#ac3926a2fd3e15bed68b252d8cd870425">ToySocket::placeToy()</a>, <a class="el" href="classToySelectionManager.html#a9801ab712b93cf2f63cd430129e72335">ToySelectionManager::PresessionExposure()</a>, <a class="el" href="classChildInteractionManager.html#afd2be4b524977735ed27ccdc805d0782">ChildInteractionManager::ProcessSelection()</a>, <a class="el" href="classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5">InterviewManager::SelectQuestions()</a>, <a class="el" href="classSimulationManager.html#ab4591d00a8a3cb66a2ef8cbbdc15e19c">SimulationManager::SelectReinforcer()</a>, <a class="el" href="classModeManager.html#a77441063910665823db446b748ae7ea4">SetGuidedMode()</a>, <a class="el" href="classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a">InterviewManager::ShowResponse()</a>, <a class="el" href="classModeManager.html#a4cccde546193cee30300e699979f338b">Start()</a>, <a class="el" href="classStageDetect.html#a0f6af2443b06c75b4964a84951aecd2a">StageDetect::Start()</a>, <a class="el" href="classToySelectionManager.html#a23742e42e04d5ca4099393802c432893">ToySelectionManager::Start()</a>, <a class="el" href="classSimulationManager.html#ae43321c3a7aff7776eca88b79b4c2219">SimulationManager::StartObservationTutorial()</a>, <a class="el" href="classSimulationManager.html#aa09dbdbe0ffbe771ac4a1d2969a8450e">SimulationManager::startSimulation()</a>, <a class="el" href="classStageManager.html#a12edb2ed5e5688d2b8de9b9a27b278bc">StageManager::StartStage()</a>, <a class="el" href="classSimulationManager.html#aeb43acb2374c98b022c77afeef66d01d">SimulationManager::Update()</a>, and <a class="el" href="classToySelectionManager.html#a9753c22a9d13eee89966a5dc54eb36a6">ToySelectionManager::Yes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classToySelectionManager.html#a942e2f9d914445e620e72f0c08a6912d">ToySelectionManager.ActivatePresessionTutorial()</a>, <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">CalculatorManager.Calculate()</a>, <a class="el" href="classSimulationManager.html#a578893bf017b67aa2d6df1aec40e6abf">SimulationManager.ConfirmReinforcer()</a>, <a class="el" href="classSimulationManager.html#ab60cc1ffc510793344cb816ab11e51de">SimulationManager.ConfirmStop()</a>, <a class="el" href="classModeManager.html#a5fee3e87cfb0052b6d9bcee743aaaee9">Continue()</a>, <a class="el" href="classInterviewManager.html#aaa67a304ad7a2af38ffb7a2ed77f116e">InterviewManager.ContinueToInterview()</a>, <a class="el" href="classSimulationManager.html#abb34afc7ed4a9d77c9e481b14aa8d423">SimulationManager.ContinueToSelection()</a>, <a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">CalculatorManager.EnableCalculator()</a>, <a class="el" href="classSimulationManager.html#a0491e157a80d5703cc4e8912119a31a2">SimulationManager.EndSimulation()</a>, <a class="el" href="classToySelectionManager.html#abb02837eb4f226655ba8656bf925863e">ToySelectionManager.FinishPreExposure()</a>, <a class="el" href="classToySelectionManager.html#aa6a7b7bda2d4fff708ba3ab5d76005f0">ToySelectionManager.FinishSelection()</a>, <a class="el" href="classToySelectionManager.html#a01560b6d1aff8d21d15c4cf76e22236a">ToySelectionManager.No()</a>, <a class="el" href="classStageRandomize.html#a62e3519526c7b90d947d3a7631168de9">StageRandomize.OnEnable()</a>, <a class="el" href="classStageManager.html#a0ee08bed8b3594eff9b28cc9ea1c9ed5">StageManager.OpenStageSelect()</a>, <a class="el" href="classToySocket.html#aa4e210b1571a685929b5389425326b52">ToySocket.placeToy()</a>, <a class="el" href="classToySelectionManager.html#a7921b945b8d3364db0052ad8210c1aac">ToySelectionManager.PresessionExposure()</a>, <a class="el" href="classChildInteractionManager.html#ad6deafcd7e6a367dffc6d14e272b3883">ChildInteractionManager.ProcessSelection()</a>, <a class="el" href="classInterviewManager.html#a436a7274df3dc84e1f273033fab83eff">InterviewManager.SelectQuestions()</a>, <a class="el" href="classSimulationManager.html#af15c745f8a7b0331a7711290feecc8c9">SimulationManager.SelectReinforcer()</a>, <a class="el" href="classModeManager.html#a00ec9f5dd59a80ae7b83fa06abe6560c">SetGuidedMode()</a>, <a class="el" href="classInterviewManager.html#a2180c3e2af78f433a206851e398f2fed">InterviewManager.ShowResponse()</a>, <a class="el" href="classModeManager.html#a4951c2ea0fe2c69a0f98ef3f53c078b1">Start()</a>, <a class="el" href="classStageDetect.html#af62cb3710a23b63d5f6a9f955f0c6492">StageDetect.Start()</a>, <a class="el" href="classToySelectionManager.html#aa53f19e8a6530390570ffdffa6e5a990">ToySelectionManager.Start()</a>, <a class="el" href="classSimulationManager.html#a300caa57fc790db5a1d9510c2ab415a3">SimulationManager.StartObservationTutorial()</a>, <a class="el" href="classSimulationManager.html#a4cb83dace4e59958e3fabe99d1e8f98f">SimulationManager.startSimulation()</a>, <a class="el" href="classStageManager.html#a911e4ba984ad1e33c93cf1a81d747d74">StageManager.StartStage()</a>, <a class="el" href="classSimulationManager.html#a6c75de507b04005d131ac37f0a1685a5">SimulationManager.Update()</a>, and <a class="el" href="classToySelectionManager.html#a178d3ddcc8a2dc79d028641da2aded85">ToySelectionManager.Yes()</a>.</p>
 
 </div>
 </div>
-<a id="ace7f937aaa337f75d210a1406630cbc3" name="ace7f937aaa337f75d210a1406630cbc3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace7f937aaa337f75d210a1406630cbc3">&#9670;&#160;</a></span>isModeSet</h2>
+<a id="aa9281bbe267f5d6844a4b0d3fb5fa162" name="aa9281bbe267f5d6844a4b0d3fb5fa162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9281bbe267f5d6844a4b0d3fb5fa162">&#9670;&#160;</a></span>isModeSet</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool ModeManager::isModeSet = false</td>
+          <td class="memname">bool ModeManager.isModeSet = false</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a57534fa91d30fbd60f28a3e1446f399b">Continue()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a5fee3e87cfb0052b6d9bcee743aaaee9">Continue()</a>.</p>
 
 </div>
 </div>
-<a id="ada66d151c0c64a715bb2e206688cfc5e" name="ada66d151c0c64a715bb2e206688cfc5e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada66d151c0c64a715bb2e206688cfc5e">&#9670;&#160;</a></span>guidedModeButton</h2>
+<a id="ae915423a22d9a7982cfc1fea5f01d9d6" name="ae915423a22d9a7982cfc1fea5f01d9d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae915423a22d9a7982cfc1fea5f01d9d6">&#9670;&#160;</a></span>guidedModeButton</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject ModeManager::guidedModeButton</td>
+          <td class="memname">GameObject ModeManager.guidedModeButton</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a77441063910665823db446b748ae7ea4">SetGuidedMode()</a>, and <a class="el" href="classModeManager.html#a4cccde546193cee30300e699979f338b">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a00ec9f5dd59a80ae7b83fa06abe6560c">SetGuidedMode()</a>, and <a class="el" href="classModeManager.html#a4951c2ea0fe2c69a0f98ef3f53c078b1">Start()</a>.</p>
 
 </div>
 </div>
-<a id="ad6130a996aaf08ff4e382b436e09414d" name="ad6130a996aaf08ff4e382b436e09414d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad6130a996aaf08ff4e382b436e09414d">&#9670;&#160;</a></span>exploreModeButton</h2>
+<a id="a031e762eb4bb4c586a7a16dd2e1ba81a" name="a031e762eb4bb4c586a7a16dd2e1ba81a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a031e762eb4bb4c586a7a16dd2e1ba81a">&#9670;&#160;</a></span>exploreModeButton</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject ModeManager::exploreModeButton</td>
+          <td class="memname">GameObject ModeManager.exploreModeButton</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a77441063910665823db446b748ae7ea4">SetGuidedMode()</a>, and <a class="el" href="classModeManager.html#a4cccde546193cee30300e699979f338b">Start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a00ec9f5dd59a80ae7b83fa06abe6560c">SetGuidedMode()</a>, and <a class="el" href="classModeManager.html#a4951c2ea0fe2c69a0f98ef3f53c078b1">Start()</a>.</p>
 
 </div>
 </div>
-<a id="ad7b2460720616c092075afc341ef55b4" name="ad7b2460720616c092075afc341ef55b4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad7b2460720616c092075afc341ef55b4">&#9670;&#160;</a></span>desktopOnlyObjects</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">GameObject [] ModeManager::desktopOnlyObjects</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a27c48085bd18ed427baf8bcace566ec0">ApplyControlMode()</a>.</p>
-
-</div>
-</div>
-<a id="abb3e79f29da2e0c09c1f3cbba35f9f26" name="abb3e79f29da2e0c09c1f3cbba35f9f26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abb3e79f29da2e0c09c1f3cbba35f9f26">&#9670;&#160;</a></span>vrOnlyObjects</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">GameObject [] ModeManager::vrOnlyObjects</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a27c48085bd18ed427baf8bcace566ec0">ApplyControlMode()</a>.</p>
-
-</div>
-</div>
-<a id="a64976c6848a6177835a9e5c1532f929c" name="a64976c6848a6177835a9e5c1532f929c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a64976c6848a6177835a9e5c1532f929c">&#9670;&#160;</a></span>modeSelectCanvas</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Canvas ModeManager::modeSelectCanvas</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a57534fa91d30fbd60f28a3e1446f399b">Continue()</a>, and <a class="el" href="classModeManager.html#a13cb1aef8ec9565f927389b073e31387">ShowModeSelect()</a>.</p>
-
-</div>
-</div>
-<a id="a4935f10418d596db58c2c24fdbc1b316" name="a4935f10418d596db58c2c24fdbc1b316"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4935f10418d596db58c2c24fdbc1b316">&#9670;&#160;</a></span>stageSelectCanvas</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Canvas ModeManager::stageSelectCanvas</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a57534fa91d30fbd60f28a3e1446f399b">Continue()</a>, and <a class="el" href="classModeManager.html#a8917faf1025cf3a458d02960998fadd0">ContinueFromVideo()</a>.</p>
-
-</div>
-</div>
-<a id="a30668f7e19077bc7e7d6597d8f935009" name="a30668f7e19077bc7e7d6597d8f935009"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a30668f7e19077bc7e7d6597d8f935009">&#9670;&#160;</a></span>inputSelectCanvas</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Canvas ModeManager::inputSelectCanvas</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a9481feb8a462f76072e72c52e115299d">setDesktopMode()</a>.</p>
-
-</div>
-</div>
-<a id="a816a4af16beb2be9a88eebb0f5c99d0e" name="a816a4af16beb2be9a88eebb0f5c99d0e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a816a4af16beb2be9a88eebb0f5c99d0e">&#9670;&#160;</a></span>welcomeTutorial</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">GameObject ModeManager::welcomeTutorial</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a8b260ad3942d506f8f6dca41e48f555e">ContinueToVideo()</a>.</p>
-
-</div>
-</div>
-<a id="aa23dd6a90e08990084c97718fcb0c208" name="aa23dd6a90e08990084c97718fcb0c208"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa23dd6a90e08990084c97718fcb0c208">&#9670;&#160;</a></span>instance</h2>
+<a id="ac72742b23473e7e2c6f68a86b15ef500" name="ac72742b23473e7e2c6f68a86b15ef500"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac72742b23473e7e2c6f68a86b15ef500">&#9670;&#160;</a></span>desktopOnlyObjects</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -591,7 +527,119 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classModeManager.html">ModeManager</a> ModeManager::instance</td>
+          <td class="memname">GameObject [] ModeManager.desktopOnlyObjects</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a3f07bbabf4b9d283c50a08903dd5dc02">ApplyControlMode()</a>.</p>
+
+</div>
+</div>
+<a id="a8904c8e0a1364d7264e2764a1fc259a3" name="a8904c8e0a1364d7264e2764a1fc259a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8904c8e0a1364d7264e2764a1fc259a3">&#9670;&#160;</a></span>vrOnlyObjects</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GameObject [] ModeManager.vrOnlyObjects</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a3f07bbabf4b9d283c50a08903dd5dc02">ApplyControlMode()</a>.</p>
+
+</div>
+</div>
+<a id="a5822a0213b55b2cb25a1aa300c5ab2bf" name="a5822a0213b55b2cb25a1aa300c5ab2bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5822a0213b55b2cb25a1aa300c5ab2bf">&#9670;&#160;</a></span>modeSelectCanvas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Canvas ModeManager.modeSelectCanvas</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a5fee3e87cfb0052b6d9bcee743aaaee9">Continue()</a>, and <a class="el" href="classModeManager.html#a5101cad3352d8760d9c6756df8d52b0e">ShowModeSelect()</a>.</p>
+
+</div>
+</div>
+<a id="abfaeaa117bcf8c734be2d24a2644c216" name="abfaeaa117bcf8c734be2d24a2644c216"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfaeaa117bcf8c734be2d24a2644c216">&#9670;&#160;</a></span>stageSelectCanvas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Canvas ModeManager.stageSelectCanvas</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a5fee3e87cfb0052b6d9bcee743aaaee9">Continue()</a>, and <a class="el" href="classModeManager.html#aff37364d50823ff514191683394ff807">ContinueFromVideo()</a>.</p>
+
+</div>
+</div>
+<a id="a0ff578e335bb629286f7dfca78a86cea" name="a0ff578e335bb629286f7dfca78a86cea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ff578e335bb629286f7dfca78a86cea">&#9670;&#160;</a></span>inputSelectCanvas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Canvas ModeManager.inputSelectCanvas</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#aa99913ef760048d99520c526734c9e39">setDesktopMode()</a>.</p>
+
+</div>
+</div>
+<a id="aa5802fd3829ccce8ede401735ba3c6c9" name="aa5802fd3829ccce8ede401735ba3c6c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5802fd3829ccce8ede401735ba3c6c9">&#9670;&#160;</a></span>welcomeTutorial</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GameObject ModeManager.welcomeTutorial</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a0d138321b64690dcd60004b12e388ede">ContinueToVideo()</a>.</p>
+
+</div>
+</div>
+<a id="a2b658b7b367bfb1e1b784edba3692512" name="a2b658b7b367bfb1e1b784edba3692512"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b658b7b367bfb1e1b784edba3692512">&#9670;&#160;</a></span>instance</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classModeManager.html">ModeManager</a> ModeManager.instance</td>
         </tr>
       </table>
   </td>
@@ -601,23 +649,23 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#aab814f8aad950260a25571ebdb58574d">Awake()</a>, <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">CalculatorManager::Calculate()</a>, <a class="el" href="classSimulationManager.html#ad1ff7b1858ce3fa2367bd1bbbb301b25">SimulationManager::ConfirmReinforcer()</a>, <a class="el" href="classSimulationManager.html#a83ea6d2a012d7dc2ab5e657e8f26520f">SimulationManager::ConfirmStop()</a>, <a class="el" href="classSimulationManager.html#a47436ff6299ad9133f87fa7f8fb42a66">SimulationManager::ContinueToSelection()</a>, <a class="el" href="classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3">CalculatorManager::EnableCalculator()</a>, <a class="el" href="classSimulationManager.html#aed26858933c1c6d25a955fa858ab6bf4">SimulationManager::EndSimulation()</a>, <a class="el" href="classToySocket.html#ac3926a2fd3e15bed68b252d8cd870425">ToySocket::placeToy()</a>, <a class="el" href="classStageManager.html#ad7ad909347d087adb85c0f78c1373bb8">StageManager::Start()</a>, <a class="el" href="classSimulationManager.html#ae43321c3a7aff7776eca88b79b4c2219">SimulationManager::StartObservationTutorial()</a>, <a class="el" href="classSimulationManager.html#aa09dbdbe0ffbe771ac4a1d2969a8450e">SimulationManager::startSimulation()</a>, and <a class="el" href="classSimulationManager.html#aeb43acb2374c98b022c77afeef66d01d">SimulationManager::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#a7a359bd0937a2c17ddad2d165070eec7">Awake()</a>, <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">CalculatorManager.Calculate()</a>, <a class="el" href="classSimulationManager.html#a578893bf017b67aa2d6df1aec40e6abf">SimulationManager.ConfirmReinforcer()</a>, <a class="el" href="classSimulationManager.html#ab60cc1ffc510793344cb816ab11e51de">SimulationManager.ConfirmStop()</a>, <a class="el" href="classSimulationManager.html#abb34afc7ed4a9d77c9e481b14aa8d423">SimulationManager.ContinueToSelection()</a>, <a class="el" href="classCalculatorManager.html#a60dd1b3096b58a115dbcc90ecf6b18c5">CalculatorManager.EnableCalculator()</a>, <a class="el" href="classSimulationManager.html#a0491e157a80d5703cc4e8912119a31a2">SimulationManager.EndSimulation()</a>, <a class="el" href="classToySocket.html#aa4e210b1571a685929b5389425326b52">ToySocket.placeToy()</a>, <a class="el" href="classStageManager.html#ac5b1a1bb9910775d93dd65bb4119cb36">StageManager.Start()</a>, <a class="el" href="classSimulationManager.html#a300caa57fc790db5a1d9510c2ab415a3">SimulationManager.StartObservationTutorial()</a>, <a class="el" href="classSimulationManager.html#a4cb83dace4e59958e3fabe99d1e8f98f">SimulationManager.startSimulation()</a>, and <a class="el" href="classSimulationManager.html#a6c75de507b04005d131ac37f0a1685a5">SimulationManager.Update()</a>.</p>
 
 </div>
 </div>
-<a id="a255a999c5f9ee0ae3ac4bdb126bacf2e" name="a255a999c5f9ee0ae3ac4bdb126bacf2e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a255a999c5f9ee0ae3ac4bdb126bacf2e">&#9670;&#160;</a></span>controllerTutorial</h2>
+<a id="a81742e7ecce60a1693e57db1202542ad" name="a81742e7ecce60a1693e57db1202542ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81742e7ecce60a1693e57db1202542ad">&#9670;&#160;</a></span>controllerTutorial</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classControllerTutorial.html">ControllerTutorial</a> ModeManager::controllerTutorial</td>
+          <td class="memname"><a class="el" href="classControllerTutorial.html">ControllerTutorial</a> ModeManager.controllerTutorial</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a9481feb8a462f76072e72c52e115299d">setDesktopMode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#aa99913ef760048d99520c526734c9e39">setDesktopMode()</a>.</p>
 
 </div>
 </div>

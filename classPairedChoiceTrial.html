@@ -92,10 +92,10 @@ $(document).ready(function(){initNavTree('classPairedChoiceTrial.html',''); init
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#properties">Properties</a> &#124;
 <a href="#pri-methods">Private Member Functions</a> &#124;
-<a href="#pri-attribs">Private Attributes</a> &#124;
+<a href="#pri-static-methods">Static Private Member Functions</a> &#124;
 <a href="classPairedChoiceTrial-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">PairedChoiceTrial Class Reference</div></div>
 </div><!--header-->
@@ -111,68 +111,66 @@ Inheritance diagram for PairedChoiceTrial:</div>
 <div class="dynheader">
 Collaboration diagram for PairedChoiceTrial:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial__coll__graph.svg" width="2076" height="1220"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial__coll__graph.svg" width="1970" height="844"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ae171b1e303b6f5e2be9416c2a92ceb33" id="r_ae171b1e303b6f5e2be9416c2a92ceb33"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#ae171b1e303b6f5e2be9416c2a92ceb33">StartTrial</a> (int trialNumber, int pairA, int pairB)</td></tr>
-<tr class="memdesc:ae171b1e303b6f5e2be9416c2a92ceb33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a trial for the given pair.  <br /></td></tr>
-<tr class="separator:ae171b1e303b6f5e2be9416c2a92ceb33"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abdc7ddc88bf0d3ea69438da757883bc1" id="r_abdc7ddc88bf0d3ea69438da757883bc1"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial</a> (int trialNumber, int pairA, int pairB)</td></tr>
-<tr class="memdesc:abdc7ddc88bf0d3ea69438da757883bc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the play window while updating the clipboard timer, waits for the child to finish, then stores a <a class="el" href="classPairedChoiceRecord.html" title="What was offered, what the child chose and what the user recorded for one trial.">PairedChoiceRecord</a>.  <br /></td></tr>
-<tr class="separator:abdc7ddc88bf0d3ea69438da757883bc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aca51e067b778802606e7bee99217603a" id="r_aca51e067b778802606e7bee99217603a"><td class="memItemLeft" align="right" valign="top">TMPro TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#aca51e067b778802606e7bee99217603a">FindTimerText</a> ()</td></tr>
-<tr class="memdesc:aca51e067b778802606e7bee99217603a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the clipboard timer text owned by <a class="el" href="classSimulationManager.html" title="Runs the free operant session and its results screens.">SimulationManager</a>.  <br /></td></tr>
-<tr class="separator:aca51e067b778802606e7bee99217603a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8" id="r_ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8">PrintRecords</a> ()</td></tr>
-<tr class="memdesc:ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes every stored trial record to the debug log.  <br /></td></tr>
-<tr class="separator:ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
-Static Public Member Functions</h2></td></tr>
-<tr class="memitem:af8ce0465782e0eae6465e7987ed69b75" id="r_af8ce0465782e0eae6465e7987ed69b75"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#af8ce0465782e0eae6465e7987ed69b75">SetTimer</a> (TMPro.TMP_Text timer, float elapsed)</td></tr>
-<tr class="memdesc:af8ce0465782e0eae6465e7987ed69b75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes elapsed time to the timer as mm:ss.  <br /></td></tr>
-<tr class="separator:af8ce0465782e0eae6465e7987ed69b75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af38b3663f137627fb3faabd91f822b55" id="r_af38b3663f137627fb3faabd91f822b55"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55">StartTrial</a> (int trialNumber, int pairA, int pairB)</td></tr>
+<tr class="memdesc:af38b3663f137627fb3faabd91f822b55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a trial for the given pair.  <br /></td></tr>
+<tr class="separator:af38b3663f137627fb3faabd91f822b55"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a604cc60041a63c600bef739613603eea" id="r_a604cc60041a63c600bef739613603eea"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a604cc60041a63c600bef739613603eea">PrintRecords</a> ()</td></tr>
+<tr class="memdesc:a604cc60041a63c600bef739613603eea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes every stored trial record to the debug log.  <br /></td></tr>
+<tr class="separator:a604cc60041a63c600bef739613603eea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a01a366ec9573e676ee40bcff0f617fde" id="r_a01a366ec9573e676ee40bcff0f617fde"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a01a366ec9573e676ee40bcff0f617fde">manager</a></td></tr>
-<tr class="separator:a01a366ec9573e676ee40bcff0f617fde"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5102da311f45d9e4b2a70deed6d1482c" id="r_a5102da311f45d9e4b2a70deed6d1482c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classObservationManager.html">ObservationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a5102da311f45d9e4b2a70deed6d1482c">observer</a></td></tr>
-<tr class="separator:a5102da311f45d9e4b2a70deed6d1482c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4769a5454f9de69587a0ddac785e4f3b" id="r_a4769a5454f9de69587a0ddac785e4f3b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceChild.html">PairedChoiceChild</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a4769a5454f9de69587a0ddac785e4f3b">child</a></td></tr>
-<tr class="separator:a4769a5454f9de69587a0ddac785e4f3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae1dbe1aa564ebcc4e5b042ecd5af82db" id="r_ae1dbe1aa564ebcc4e5b042ecd5af82db"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#ae1dbe1aa564ebcc4e5b042ecd5af82db">playtime</a> = 10f</td></tr>
-<tr class="separator:ae1dbe1aa564ebcc4e5b042ecd5af82db"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae6814e0b54abf2eb4f024739556b4767" id="r_ae6814e0b54abf2eb4f024739556b4767"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#ae6814e0b54abf2eb4f024739556b4767">maxOverrun</a> = 15f</td></tr>
-<tr class="separator:ae6814e0b54abf2eb4f024739556b4767"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae7d86bcc5ade95ea4fb1abd4415318c9" id="r_ae7d86bcc5ade95ea4fb1abd4415318c9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classResultsList.html">ResultsList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#ae7d86bcc5ade95ea4fb1abd4415318c9">resultsList</a></td></tr>
-<tr class="separator:ae7d86bcc5ade95ea4fb1abd4415318c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3094eb3e4e0d1ff652015ffd05f9a795" id="r_a3094eb3e4e0d1ff652015ffd05f9a795"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCalculatorManager.html">CalculatorManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a3094eb3e4e0d1ff652015ffd05f9a795">calculator</a></td></tr>
-<tr class="separator:a3094eb3e4e0d1ff652015ffd05f9a795"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a01ed95a98ef42884959ca2c0d8361dfd" id="r_a01ed95a98ef42884959ca2c0d8361dfd"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a01ed95a98ef42884959ca2c0d8361dfd">records</a> = new List&lt;<a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a>&gt;()</td></tr>
-<tr class="separator:a01ed95a98ef42884959ca2c0d8361dfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac110b4f0b98a04408ad1138ff7bbec30" id="r_ac110b4f0b98a04408ad1138ff7bbec30"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#ac110b4f0b98a04408ad1138ff7bbec30">IsRunning</a> { get</td></tr>
-<tr class="memdesc:ac110b4f0b98a04408ad1138ff7bbec30"><td class="mdescLeft">&#160;</td><td class="mdescRight">True while a trial is in progress.  <br /></td></tr>
-<tr class="separator:ac110b4f0b98a04408ad1138ff7bbec30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc1c5bb2bf6a9827898f4b000ad1d311" id="r_acc1c5bb2bf6a9827898f4b000ad1d311"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#acc1c5bb2bf6a9827898f4b000ad1d311">manager</a></td></tr>
+<tr class="separator:acc1c5bb2bf6a9827898f4b000ad1d311"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78723a8eaf1184fc7cbc078087bde89c" id="r_a78723a8eaf1184fc7cbc078087bde89c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classObservationManager.html">ObservationManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a78723a8eaf1184fc7cbc078087bde89c">observer</a></td></tr>
+<tr class="separator:a78723a8eaf1184fc7cbc078087bde89c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8fa43f1788c2b79eb93d5e55ef6d5baa" id="r_a8fa43f1788c2b79eb93d5e55ef6d5baa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPairedChoiceChild.html">PairedChoiceChild</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a8fa43f1788c2b79eb93d5e55ef6d5baa">child</a></td></tr>
+<tr class="separator:a8fa43f1788c2b79eb93d5e55ef6d5baa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46637d36c45c9438743995eef353233d" id="r_a46637d36c45c9438743995eef353233d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a46637d36c45c9438743995eef353233d">playtime</a> = 10f</td></tr>
+<tr class="separator:a46637d36c45c9438743995eef353233d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a793a828855ad95a33d049971b0a93a03" id="r_a793a828855ad95a33d049971b0a93a03"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a793a828855ad95a33d049971b0a93a03">maxOverrun</a> = 15f</td></tr>
+<tr class="separator:a793a828855ad95a33d049971b0a93a03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1b9170822d77c2ede633bb97efb6fc5" id="r_ac1b9170822d77c2ede633bb97efb6fc5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classResultsList.html">ResultsList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#ac1b9170822d77c2ede633bb97efb6fc5">resultsList</a></td></tr>
+<tr class="separator:ac1b9170822d77c2ede633bb97efb6fc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a5f4d9dbb890e89bc558fc268a3e693" id="r_a0a5f4d9dbb890e89bc558fc268a3e693"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCalculatorManager.html">CalculatorManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a0a5f4d9dbb890e89bc558fc268a3e693">calculator</a></td></tr>
+<tr class="separator:a0a5f4d9dbb890e89bc558fc268a3e693"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a9b251916e90e0fcf135f4f3e6a6e5f" id="r_a7a9b251916e90e0fcf135f4f3e6a6e5f"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a7a9b251916e90e0fcf135f4f3e6a6e5f">records</a> = new List&lt;<a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a>&gt;()</td></tr>
+<tr class="separator:a7a9b251916e90e0fcf135f4f3e6a6e5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="properties" name="properties"></a>
+Properties</h2></td></tr>
+<tr class="memitem:afac4ae80b79efe94ad8af8f88e375418" id="r_afac4ae80b79efe94ad8af8f88e375418"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#afac4ae80b79efe94ad8af8f88e375418">IsRunning</a><code> [get, private set]</code></td></tr>
+<tr class="memdesc:afac4ae80b79efe94ad8af8f88e375418"><td class="mdescLeft">&#160;</td><td class="mdescRight">True while a trial is in progress.  <br /></td></tr>
+<tr class="separator:afac4ae80b79efe94ad8af8f88e375418"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
-<tr class="memitem:a8f521101450944856d83652e0f4b2cdb" id="r_a8f521101450944856d83652e0f4b2cdb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a8f521101450944856d83652e0f4b2cdb">Update</a> ()</td></tr>
-<tr class="memdesc:a8f521101450944856d83652e0f4b2cdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Debug key: P prints the records collected so far.  <br /></td></tr>
-<tr class="separator:a8f521101450944856d83652e0f4b2cdb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc66fc22939f44d5578e174fac2ee659" id="r_adc66fc22939f44d5578e174fac2ee659"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#adc66fc22939f44d5578e174fac2ee659">Update</a> ()</td></tr>
+<tr class="memdesc:adc66fc22939f44d5578e174fac2ee659"><td class="mdescLeft">&#160;</td><td class="mdescRight">Debug key: P prints the records collected so far.  <br /></td></tr>
+<tr class="separator:adc66fc22939f44d5578e174fac2ee659"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae587aa88fb73115e69461bc912dac57" id="r_aae587aa88fb73115e69461bc912dac57"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial</a> (int trialNumber, int pairA, int pairB)</td></tr>
+<tr class="memdesc:aae587aa88fb73115e69461bc912dac57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the play window while updating the clipboard timer, waits for the child to finish, then stores a <a class="el" href="classPairedChoiceRecord.html" title="What was offered, what the child chose and what the user recorded for one trial.">PairedChoiceRecord</a>.  <br /></td></tr>
+<tr class="separator:aae587aa88fb73115e69461bc912dac57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9363a204700e35445a0c89952fd03e17" id="r_a9363a204700e35445a0c89952fd03e17"><td class="memItemLeft" align="right" valign="top">TMPro.TMP_Text&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a9363a204700e35445a0c89952fd03e17">FindTimerText</a> ()</td></tr>
+<tr class="memdesc:a9363a204700e35445a0c89952fd03e17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the clipboard timer text owned by <a class="el" href="classSimulationManager.html" title="Runs the free operant session and its results screens.">SimulationManager</a>.  <br /></td></tr>
+<tr class="separator:a9363a204700e35445a0c89952fd03e17"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
-Private Attributes</h2></td></tr>
-<tr class="memitem:a825008ffebf37adf54001cd6c455dd24" id="r_a825008ffebf37adf54001cd6c455dd24"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a825008ffebf37adf54001cd6c455dd24">set</a></td></tr>
-<tr class="separator:a825008ffebf37adf54001cd6c455dd24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Static Private Member Functions</h2></td></tr>
+<tr class="memitem:a6dab79b1e1df7cec6aa4301c04cd239e" id="r_a6dab79b1e1df7cec6aa4301c04cd239e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPairedChoiceTrial.html#a6dab79b1e1df7cec6aa4301c04cd239e">SetTimer</a> (TMPro.TMP_Text timer, float elapsed)</td></tr>
+<tr class="memdesc:a6dab79b1e1df7cec6aa4301c04cd239e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes elapsed time to the timer as mm:ss.  <br /></td></tr>
+<tr class="separator:a6dab79b1e1df7cec6aa4301c04cd239e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Times each trial, collects the child's choice and the user's answer, and shows the results after all 15 trials. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a8f521101450944856d83652e0f4b2cdb" name="a8f521101450944856d83652e0f4b2cdb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8f521101450944856d83652e0f4b2cdb">&#9670;&#160;</a></span>Update()</h2>
+<a id="adc66fc22939f44d5578e174fac2ee659" name="adc66fc22939f44d5578e174fac2ee659"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc66fc22939f44d5578e174fac2ee659">&#9670;&#160;</a></span>Update()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -181,7 +179,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void PairedChoiceTrial::Update </td>
+          <td class="memname">void PairedChoiceTrial.Update </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -196,23 +194,23 @@ Private Attributes</h2></td></tr>
 
 <p>Debug key: P prints the records collected so far. </p>
 
-<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8">PrintRecords()</a>.</p>
+<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a604cc60041a63c600bef739613603eea">PrintRecords()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_a8f521101450944856d83652e0f4b2cdb_cgraph.svg" width="342" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_adc66fc22939f44d5578e174fac2ee659_cgraph.svg" width="716" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ae171b1e303b6f5e2be9416c2a92ceb33" name="ae171b1e303b6f5e2be9416c2a92ceb33"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae171b1e303b6f5e2be9416c2a92ceb33">&#9670;&#160;</a></span>StartTrial()</h2>
+<a id="af38b3663f137627fb3faabd91f822b55" name="af38b3663f137627fb3faabd91f822b55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af38b3663f137627fb3faabd91f822b55">&#9670;&#160;</a></span>StartTrial()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void PairedChoiceTrial::StartTrial </td>
+          <td class="memname">void PairedChoiceTrial.StartTrial </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>trialNumber</em>, </td>
@@ -247,23 +245,33 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a4769a5454f9de69587a0ddac785e4f3b">child</a>, and <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a8fa43f1788c2b79eb93d5e55ef6d5baa">child</a>, <a class="el" href="classPairedChoiceChild.html#a65ed3847cdf6134b55ebc4cc5abc8fc7">PairedChoiceChild.ClearChoice()</a>, and <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a65f0aa49a67336dee78e822657da9e8a">PairedChoiceManager.OrbChanged()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_ae171b1e303b6f5e2be9416c2a92ceb33_cgraph.svg" width="782" height="528"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_af38b3663f137627fb3faabd91f822b55_cgraph.svg" width="1224" height="524"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_af38b3663f137627fb3faabd91f822b55_icgraph.svg" width="946" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="abdc7ddc88bf0d3ea69438da757883bc1" name="abdc7ddc88bf0d3ea69438da757883bc1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abdc7ddc88bf0d3ea69438da757883bc1">&#9670;&#160;</a></span>RunTrial()</h2>
+<a id="aae587aa88fb73115e69461bc912dac57" name="aae587aa88fb73115e69461bc912dac57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae587aa88fb73115e69461bc912dac57">&#9670;&#160;</a></span>RunTrial()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator PairedChoiceTrial::RunTrial </td>
+          <td class="memname">IEnumerator PairedChoiceTrial.RunTrial </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>trialNumber</em>, </td>
@@ -286,6 +294,11 @@ Here is the call graph for this function:</div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Runs the play window while updating the clipboard timer, waits for the child to finish, then stores a <a class="el" href="classPairedChoiceRecord.html" title="What was offered, what the child chose and what the user recorded for one trial.">PairedChoiceRecord</a>. </p>
@@ -300,53 +313,24 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a3094eb3e4e0d1ff652015ffd05f9a795">calculator</a>, <a class="el" href="classPairedChoiceTrial.html#a4769a5454f9de69587a0ddac785e4f3b">child</a>, <a class="el" href="classPairedChoiceChild.html#a3491e6a90f0a3558ebba46ac7ac781a5">PairedChoiceChild::chosenItem</a>, <a class="el" href="classPairedChoiceChild.html#a574f22fb660b876f0decb947caad4a52">PairedChoiceChild::chosenSeed</a>, <a class="el" href="classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83">CalculatorManager::EnablePairedCounting()</a>, <a class="el" href="classPairedChoiceTrial.html#aca51e067b778802606e7bee99217603a">FindTimerText()</a>, <a class="el" href="classPairedChoiceTrial.html#ac110b4f0b98a04408ad1138ff7bbec30">IsRunning</a>, <a class="el" href="classObservationManager.html#ab7a99791d3ee73d7f61c699570421496">ObservationManager::LogTrialResult()</a>, <a class="el" href="classPairedChoiceTrial.html#a01a366ec9573e676ee40bcff0f617fde">manager</a>, <a class="el" href="classPairedChoiceTrial.html#ae6814e0b54abf2eb4f024739556b4767">maxOverrun</a>, <a class="el" href="classObservationManager.html#af486416c241bf9373784a52a7666155a">ObservationManager::observationIndex</a>, <a class="el" href="classPairedChoiceTrial.html#a5102da311f45d9e4b2a70deed6d1482c">observer</a>, <a class="el" href="classPairedChoiceTrial.html#ae1dbe1aa564ebcc4e5b042ecd5af82db">playtime</a>, <a class="el" href="classPairedChoiceTrial.html#ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8">PrintRecords()</a>, <a class="el" href="classPairedChoiceChild.html#acaca4070a207a885deeea36944e7a049">PairedChoiceChild::probA</a>, <a class="el" href="classPairedChoiceChild.html#a1b72eef994e5bc91c64507817d605af5">PairedChoiceChild::probB</a>, <a class="el" href="classPairedChoiceTrial.html#a01ed95a98ef42884959ca2c0d8361dfd">records</a>, <a class="el" href="classPairedChoiceTrial.html#ae7d86bcc5ade95ea4fb1abd4415318c9">resultsList</a>, <a class="el" href="classPairedChoiceTrial.html#af8ce0465782e0eae6465e7987ed69b75">SetTimer()</a>, <a class="el" href="classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e">ObservationManager::SetupTrial()</a>, <a class="el" href="classResultsList.html#a0c3d815a3dc7fa82ac77ead3f4cd1770">ResultsList::ShowAll()</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a0a5f4d9dbb890e89bc558fc268a3e693">calculator</a>, <a class="el" href="classPairedChoiceTrial.html#a8fa43f1788c2b79eb93d5e55ef6d5baa">child</a>, <a class="el" href="classPairedChoiceChild.html#ac8717b5e884bdb68a2647e0ba6d93d73">PairedChoiceChild.chosenItem</a>, <a class="el" href="classPairedChoiceChild.html#abcde05701e569b2629b6a48e9e9ee53a">PairedChoiceChild.chosenSeed</a>, <a class="el" href="classCalculatorManager.html#a5cc305284adda9115d2305c210545805">CalculatorManager.EnablePairedCounting()</a>, <a class="el" href="classPairedChoiceTrial.html#a9363a204700e35445a0c89952fd03e17">FindTimerText()</a>, <a class="el" href="classPairedChoiceChild.html#a029b194a783faf64d65851ddb57394e1">PairedChoiceChild.IsBusy</a>, <a class="el" href="classPairedChoiceTrial.html#afac4ae80b79efe94ad8af8f88e375418">IsRunning</a>, <a class="el" href="classObservationManager.html#a5244001335b1d437be9d548aecda412f">ObservationManager.LogTrialResult()</a>, <a class="el" href="classPairedChoiceTrial.html#acc1c5bb2bf6a9827898f4b000ad1d311">manager</a>, <a class="el" href="classPairedChoiceTrial.html#a793a828855ad95a33d049971b0a93a03">maxOverrun</a>, <a class="el" href="classPairedChoiceTrial.html#a78723a8eaf1184fc7cbc078087bde89c">observer</a>, <a class="el" href="classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54">PairedChoiceManager.OnTrialFinished()</a>, <a class="el" href="classPairedChoiceTrial.html#a46637d36c45c9438743995eef353233d">playtime</a>, <a class="el" href="classPairedChoiceTrial.html#a604cc60041a63c600bef739613603eea">PrintRecords()</a>, <a class="el" href="classPairedChoiceChild.html#a8ff1aea6f804ddd939471157ffa146d4">PairedChoiceChild.probA</a>, <a class="el" href="classPairedChoiceChild.html#a33d64484fff49aa4e255e96b77019316">PairedChoiceChild.probB</a>, <a class="el" href="classPairedChoiceTrial.html#a7a9b251916e90e0fcf135f4f3e6a6e5f">records</a>, <a class="el" href="classPairedChoiceTrial.html#ac1b9170822d77c2ede633bb97efb6fc5">resultsList</a>, <a class="el" href="classPairedChoiceTrial.html#a6dab79b1e1df7cec6aa4301c04cd239e">SetTimer()</a>, <a class="el" href="classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598">ObservationManager.SetupTrial()</a>, <a class="el" href="classResultsList.html#a554a9e0cf5ce25314aaee036f8eb3560">ResultsList.ShowAll()</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#ae171b1e303b6f5e2be9416c2a92ceb33">StartTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55">StartTrial()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_abdc7ddc88bf0d3ea69438da757883bc1_cgraph.svg" width="803" height="528"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_aae587aa88fb73115e69461bc912dac57_cgraph.svg" width="1287" height="634"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_abdc7ddc88bf0d3ea69438da757883bc1_icgraph.svg" width="342" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_aae587aa88fb73115e69461bc912dac57_icgraph.svg" width="976" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="aca51e067b778802606e7bee99217603a" name="aca51e067b778802606e7bee99217603a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aca51e067b778802606e7bee99217603a">&#9670;&#160;</a></span>FindTimerText()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">TMPro TMP_Text PairedChoiceTrial::FindTimerText </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Finds the clipboard timer text owned by <a class="el" href="classSimulationManager.html" title="Runs the free operant session and its results screens.">SimulationManager</a>. </p>
-<dl class="section return"><dt>Returns</dt><dd>The timer text, or null if not found.</dd></dl>
-
-<p class="reference">References <a class="el" href="classSimulationManager.html#a592399435859167363ac39a02e9d7881">SimulationManager::TimerText</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_aca51e067b778802606e7bee99217603a_icgraph.svg" width="531" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
-<a id="af8ce0465782e0eae6465e7987ed69b75" name="af8ce0465782e0eae6465e7987ed69b75"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af8ce0465782e0eae6465e7987ed69b75">&#9670;&#160;</a></span>SetTimer()</h2>
+<a id="a9363a204700e35445a0c89952fd03e17" name="a9363a204700e35445a0c89952fd03e17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9363a204700e35445a0c89952fd03e17">&#9670;&#160;</a></span>FindTimerText()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -355,9 +339,44 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void PairedChoiceTrial::SetTimer </td>
+          <td class="memname">TMPro.TMP_Text PairedChoiceTrial.FindTimerText </td>
           <td>(</td>
-          <td class="paramtype">TMPro.TMP_Text&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds the clipboard timer text owned by <a class="el" href="classSimulationManager.html" title="Runs the free operant session and its results screens.">SimulationManager</a>. </p>
+<dl class="section return"><dt>Returns</dt><dd>The timer text, or null if not found.</dd></dl>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_a9363a204700e35445a0c89952fd03e17_icgraph.svg" width="1015" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6dab79b1e1df7cec6aa4301c04cd239e" name="a6dab79b1e1df7cec6aa4301c04cd239e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dab79b1e1df7cec6aa4301c04cd239e">&#9670;&#160;</a></span>SetTimer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void PairedChoiceTrial.SetTimer </td>
+          <td>(</td>
+          <td class="paramtype">TMPro::TMP_Text&#160;</td>
           <td class="paramname"><em>timer</em>, </td>
         </tr>
         <tr>
@@ -374,7 +393,7 @@ Here is the caller graph for this function:</div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -388,23 +407,23 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_af8ce0465782e0eae6465e7987ed69b75_icgraph.svg" width="531" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_a6dab79b1e1df7cec6aa4301c04cd239e_icgraph.svg" width="982" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8" name="ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8">&#9670;&#160;</a></span>PrintRecords()</h2>
+<a id="a604cc60041a63c600bef739613603eea" name="a604cc60041a63c600bef739613603eea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a604cc60041a63c600bef739613603eea">&#9670;&#160;</a></span>PrintRecords()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void PairedChoiceTrial::PrintRecords </td>
+          <td class="memname">void PairedChoiceTrial.PrintRecords </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -414,166 +433,154 @@ Here is the caller graph for this function:</div>
 
 <p>Writes every stored trial record to the debug log. </p>
 
-<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a01ed95a98ef42884959ca2c0d8361dfd">records</a>.</p>
+<p class="reference">References <a class="el" href="classPairedChoiceTrial.html#a7a9b251916e90e0fcf135f4f3e6a6e5f">records</a>, and <a class="el" href="classPairedChoiceRecord.html#a6d9a8c147abe04b37d0a6c1c4e3b495f">PairedChoiceRecord.ToString()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>, and <a class="el" href="classPairedChoiceTrial.html#a8f521101450944856d83652e0f4b2cdb">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>, and <a class="el" href="classPairedChoiceTrial.html#adc66fc22939f44d5578e174fac2ee659">Update()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_a604cc60041a63c600bef739613603eea_cgraph.svg" width="484" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8_icgraph.svg" width="531" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classPairedChoiceTrial_a604cc60041a63c600bef739613603eea_icgraph.svg" width="1004" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a01a366ec9573e676ee40bcff0f617fde" name="a01a366ec9573e676ee40bcff0f617fde"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a01a366ec9573e676ee40bcff0f617fde">&#9670;&#160;</a></span>manager</h2>
+<a id="acc1c5bb2bf6a9827898f4b000ad1d311" name="acc1c5bb2bf6a9827898f4b000ad1d311"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc1c5bb2bf6a9827898f4b000ad1d311">&#9670;&#160;</a></span>manager</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a> PairedChoiceTrial::manager</td>
+          <td class="memname"><a class="el" href="classPairedChoiceManager.html">PairedChoiceManager</a> PairedChoiceTrial.manager</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
 
 </div>
 </div>
-<a id="a5102da311f45d9e4b2a70deed6d1482c" name="a5102da311f45d9e4b2a70deed6d1482c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5102da311f45d9e4b2a70deed6d1482c">&#9670;&#160;</a></span>observer</h2>
+<a id="a78723a8eaf1184fc7cbc078087bde89c" name="a78723a8eaf1184fc7cbc078087bde89c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78723a8eaf1184fc7cbc078087bde89c">&#9670;&#160;</a></span>observer</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classObservationManager.html">ObservationManager</a> PairedChoiceTrial::observer</td>
+          <td class="memname"><a class="el" href="classObservationManager.html">ObservationManager</a> PairedChoiceTrial.observer</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
 
 </div>
 </div>
-<a id="a4769a5454f9de69587a0ddac785e4f3b" name="a4769a5454f9de69587a0ddac785e4f3b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4769a5454f9de69587a0ddac785e4f3b">&#9670;&#160;</a></span>child</h2>
+<a id="a8fa43f1788c2b79eb93d5e55ef6d5baa" name="a8fa43f1788c2b79eb93d5e55ef6d5baa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fa43f1788c2b79eb93d5e55ef6d5baa">&#9670;&#160;</a></span>child</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classPairedChoiceChild.html">PairedChoiceChild</a> PairedChoiceTrial::child</td>
+          <td class="memname"><a class="el" href="classPairedChoiceChild.html">PairedChoiceChild</a> PairedChoiceTrial.child</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608">PairedChoiceManager::ResetRoutine()</a>, <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>, and <a class="el" href="classPairedChoiceTrial.html#ae171b1e303b6f5e2be9416c2a92ceb33">StartTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2">PairedChoiceManager.ResetRoutine()</a>, <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>, and <a class="el" href="classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55">StartTrial()</a>.</p>
 
 </div>
 </div>
-<a id="ae1dbe1aa564ebcc4e5b042ecd5af82db" name="ae1dbe1aa564ebcc4e5b042ecd5af82db"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae1dbe1aa564ebcc4e5b042ecd5af82db">&#9670;&#160;</a></span>playtime</h2>
+<a id="a46637d36c45c9438743995eef353233d" name="a46637d36c45c9438743995eef353233d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46637d36c45c9438743995eef353233d">&#9670;&#160;</a></span>playtime</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float PairedChoiceTrial::playtime = 10f</td>
+          <td class="memname">float PairedChoiceTrial.playtime = 10f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
 
 </div>
 </div>
-<a id="ae6814e0b54abf2eb4f024739556b4767" name="ae6814e0b54abf2eb4f024739556b4767"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6814e0b54abf2eb4f024739556b4767">&#9670;&#160;</a></span>maxOverrun</h2>
+<a id="a793a828855ad95a33d049971b0a93a03" name="a793a828855ad95a33d049971b0a93a03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a793a828855ad95a33d049971b0a93a03">&#9670;&#160;</a></span>maxOverrun</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float PairedChoiceTrial::maxOverrun = 15f</td>
+          <td class="memname">float PairedChoiceTrial.maxOverrun = 15f</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
 
 </div>
 </div>
-<a id="ae7d86bcc5ade95ea4fb1abd4415318c9" name="ae7d86bcc5ade95ea4fb1abd4415318c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae7d86bcc5ade95ea4fb1abd4415318c9">&#9670;&#160;</a></span>resultsList</h2>
+<a id="ac1b9170822d77c2ede633bb97efb6fc5" name="ac1b9170822d77c2ede633bb97efb6fc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1b9170822d77c2ede633bb97efb6fc5">&#9670;&#160;</a></span>resultsList</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classResultsList.html">ResultsList</a> PairedChoiceTrial::resultsList</td>
+          <td class="memname"><a class="el" href="classResultsList.html">ResultsList</a> PairedChoiceTrial.resultsList</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
 
 </div>
 </div>
-<a id="a3094eb3e4e0d1ff652015ffd05f9a795" name="a3094eb3e4e0d1ff652015ffd05f9a795"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3094eb3e4e0d1ff652015ffd05f9a795">&#9670;&#160;</a></span>calculator</h2>
+<a id="a0a5f4d9dbb890e89bc558fc268a3e693" name="a0a5f4d9dbb890e89bc558fc268a3e693"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a5f4d9dbb890e89bc558fc268a3e693">&#9670;&#160;</a></span>calculator</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classCalculatorManager.html">CalculatorManager</a> PairedChoiceTrial::calculator</td>
+          <td class="memname"><a class="el" href="classCalculatorManager.html">CalculatorManager</a> PairedChoiceTrial.calculator</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>.</p>
 
 </div>
 </div>
-<a id="a01ed95a98ef42884959ca2c0d8361dfd" name="a01ed95a98ef42884959ca2c0d8361dfd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a01ed95a98ef42884959ca2c0d8361dfd">&#9670;&#160;</a></span>records</h2>
+<a id="a7a9b251916e90e0fcf135f4f3e6a6e5f" name="a7a9b251916e90e0fcf135f4f3e6a6e5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a9b251916e90e0fcf135f4f3e6a6e5f">&#9670;&#160;</a></span>records</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">List&lt;<a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a>&gt; PairedChoiceTrial::records = new List&lt;<a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a>&gt;()</td>
+          <td class="memname">List&lt;<a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a>&gt; PairedChoiceTrial.records = new List&lt;<a class="el" href="classPairedChoiceRecord.html">PairedChoiceRecord</a>&gt;()</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#afe79b62e29d003e997380dc6bbd23cd7">CalculatorManager::Calculate()</a>, <a class="el" href="classPairedChoiceTrial.html#ac2e9ea9ad7fc51eb1d5ea9fca4f7d9b8">PrintRecords()</a>, <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>, and <a class="el" href="classCalculatorManager.html#ae8ef66cd6ebee05f5900009539a940f1">CalculatorManager::SubmitPaired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0">CalculatorManager.Calculate()</a>, <a class="el" href="classPairedChoiceTrial.html#a604cc60041a63c600bef739613603eea">PrintRecords()</a>, <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>, and <a class="el" href="classCalculatorManager.html#ab4087124a204080f7500a25f0cdd17e5">CalculatorManager.SubmitPaired()</a>.</p>
 
 </div>
 </div>
-<a id="ac110b4f0b98a04408ad1138ff7bbec30" name="ac110b4f0b98a04408ad1138ff7bbec30"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac110b4f0b98a04408ad1138ff7bbec30">&#9670;&#160;</a></span>IsRunning</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool PairedChoiceTrial::IsRunning { get</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>True while a trial is in progress. </p>
-
-<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1">RunTrial()</a>.</p>
-
-</div>
-</div>
-<a id="a825008ffebf37adf54001cd6c455dd24" name="a825008ffebf37adf54001cd6c455dd24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a825008ffebf37adf54001cd6c455dd24">&#9670;&#160;</a></span>set</h2>
+<h2 class="groupheader">Property Documentation</h2>
+<a id="afac4ae80b79efe94ad8af8f88e375418" name="afac4ae80b79efe94ad8af8f88e375418"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afac4ae80b79efe94ad8af8f88e375418">&#9670;&#160;</a></span>IsRunning</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -582,15 +589,19 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">PairedChoiceTrial::set</td>
+          <td class="memname">bool PairedChoiceTrial.IsRunning</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel">get</span><span class="mlabel">private set</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>True while a trial is in progress. </p>
+
+<p class="reference">Referenced by <a class="el" href="classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57">RunTrial()</a>, and <a class="el" href="classPairedChoiceManager.html#a8e12aa5c616736fefac36e27e7184f92">PairedChoiceManager.StartNextPair()</a>.</p>
 
 </div>
 </div>

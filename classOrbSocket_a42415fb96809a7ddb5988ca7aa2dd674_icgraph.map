@@ -1,5 +1,0 @@
-<map id="OrbSocket::ReleaseToy" name="OrbSocket::ReleaseToy">
-<area shape="rect" id="Node000001" title="Turns the socket off and forces it to drop its toy, so the orb cannot grab the toy back from the chil..." alt="" coords="228,5,399,31"/>
-<area shape="rect" id="Node000002" href="$classPickUp.html#af7f3115b828b32c3c1607ff0d5e36ba6" title="About a third of the way through the animation, releases the toy from its orb and attaches it to the ..." alt="" coords="5,5,180,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,21,180,21,180,15,214,15"/>
-</map>

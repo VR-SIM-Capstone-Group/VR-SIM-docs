@@ -1,0 +1,5 @@
+<map id="TableSlots.OnToyEntered" name="TableSlots.OnToyEntered">
+<area shape="rect" id="Node000001" title="Records a toy in a slot and gives it that slot&#39;s item number." alt="" coords="188,5,371,31"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#a0df62a4d1745a4802009d93c4654ce60" title="Subscribes to every slot socket&#39;s select enter and exit events." alt="" coords="5,5,140,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,21,140,21,140,15,174,15"/>
+</map>

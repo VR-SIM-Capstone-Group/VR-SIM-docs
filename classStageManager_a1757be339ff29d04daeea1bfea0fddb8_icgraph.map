@@ -1,0 +1,5 @@
+<map id="StageManager.stageName" name="StageManager.stageName">
+<area shape="rect" id="Node000001" title="Gets a stage&#39;s display name." alt="" coords="240,5,435,31"/>
+<area shape="rect" id="Node000002" href="$classStageManager.html#a911e4ba984ad1e33c93cf1a81d747d74" title="Starts the selected stage, loading its scene and giving guided&#45;mode feedback when stages are taken ou..." alt="" coords="5,5,192,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,21,192,21,192,15,226,15"/>
+</map>

@@ -1,5 +1,0 @@
-<map id="ModeManager::ContinueToVideo" name="ModeManager::ContinueToVideo">
-<area shape="rect" id="Node000001" title="Shows the welcome tutorial video." alt="" coords="235,5,467,31"/>
-<area shape="rect" id="Node000002" href="$classModeManager.html#a57534fa91d30fbd60f28a3e1446f399b" title="Confirms the mode." alt="" coords="5,5,187,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,21,187,21,187,15,221,15"/>
-</map>

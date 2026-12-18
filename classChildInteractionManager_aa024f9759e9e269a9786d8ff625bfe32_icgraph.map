@@ -1,0 +1,5 @@
+<map id="ChildInteractionManager.SwitchToFeedback" name="ChildInteractionManager.SwitchToFeedback">
+<area shape="rect" id="Node000001" title=" " alt="" coords="239,5,424,45"/>
+<area shape="rect" id="Node000002" href="$classChildInteractionManager.html#ad6deafcd7e6a367dffc6d14e272b3883" title="Logs the chosen option and shows feedback: options 0 and 1 are appropriate, 2 and 3 are not." alt="" coords="5,5,191,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,28,191,28,191,23,225,23"/>
+</map>

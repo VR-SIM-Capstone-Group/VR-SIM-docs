@@ -1,0 +1,5 @@
+<map id="CalculatorManager.SubmitPaired" name="CalculatorManager.SubmitPaired">
+<area shape="rect" id="Node000001" title="Compares the user&#39;s six counts with how often the child actually chose each item, then shows COUNTS M..." alt="" coords="263,5,457,45"/>
+<area shape="rect" id="Node000002" href="$classCalculatorManager.html#a940de53dbd2652ab384bffe2f7b1d8d0" title="Calculate/Submit handler." alt="" coords="5,13,215,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="249,28,215,28,215,23,249,23"/>
+</map>

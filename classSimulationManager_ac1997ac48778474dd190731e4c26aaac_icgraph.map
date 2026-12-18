@@ -1,0 +1,16 @@
+<map id="SimulationManager.SetChildTrigger" name="SimulationManager.SetChildTrigger">
+<area shape="rect" id="Node000001" title="Sets a child animation trigger unless the child is told to stay at the table." alt="" coords="1116,32,1323,72"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#a607dc2044a468834f963b50fa47110c2" title="Hides the toy shelf, prepares the observer and starts the timer and child behaviour." alt="" coords="305,35,512,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1102,40,1068,37,814,22,703,23,560,32,513,38,512,32,560,27,703,17,814,17,1068,32,1102,35"/>
+<area shape="rect" id="Node000005" href="$classSimulationManager.html#aca059dd5abf977f998202406a50b70eb" title="Main session loop: each interval, decides whether the child keeps playing or moves to another toy." alt="" coords="560,42,815,67"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1103,55,815,57,815,51,1103,50"/>
+<area shape="rect" id="Node000006" href="$classSimulationManager.html#a6a69a42abc4bd22540c0ad8c36ff7733" title="Varies the timing of the child&#39;s move to a new toy so it does not line up exactly with the intervals." alt="" coords="863,89,1068,129"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="1117,78,1055,92,1054,87,1116,73"/>
+<area shape="rect" id="Node000003" href="$classSimulationManager.html#abcf4922e588446ee7cb52434a2a6a8ee" title="Starts the session after the observation tutorial." alt="" coords="24,5,239,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="291,45,238,39,239,34,292,40"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#a4cb83dace4e59958e3fabe99d1e8f98f" title="Start button handler." alt="" coords="5,70,257,95"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="292,69,258,73,257,67,291,64"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="546,57,512,57,512,52,546,52"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="849,107,710,97,560,83,512,76,513,71,560,77,711,92,849,101"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="849,89,752,70,753,65,850,84"/>
+</map>

@@ -1,10 +1,11 @@
 var searchData=
 [
-  ['setinspect_0',['SetInspect',['../classSetInspect.html',1,'']]],
-  ['simulationmanager_1',['SimulationManager',['../classSimulationManager.html',1,'']]],
-  ['slot_2',['Slot',['../classTableSlots_1_1Slot.html',1,'TableSlots']]],
-  ['stagedetect_3',['StageDetect',['../classStageDetect.html',1,'']]],
-  ['stagemanager_4',['StageManager',['../classStageManager.html',1,'']]],
-  ['stagerandomize_5',['StageRandomize',['../classStageRandomize.html',1,'']]],
-  ['stagetracker_6',['StageTracker',['../classStageTracker.html',1,'']]]
+  ['recenterbutton_0',['RecenterButton',['../classRecenterButton.html',1,'']]],
+  ['reregisterinteractable_1',['ReregisterInteractable',['../classReregisterInteractable.html',1,'']]],
+  ['resetclipboardpos_2',['ResetClipboardPos',['../classResetClipboardPos.html',1,'']]],
+  ['resettoypos_3',['ResetToyPos',['../classResetToyPos.html',1,'']]],
+  ['resultrow_4',['ResultRow',['../classResultRow.html',1,'']]],
+  ['resultslist_5',['ResultsList',['../classResultsList.html',1,'']]],
+  ['rotatechildleft_6',['RotateChildLeft',['../classRotateChildLeft.html',1,'']]],
+  ['rotatechildright_7',['RotateChildRight',['../classRotateChildRight.html',1,'']]]
 ];

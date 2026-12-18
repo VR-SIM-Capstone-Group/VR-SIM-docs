@@ -1,0 +1,5 @@
+<map id="DataSheetManager.FillDataSheet" name="DataSheetManager.FillDataSheet">
+<area shape="rect" id="Node000001" title="Swaps the blank sheet for the filled sheet, plays a sound and logs the action." alt="" coords="5,5,205,45"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="253,13,399,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,23,240,23,240,28,205,28"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ToySelectionManager.RefreshSelectedToys" name="ToySelectionManager.RefreshSelectedToys">
+<area shape="rect" id="Node000001" title="Rebuilds the selection from the table slots and updates the count." alt="" coords="5,23,220,63"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7" title="Counts the filled slots." alt="" coords="288,5,453,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,30,274,25,275,30,220,35"/>
+<area shape="rect" id="Node000003" href="$classTableSlots.html#aa9f2a07946f13aaf318e14f6797bc985" title="Lists the toys in slot order." alt="" coords="268,55,473,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="220,51,255,54,254,59,220,56"/>
+</map>

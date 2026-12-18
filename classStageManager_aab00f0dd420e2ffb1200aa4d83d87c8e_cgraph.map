@@ -1,0 +1,5 @@
+<map id="StageManager.RandomizePositions" name="StageManager.RandomizePositions">
+<area shape="rect" id="Node000001" title="Explore mode: picks a random stage and shuffles the stage buttons." alt="" coords="5,5,256,31"/>
+<area shape="rect" id="Node000002" href="$classStageManager.html#a315b8ad8d491b9a38b0729636bfa2613" title="Selects a stage and highlights its button." alt="" coords="304,5,481,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="256,15,290,15,290,21,256,21"/>
+</map>

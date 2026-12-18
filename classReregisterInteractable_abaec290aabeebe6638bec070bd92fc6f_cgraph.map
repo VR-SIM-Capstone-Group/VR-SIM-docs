@@ -1,0 +1,5 @@
+<map id="ReregisterInteractable.OnDisable" name="ReregisterInteractable.OnDisable">
+<area shape="rect" id="Node000001" title="Unsubscribes from scene load events." alt="" coords="5,5,195,45"/>
+<area shape="rect" id="Node000002" href="$classReregisterInteractable.html#a2ec81b21d694fcc635ad62e64684bc2b" title="On loading the Main Scene, assigns its XR Interaction Manager to this interactable." alt="" coords="243,5,432,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,23,229,23,229,28,195,28"/>
+</map>

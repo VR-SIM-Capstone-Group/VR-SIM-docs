@@ -1,0 +1,9 @@
+<map id="SimulationManager.OvertimeTimeout" name="SimulationManager.OvertimeTimeout">
+<area shape="rect" id="Node000001" title="Ends the session automatically if the user does not stop it in time." alt="" coords="5,23,219,63"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#a0491e157a80d5703cc4e8912119a31a2" title="Stops the session, hides the props and opens the calculator." alt="" coords="267,5,513,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,31,253,28,253,33,219,36"/>
+<area shape="rect" id="Node000004" href="$classLogData.html#a0a5ce3c5714fc932c891a90915f9c7e2" title="Writes a timer event." alt="" coords="313,55,467,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="219,50,300,57,299,62,219,55"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2" title="Writes a simulator event." alt="" coords="561,5,740,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="514,15,548,15,548,21,514,21"/>
+</map>

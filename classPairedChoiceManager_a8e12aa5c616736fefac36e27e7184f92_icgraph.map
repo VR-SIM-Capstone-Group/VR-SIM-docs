@@ -1,0 +1,14 @@
+<map id="PairedChoiceManager.StartNextPair" name="PairedChoiceManager.StartNextPair">
+<area shape="rect" id="Node000001" title="Prompts the next of the 15 pairs." alt="" coords="755,63,952,103"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a1c8368729f0a4a7441752a732049af0f" title="Starts the first pair once all six table slots have held a toy for autoStartDelay seconds." alt="" coords="507,5,703,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="753,62,692,48,693,43,754,57"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a72b5824488cd81dadfbc7db6829860e9" title="Handles the desktop test keys (T checks numbering, R starts the next pair) and auto&#45;starts the assess..." alt="" coords="243,42,456,67"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="741,79,456,63,456,58,741,74"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="504,120,707,160"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="754,108,693,123,692,117,753,103"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="494,41,457,45,456,40,493,35"/>
+<area shape="rect" id="Node000005" href="$classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54" title="Called by PairedChoiceTrial when a trial ends." alt="" coords="244,120,455,160"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="490,143,455,143,455,137,490,137"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="5,127,195,153"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="230,143,195,143,195,137,230,137"/>
+</map>

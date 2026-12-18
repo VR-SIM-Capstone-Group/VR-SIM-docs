@@ -1,5 +1,0 @@
-<map id="TableSlots::OnToyExited" name="TableSlots::OnToyExited">
-<area shape="rect" id="Node000001" title="Clears a slot when the recorded toy leaves it." alt="" coords="192,5,369,31"/>
-<area shape="rect" id="Node000002" href="$classTableSlots.html#accf77f01ff45f78dd91a1d2fd441c209" title="Subscribes to every slot socket&#39;s select enter and exit events." alt="" coords="5,5,144,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,21,144,21,144,15,178,15"/>
-</map>

@@ -1,0 +1,7 @@
+<map id="SimulationManager.ConfirmReinforcer" name="SimulationManager.ConfirmReinforcer">
+<area shape="rect" id="Node000001" title="Checks the chosen reinforcers against the toys with the highest observed play time and gives feedback..." alt="" coords="5,35,208,75"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#a966a697af9559d4d7e6427eff35f698e" title="Counts how many times a value appears in a list." alt="" coords="256,5,515,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,41,242,38,243,43,208,47"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="313,70,458,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="208,62,299,71,299,77,208,67"/>
+</map>

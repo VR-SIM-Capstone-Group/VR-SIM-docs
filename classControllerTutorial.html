@@ -93,6 +93,7 @@ $(document).ready(function(){initNavTree('classControllerTutorial.html',''); ini
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classControllerTutorial-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ControllerTutorial Class Reference</div></div>
@@ -114,133 +115,152 @@ Collaboration diagram for ControllerTutorial:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a7f8cef608a03da78a6fb17b799d861a1" id="r_a7f8cef608a03da78a6fb17b799d861a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a7f8cef608a03da78a6fb17b799d861a1">Start</a> ()</td></tr>
-<tr class="memdesc:a7f8cef608a03da78a6fb17b799d861a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the left controller and hides the tutorial props and welcome screen.  <br /></td></tr>
-<tr class="separator:a7f8cef608a03da78a6fb17b799d861a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9826a6b920e53cc1909210f0d10c5415" id="r_a9826a6b920e53cc1909210f0d10c5415"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update</a> ()</td></tr>
-<tr class="memdesc:a9826a6b920e53cc1909210f0d10c5415"><td class="mdescLeft">&#160;</td><td class="mdescRight">Watches the menu button (or T on the keyboard): toggles the walkthrough while it is enabled, otherwise toggles the reference canvases.  <br /></td></tr>
-<tr class="separator:a9826a6b920e53cc1909210f0d10c5415"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a73a9eab3908a30dd921472d4c715e4da" id="r_a73a9eab3908a30dd921472d4c715e4da"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a73a9eab3908a30dd921472d4c715e4da">toggleTutorial</a> ()</td></tr>
-<tr class="memdesc:a73a9eab3908a30dd921472d4c715e4da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows or hides the left and right controller reference canvases.  <br /></td></tr>
-<tr class="separator:a73a9eab3908a30dd921472d4c715e4da"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a15d1f61f9f85449f7ff444de1bc17300" id="r_a15d1f61f9f85449f7ff444de1bc17300"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a15d1f61f9f85449f7ff444de1bc17300">Debounce</a> ()</td></tr>
-<tr class="memdesc:a15d1f61f9f85449f7ff444de1bc17300"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ignores the menu button for half a second after a press.  <br /></td></tr>
-<tr class="separator:a15d1f61f9f85449f7ff444de1bc17300"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8bf60c025d9d285ac75466ec06a002d2" id="r_a8bf60c025d9d285ac75466ec06a002d2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a8bf60c025d9d285ac75466ec06a002d2">DisableWalkthrough</a> ()</td></tr>
-<tr class="memdesc:a8bf60c025d9d285ac75466ec06a002d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns off the walkthrough so the menu button only toggles the reference canvases.  <br /></td></tr>
-<tr class="separator:a8bf60c025d9d285ac75466ec06a002d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a172d11fb5caf58d6f811651ffea98cdf" id="r_a172d11fb5caf58d6f811651ffea98cdf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a172d11fb5caf58d6f811651ffea98cdf">BeginWalkthrough</a> ()</td></tr>
-<tr class="memdesc:a172d11fb5caf58d6f811651ffea98cdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the button and grabbing walkthrough.  <br /></td></tr>
-<tr class="separator:a172d11fb5caf58d6f811651ffea98cdf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afa61ed0549ab32086a17f2fbe4050a71" id="r_afa61ed0549ab32086a17f2fbe4050a71"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#afa61ed0549ab32086a17f2fbe4050a71">FinishWalkthrough</a> ()</td></tr>
-<tr class="memdesc:afa61ed0549ab32086a17f2fbe4050a71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends the walkthrough and shows the welcome screen.  <br /></td></tr>
-<tr class="separator:afa61ed0549ab32086a17f2fbe4050a71"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a98066039761ea6252a908de1d117f976" id="r_a98066039761ea6252a908de1d117f976"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a98066039761ea6252a908de1d117f976">FinishWelcome</a> ()</td></tr>
-<tr class="memdesc:a98066039761ea6252a908de1d117f976"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes the welcome screen and shows the guided/explore mode menu.  <br /></td></tr>
-<tr class="separator:a98066039761ea6252a908de1d117f976"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31db6469895ae3002b623aa32fba3f8e" id="r_a31db6469895ae3002b623aa32fba3f8e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a31db6469895ae3002b623aa32fba3f8e">toggleTutorial</a> ()</td></tr>
+<tr class="memdesc:a31db6469895ae3002b623aa32fba3f8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows or hides the left and right controller reference canvases.  <br /></td></tr>
+<tr class="separator:a31db6469895ae3002b623aa32fba3f8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a119b9fb71fe7f2382090288655807519" id="r_a119b9fb71fe7f2382090288655807519"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a119b9fb71fe7f2382090288655807519">DisableWalkthrough</a> ()</td></tr>
+<tr class="memdesc:a119b9fb71fe7f2382090288655807519"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns off the walkthrough so the menu button only toggles the reference canvases.  <br /></td></tr>
+<tr class="separator:a119b9fb71fe7f2382090288655807519"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71fb4c0c0fc827c5e75b81f578d9b6d0" id="r_a71fb4c0c0fc827c5e75b81f578d9b6d0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a71fb4c0c0fc827c5e75b81f578d9b6d0">BeginWalkthrough</a> ()</td></tr>
+<tr class="memdesc:a71fb4c0c0fc827c5e75b81f578d9b6d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the button and grabbing walkthrough.  <br /></td></tr>
+<tr class="separator:a71fb4c0c0fc827c5e75b81f578d9b6d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75618107fe732207d3c834f4fa226b45" id="r_a75618107fe732207d3c834f4fa226b45"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a75618107fe732207d3c834f4fa226b45">FinishWalkthrough</a> ()</td></tr>
+<tr class="memdesc:a75618107fe732207d3c834f4fa226b45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends the walkthrough and shows the welcome screen.  <br /></td></tr>
+<tr class="separator:a75618107fe732207d3c834f4fa226b45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49939c938f098631d306872ba74b08cc" id="r_a49939c938f098631d306872ba74b08cc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a49939c938f098631d306872ba74b08cc">FinishWelcome</a> ()</td></tr>
+<tr class="memdesc:a49939c938f098631d306872ba74b08cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes the welcome screen and shows the guided/explore mode menu.  <br /></td></tr>
+<tr class="separator:a49939c938f098631d306872ba74b08cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:adcf6e451bb60c7e80223a5383c7d2bea" id="r_adcf6e451bb60c7e80223a5383c7d2bea"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#adcf6e451bb60c7e80223a5383c7d2bea">tutorialEnabled</a> = true</td></tr>
-<tr class="separator:adcf6e451bb60c7e80223a5383c7d2bea"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaaa250ad09d68a90b1ff33bd07e3aeb1" id="r_aaaa250ad09d68a90b1ff33bd07e3aeb1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#aaaa250ad09d68a90b1ff33bd07e3aeb1">walkthroughEnabled</a> = true</td></tr>
-<tr class="separator:aaaa250ad09d68a90b1ff33bd07e3aeb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6e0df9afbd6e4674f43320d6083ca3e6" id="r_a6e0df9afbd6e4674f43320d6083ca3e6"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a6e0df9afbd6e4674f43320d6083ca3e6">walkthroughObjects</a></td></tr>
-<tr class="separator:a6e0df9afbd6e4674f43320d6083ca3e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1a8a702544855299824a4961a546a061" id="r_a1a8a702544855299824a4961a546a061"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a1a8a702544855299824a4961a546a061">welcomeCanvas</a></td></tr>
-<tr class="separator:a1a8a702544855299824a4961a546a061"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab6a69d123b74c3e2e550009b88629671" id="r_ab6a69d123b74c3e2e550009b88629671"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#ab6a69d123b74c3e2e550009b88629671">menuButton</a></td></tr>
-<tr class="separator:ab6a69d123b74c3e2e550009b88629671"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adc51c97f995fd3a389f7ae56e961394a" id="r_adc51c97f995fd3a389f7ae56e961394a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#adc51c97f995fd3a389f7ae56e961394a">leftTrigger</a></td></tr>
-<tr class="separator:adc51c97f995fd3a389f7ae56e961394a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a411f4803793d9bdb7e23d6b932132ac3" id="r_a411f4803793d9bdb7e23d6b932132ac3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a411f4803793d9bdb7e23d6b932132ac3">rightTrigger</a></td></tr>
-<tr class="separator:a411f4803793d9bdb7e23d6b932132ac3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1caf75f8a090f230496cae9e81bfd158" id="r_a1caf75f8a090f230496cae9e81bfd158"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a1caf75f8a090f230496cae9e81bfd158">clipboard</a></td></tr>
-<tr class="separator:a1caf75f8a090f230496cae9e81bfd158"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3795d7cc3f998802da964e7eeef79304" id="r_a3795d7cc3f998802da964e7eeef79304"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a3795d7cc3f998802da964e7eeef79304">tutorialProps</a></td></tr>
-<tr class="separator:a3795d7cc3f998802da964e7eeef79304"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7329c24cedfd681abbd00174edd6bf49" id="r_a7329c24cedfd681abbd00174edd6bf49"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a7329c24cedfd681abbd00174edd6bf49">toyTable</a></td></tr>
-<tr class="separator:a7329c24cedfd681abbd00174edd6bf49"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a111a0a53f81fc879fca7d1704f668f34" id="r_a111a0a53f81fc879fca7d1704f668f34"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a111a0a53f81fc879fca7d1704f668f34">toy</a></td></tr>
-<tr class="separator:a111a0a53f81fc879fca7d1704f668f34"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:addca0455ad22f576dc734b94ef83c837" id="r_addca0455ad22f576dc734b94ef83c837"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#addca0455ad22f576dc734b94ef83c837">walkthroughActive</a> = false</td></tr>
-<tr class="separator:addca0455ad22f576dc734b94ef83c837"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae56912a512c3471785fdb88b49b28391" id="r_ae56912a512c3471785fdb88b49b28391"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classModeManager.html">ModeManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#ae56912a512c3471785fdb88b49b28391">modeManager</a></td></tr>
-<tr class="separator:ae56912a512c3471785fdb88b49b28391"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a789f1393d2fb182375dd541f1824fd81" id="r_a789f1393d2fb182375dd541f1824fd81"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a789f1393d2fb182375dd541f1824fd81">tutorialComplete</a> = false</td></tr>
-<tr class="separator:a789f1393d2fb182375dd541f1824fd81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a44aadfd4d008a41845538363dc1b3b6a" id="r_a44aadfd4d008a41845538363dc1b3b6a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a44aadfd4d008a41845538363dc1b3b6a">tutorialEnabled</a> = true</td></tr>
+<tr class="separator:a44aadfd4d008a41845538363dc1b3b6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a241b8e46353c4494166b8ef3393d4291" id="r_a241b8e46353c4494166b8ef3393d4291"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a241b8e46353c4494166b8ef3393d4291">walkthroughEnabled</a> = true</td></tr>
+<tr class="separator:a241b8e46353c4494166b8ef3393d4291"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a23b0463afc821027ef485c7570965d" id="r_a2a23b0463afc821027ef485c7570965d"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a2a23b0463afc821027ef485c7570965d">walkthroughObjects</a></td></tr>
+<tr class="separator:a2a23b0463afc821027ef485c7570965d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a07ffe2d65c1b8c5d20e8f712d87ee436" id="r_a07ffe2d65c1b8c5d20e8f712d87ee436"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a07ffe2d65c1b8c5d20e8f712d87ee436">welcomeCanvas</a></td></tr>
+<tr class="separator:a07ffe2d65c1b8c5d20e8f712d87ee436"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9579c9710ae22d6a9ee08fe3a69588a" id="r_ac9579c9710ae22d6a9ee08fe3a69588a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#ac9579c9710ae22d6a9ee08fe3a69588a">menuButton</a></td></tr>
+<tr class="separator:ac9579c9710ae22d6a9ee08fe3a69588a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77a53210ec5f3899bb96fd62dccc7bd6" id="r_a77a53210ec5f3899bb96fd62dccc7bd6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a77a53210ec5f3899bb96fd62dccc7bd6">leftTrigger</a></td></tr>
+<tr class="separator:a77a53210ec5f3899bb96fd62dccc7bd6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9744b333312ad97f70a23ed3f02b7c36" id="r_a9744b333312ad97f70a23ed3f02b7c36"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a9744b333312ad97f70a23ed3f02b7c36">rightTrigger</a></td></tr>
+<tr class="separator:a9744b333312ad97f70a23ed3f02b7c36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef4a7a0be584528b4f92003cf95a5fa2" id="r_aef4a7a0be584528b4f92003cf95a5fa2"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#aef4a7a0be584528b4f92003cf95a5fa2">clipboard</a></td></tr>
+<tr class="separator:aef4a7a0be584528b4f92003cf95a5fa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ad75566a02d2b171cdbde5a7d6804f8" id="r_a1ad75566a02d2b171cdbde5a7d6804f8"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a1ad75566a02d2b171cdbde5a7d6804f8">tutorialProps</a></td></tr>
+<tr class="separator:a1ad75566a02d2b171cdbde5a7d6804f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a821262182a09782e66f50b7190d714aa" id="r_a821262182a09782e66f50b7190d714aa"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a821262182a09782e66f50b7190d714aa">toyTable</a></td></tr>
+<tr class="separator:a821262182a09782e66f50b7190d714aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a37e653868f92b948d49ba4605d166c" id="r_a3a37e653868f92b948d49ba4605d166c"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a3a37e653868f92b948d49ba4605d166c">toy</a></td></tr>
+<tr class="separator:a3a37e653868f92b948d49ba4605d166c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d6defadb231b2b2f383eeb38875d5ca" id="r_a3d6defadb231b2b2f383eeb38875d5ca"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a3d6defadb231b2b2f383eeb38875d5ca">walkthroughActive</a> = false</td></tr>
+<tr class="separator:a3d6defadb231b2b2f383eeb38875d5ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c6fea25a690c0633517803ecbabf7b8" id="r_a1c6fea25a690c0633517803ecbabf7b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classModeManager.html">ModeManager</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a1c6fea25a690c0633517803ecbabf7b8">modeManager</a></td></tr>
+<tr class="separator:a1c6fea25a690c0633517803ecbabf7b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa06128ded5b91495808853bc5b031fd2" id="r_aa06128ded5b91495808853bc5b031fd2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#aa06128ded5b91495808853bc5b031fd2">tutorialComplete</a> = false</td></tr>
+<tr class="separator:aa06128ded5b91495808853bc5b031fd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a2712526005feb42387116f1a4fbfb518" id="r_a2712526005feb42387116f1a4fbfb518"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a2712526005feb42387116f1a4fbfb518">Start</a> ()</td></tr>
+<tr class="memdesc:a2712526005feb42387116f1a4fbfb518"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the left controller and hides the tutorial props and welcome screen.  <br /></td></tr>
+<tr class="separator:a2712526005feb42387116f1a4fbfb518"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf2fe5ba359ec02319fcf6a397f417ac" id="r_abf2fe5ba359ec02319fcf6a397f417ac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update</a> ()</td></tr>
+<tr class="memdesc:abf2fe5ba359ec02319fcf6a397f417ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Watches the menu button (or T on the keyboard): toggles the walkthrough while it is enabled, otherwise toggles the reference canvases.  <br /></td></tr>
+<tr class="separator:abf2fe5ba359ec02319fcf6a397f417ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39d3d876ed0a3c90c62eaee5b1c8aeb2" id="r_a39d3d876ed0a3c90c62eaee5b1c8aeb2"><td class="memItemLeft" align="right" valign="top">IEnumerator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a39d3d876ed0a3c90c62eaee5b1c8aeb2">Debounce</a> ()</td></tr>
+<tr class="memdesc:a39d3d876ed0a3c90c62eaee5b1c8aeb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ignores the menu button for half a second after a press.  <br /></td></tr>
+<tr class="separator:a39d3d876ed0a3c90c62eaee5b1c8aeb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a001bd15df26950808edaa8f8dc292e17" id="r_a001bd15df26950808edaa8f8dc292e17"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a001bd15df26950808edaa8f8dc292e17">leftTutorialCanvas</a></td></tr>
-<tr class="separator:a001bd15df26950808edaa8f8dc292e17"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a858823165a09d2876e92a0030d37f91e" id="r_a858823165a09d2876e92a0030d37f91e"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a858823165a09d2876e92a0030d37f91e">rightTutorialCanvas</a></td></tr>
-<tr class="separator:a858823165a09d2876e92a0030d37f91e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afa4c12df5b70cf3615f35c9a247494bd" id="r_afa4c12df5b70cf3615f35c9a247494bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#afa4c12df5b70cf3615f35c9a247494bd">tutorialActive</a> = false</td></tr>
-<tr class="separator:afa4c12df5b70cf3615f35c9a247494bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7df2f18c8a77f5a3a02da7c92b79b14d" id="r_a7df2f18c8a77f5a3a02da7c92b79b14d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a7df2f18c8a77f5a3a02da7c92b79b14d">buttonActive</a> = true</td></tr>
-<tr class="separator:a7df2f18c8a77f5a3a02da7c92b79b14d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a669d057cf947199db74d776069b0754d" id="r_a669d057cf947199db74d776069b0754d"><td class="memItemLeft" align="right" valign="top">UnityEngine XR InputDevice&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a669d057cf947199db74d776069b0754d">leftController</a></td></tr>
-<tr class="separator:a669d057cf947199db74d776069b0754d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fac356effbf9cb09588e34cc4901f1b" id="r_a4fac356effbf9cb09588e34cc4901f1b"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a4fac356effbf9cb09588e34cc4901f1b">leftTutorialCanvas</a></td></tr>
+<tr class="separator:a4fac356effbf9cb09588e34cc4901f1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd2ca4f0ed3a9e520bdb9284b967032d" id="r_abd2ca4f0ed3a9e520bdb9284b967032d"><td class="memItemLeft" align="right" valign="top">Canvas&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#abd2ca4f0ed3a9e520bdb9284b967032d">rightTutorialCanvas</a></td></tr>
+<tr class="separator:abd2ca4f0ed3a9e520bdb9284b967032d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88bb0bd71add40f22af65e210ba21e1a" id="r_a88bb0bd71add40f22af65e210ba21e1a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a88bb0bd71add40f22af65e210ba21e1a">tutorialActive</a> = false</td></tr>
+<tr class="separator:a88bb0bd71add40f22af65e210ba21e1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48477eacd80292491eeddfef862c8934" id="r_a48477eacd80292491eeddfef862c8934"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#a48477eacd80292491eeddfef862c8934">buttonActive</a> = true</td></tr>
+<tr class="separator:a48477eacd80292491eeddfef862c8934"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aabf8667543fc42f8adce5c4978f7098a" id="r_aabf8667543fc42f8adce5c4978f7098a"><td class="memItemLeft" align="right" valign="top">UnityEngine.XR.InputDevice&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classControllerTutorial.html#aabf8667543fc42f8adce5c4978f7098a">leftController</a></td></tr>
+<tr class="separator:aabf8667543fc42f8adce5c4978f7098a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Drives the opening walkthrough and toggles the controller reference canvases from the menu button. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a7f8cef608a03da78a6fb17b799d861a1" name="a7f8cef608a03da78a6fb17b799d861a1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f8cef608a03da78a6fb17b799d861a1">&#9670;&#160;</a></span>Start()</h2>
+<a id="a2712526005feb42387116f1a4fbfb518" name="a2712526005feb42387116f1a4fbfb518"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2712526005feb42387116f1a4fbfb518">&#9670;&#160;</a></span>Start()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ControllerTutorial::Start </td>
+          <td class="memname">void ControllerTutorial.Start </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Gets the left controller and hides the tutorial props and welcome screen. </p>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#a669d057cf947199db74d776069b0754d">leftController</a>, <a class="el" href="classControllerTutorial.html#a3795d7cc3f998802da964e7eeef79304">tutorialProps</a>, and <a class="el" href="classControllerTutorial.html#a1a8a702544855299824a4961a546a061">welcomeCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#aabf8667543fc42f8adce5c4978f7098a">leftController</a>, <a class="el" href="classControllerTutorial.html#a1ad75566a02d2b171cdbde5a7d6804f8">tutorialProps</a>, and <a class="el" href="classControllerTutorial.html#a07ffe2d65c1b8c5d20e8f712d87ee436">welcomeCanvas</a>.</p>
 
 </div>
 </div>
-<a id="a9826a6b920e53cc1909210f0d10c5415" name="a9826a6b920e53cc1909210f0d10c5415"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9826a6b920e53cc1909210f0d10c5415">&#9670;&#160;</a></span>Update()</h2>
+<a id="abf2fe5ba359ec02319fcf6a397f417ac" name="abf2fe5ba359ec02319fcf6a397f417ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf2fe5ba359ec02319fcf6a397f417ac">&#9670;&#160;</a></span>Update()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void ControllerTutorial::Update </td>
+          <td class="memname">void ControllerTutorial.Update </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Watches the menu button (or T on the keyboard): toggles the walkthrough while it is enabled, otherwise toggles the reference canvases. </p>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#a7df2f18c8a77f5a3a02da7c92b79b14d">buttonActive</a>, <a class="el" href="classControllerTutorial.html#a15d1f61f9f85449f7ff444de1bc17300">Debounce()</a>, <a class="el" href="classControllerTutorial.html#a669d057cf947199db74d776069b0754d">leftController</a>, <a class="el" href="classControllerTutorial.html#a73a9eab3908a30dd921472d4c715e4da">toggleTutorial()</a>, <a class="el" href="classControllerTutorial.html#a111a0a53f81fc879fca7d1704f668f34">toy</a>, <a class="el" href="classControllerTutorial.html#a7329c24cedfd681abbd00174edd6bf49">toyTable</a>, <a class="el" href="classControllerTutorial.html#a789f1393d2fb182375dd541f1824fd81">tutorialComplete</a>, <a class="el" href="classControllerTutorial.html#a3795d7cc3f998802da964e7eeef79304">tutorialProps</a>, <a class="el" href="classControllerTutorial.html#addca0455ad22f576dc734b94ef83c837">walkthroughActive</a>, <a class="el" href="classControllerTutorial.html#aaaa250ad09d68a90b1ff33bd07e3aeb1">walkthroughEnabled</a>, and <a class="el" href="classControllerTutorial.html#a1a8a702544855299824a4961a546a061">welcomeCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#a48477eacd80292491eeddfef862c8934">buttonActive</a>, <a class="el" href="classControllerTutorial.html#a39d3d876ed0a3c90c62eaee5b1c8aeb2">Debounce()</a>, <a class="el" href="classControllerTutorial.html#aabf8667543fc42f8adce5c4978f7098a">leftController</a>, <a class="el" href="classControllerTutorial.html#a31db6469895ae3002b623aa32fba3f8e">toggleTutorial()</a>, <a class="el" href="classControllerTutorial.html#a3a37e653868f92b948d49ba4605d166c">toy</a>, <a class="el" href="classControllerTutorial.html#a821262182a09782e66f50b7190d714aa">toyTable</a>, <a class="el" href="classControllerTutorial.html#aa06128ded5b91495808853bc5b031fd2">tutorialComplete</a>, <a class="el" href="classControllerTutorial.html#a1ad75566a02d2b171cdbde5a7d6804f8">tutorialProps</a>, <a class="el" href="classControllerTutorial.html#a3d6defadb231b2b2f383eeb38875d5ca">walkthroughActive</a>, <a class="el" href="classControllerTutorial.html#a241b8e46353c4494166b8ef3393d4291">walkthroughEnabled</a>, and <a class="el" href="classControllerTutorial.html#a07ffe2d65c1b8c5d20e8f712d87ee436">welcomeCanvas</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a9826a6b920e53cc1909210f0d10c5415_cgraph.svg" width="328" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_abf2fe5ba359ec02319fcf6a397f417ac_cgraph.svg" width="447" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a73a9eab3908a30dd921472d4c715e4da" name="a73a9eab3908a30dd921472d4c715e4da"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a73a9eab3908a30dd921472d4c715e4da">&#9670;&#160;</a></span>toggleTutorial()</h2>
+<a id="a31db6469895ae3002b623aa32fba3f8e" name="a31db6469895ae3002b623aa32fba3f8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31db6469895ae3002b623aa32fba3f8e">&#9670;&#160;</a></span>toggleTutorial()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ControllerTutorial::toggleTutorial </td>
+          <td class="memname">void ControllerTutorial.toggleTutorial </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -250,54 +270,62 @@ Here is the call graph for this function:</div>
 
 <p>Shows or hides the left and right controller reference canvases. </p>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#a001bd15df26950808edaa8f8dc292e17">leftTutorialCanvas</a>, <a class="el" href="classControllerTutorial.html#a858823165a09d2876e92a0030d37f91e">rightTutorialCanvas</a>, and <a class="el" href="classControllerTutorial.html#afa4c12df5b70cf3615f35c9a247494bd">tutorialActive</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#a4fac356effbf9cb09588e34cc4901f1b">leftTutorialCanvas</a>, <a class="el" href="classControllerTutorial.html#abd2ca4f0ed3a9e520bdb9284b967032d">rightTutorialCanvas</a>, and <a class="el" href="classControllerTutorial.html#a88bb0bd71add40f22af65e210ba21e1a">tutorialActive</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a73a9eab3908a30dd921472d4c715e4da_icgraph.svg" width="328" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a31db6469895ae3002b623aa32fba3f8e_icgraph.svg" width="423" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a15d1f61f9f85449f7ff444de1bc17300" name="a15d1f61f9f85449f7ff444de1bc17300"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a15d1f61f9f85449f7ff444de1bc17300">&#9670;&#160;</a></span>Debounce()</h2>
+<a id="a39d3d876ed0a3c90c62eaee5b1c8aeb2" name="a39d3d876ed0a3c90c62eaee5b1c8aeb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39d3d876ed0a3c90c62eaee5b1c8aeb2">&#9670;&#160;</a></span>Debounce()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">IEnumerator ControllerTutorial::Debounce </td>
+          <td class="memname">IEnumerator ControllerTutorial.Debounce </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Ignores the menu button for half a second after a press. </p>
 <dl class="section return"><dt>Returns</dt><dd>Coroutine enumerator.</dd></dl>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#a7df2f18c8a77f5a3a02da7c92b79b14d">buttonActive</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#a48477eacd80292491eeddfef862c8934">buttonActive</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a15d1f61f9f85449f7ff444de1bc17300_icgraph.svg" width="328" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a39d3d876ed0a3c90c62eaee5b1c8aeb2_icgraph.svg" width="447" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a8bf60c025d9d285ac75466ec06a002d2" name="a8bf60c025d9d285ac75466ec06a002d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8bf60c025d9d285ac75466ec06a002d2">&#9670;&#160;</a></span>DisableWalkthrough()</h2>
+<a id="a119b9fb71fe7f2382090288655807519" name="a119b9fb71fe7f2382090288655807519"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a119b9fb71fe7f2382090288655807519">&#9670;&#160;</a></span>DisableWalkthrough()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ControllerTutorial::DisableWalkthrough </td>
+          <td class="memname">void ControllerTutorial.DisableWalkthrough </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -307,18 +335,18 @@ Here is the caller graph for this function:</div>
 
 <p>Turns off the walkthrough so the menu button only toggles the reference canvases. </p>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#aaaa250ad09d68a90b1ff33bd07e3aeb1">walkthroughEnabled</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#a241b8e46353c4494166b8ef3393d4291">walkthroughEnabled</a>.</p>
 
 </div>
 </div>
-<a id="a172d11fb5caf58d6f811651ffea98cdf" name="a172d11fb5caf58d6f811651ffea98cdf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a172d11fb5caf58d6f811651ffea98cdf">&#9670;&#160;</a></span>BeginWalkthrough()</h2>
+<a id="a71fb4c0c0fc827c5e75b81f578d9b6d0" name="a71fb4c0c0fc827c5e75b81f578d9b6d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71fb4c0c0fc827c5e75b81f578d9b6d0">&#9670;&#160;</a></span>BeginWalkthrough()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ControllerTutorial::BeginWalkthrough </td>
+          <td class="memname">void ControllerTutorial.BeginWalkthrough </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -329,25 +357,25 @@ Here is the caller graph for this function:</div>
 <p>Starts the button and grabbing walkthrough. </p>
 <p>Called after the control scheme is chosen. </p>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#a3795d7cc3f998802da964e7eeef79304">tutorialProps</a>, <a class="el" href="classControllerTutorial.html#addca0455ad22f576dc734b94ef83c837">walkthroughActive</a>, <a class="el" href="classControllerTutorial.html#a6e0df9afbd6e4674f43320d6083ca3e6">walkthroughObjects</a>, and <a class="el" href="classControllerTutorial.html#a1a8a702544855299824a4961a546a061">welcomeCanvas</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#a1ad75566a02d2b171cdbde5a7d6804f8">tutorialProps</a>, <a class="el" href="classControllerTutorial.html#a3d6defadb231b2b2f383eeb38875d5ca">walkthroughActive</a>, <a class="el" href="classControllerTutorial.html#a2a23b0463afc821027ef485c7570965d">walkthroughObjects</a>, and <a class="el" href="classControllerTutorial.html#a07ffe2d65c1b8c5d20e8f712d87ee436">welcomeCanvas</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classModeManager.html#a9481feb8a462f76072e72c52e115299d">ModeManager::setDesktopMode()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classModeManager.html#aa99913ef760048d99520c526734c9e39">ModeManager.setDesktopMode()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a172d11fb5caf58d6f811651ffea98cdf_icgraph.svg" width="442" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a71fb4c0c0fc827c5e75b81f578d9b6d0_icgraph.svg" width="462" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="afa61ed0549ab32086a17f2fbe4050a71" name="afa61ed0549ab32086a17f2fbe4050a71"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa61ed0549ab32086a17f2fbe4050a71">&#9670;&#160;</a></span>FinishWalkthrough()</h2>
+<a id="a75618107fe732207d3c834f4fa226b45" name="a75618107fe732207d3c834f4fa226b45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75618107fe732207d3c834f4fa226b45">&#9670;&#160;</a></span>FinishWalkthrough()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ControllerTutorial::FinishWalkthrough </td>
+          <td class="memname">void ControllerTutorial.FinishWalkthrough </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -356,32 +384,32 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Ends the walkthrough and shows the welcome screen. </p>
-<p>Called by <a class="el" href="classGrabbingWalkthrough.html#a1a30d6081d653bc5043a2dfbdfdc2ad9" title="Ends the step: resets the toy and flags, hides the props and tells ControllerTutorial the walkthrough...">GrabbingWalkthrough.Continue()</a>. </p>
+<p>Called by <a class="el" href="classGrabbingWalkthrough.html#ad9c617d7eee36cfb8167921a5b51561d" title="Ends the step: resets the toy and flags, hides the props and tells ControllerTutorial the walkthrough...">GrabbingWalkthrough.Continue()</a>. </p>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#a3795d7cc3f998802da964e7eeef79304">tutorialProps</a>, <a class="el" href="classControllerTutorial.html#addca0455ad22f576dc734b94ef83c837">walkthroughActive</a>, <a class="el" href="classControllerTutorial.html#a6e0df9afbd6e4674f43320d6083ca3e6">walkthroughObjects</a>, <a class="el" href="classControllerTutorial.html#a1a8a702544855299824a4961a546a061">welcomeCanvas</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#a1ad75566a02d2b171cdbde5a7d6804f8">tutorialProps</a>, <a class="el" href="classControllerTutorial.html#a3d6defadb231b2b2f383eeb38875d5ca">walkthroughActive</a>, <a class="el" href="classControllerTutorial.html#a2a23b0463afc821027ef485c7570965d">walkthroughObjects</a>, <a class="el" href="classControllerTutorial.html#a07ffe2d65c1b8c5d20e8f712d87ee436">welcomeCanvas</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classGrabbingWalkthrough.html#a1a30d6081d653bc5043a2dfbdfdc2ad9">GrabbingWalkthrough::Continue()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classGrabbingWalkthrough.html#ad9c617d7eee36cfb8167921a5b51561d">GrabbingWalkthrough.Continue()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_afa61ed0549ab32086a17f2fbe4050a71_cgraph.svg" width="359" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a75618107fe732207d3c834f4fa226b45_cgraph.svg" width="380" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_afa61ed0549ab32086a17f2fbe4050a71_icgraph.svg" width="372" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a75618107fe732207d3c834f4fa226b45_icgraph.svg" width="460" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a98066039761ea6252a908de1d117f976" name="a98066039761ea6252a908de1d117f976"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98066039761ea6252a908de1d117f976">&#9670;&#160;</a></span>FinishWelcome()</h2>
+<a id="a49939c938f098631d306872ba74b08cc" name="a49939c938f098631d306872ba74b08cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49939c938f098631d306872ba74b08cc">&#9670;&#160;</a></span>FinishWelcome()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void ControllerTutorial::FinishWelcome </td>
+          <td class="memname">void ControllerTutorial.FinishWelcome </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -391,18 +419,18 @@ Here is the caller graph for this function:</div>
 
 <p>Closes the welcome screen and shows the guided/explore mode menu. </p>
 
-<p class="reference">References <a class="el" href="classControllerTutorial.html#ae56912a512c3471785fdb88b49b28391">modeManager</a>, <a class="el" href="classModeManager.html#a13cb1aef8ec9565f927389b073e31387">ModeManager::ShowModeSelect()</a>, <a class="el" href="classControllerTutorial.html#a1a8a702544855299824a4961a546a061">welcomeCanvas</a>, and <a class="el" href="classLogData.html#a5571297e84e01bccde16be04b02a96b9">LogData::WriteUser()</a>.</p>
+<p class="reference">References <a class="el" href="classControllerTutorial.html#a1c6fea25a690c0633517803ecbabf7b8">modeManager</a>, <a class="el" href="classModeManager.html#a5101cad3352d8760d9c6756df8d52b0e">ModeManager.ShowModeSelect()</a>, <a class="el" href="classControllerTutorial.html#a07ffe2d65c1b8c5d20e8f712d87ee436">welcomeCanvas</a>, and <a class="el" href="classLogData.html#a3ca20f44b581c31b2317095360cd05fd">LogData.WriteUser()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a98066039761ea6252a908de1d117f976_cgraph.svg" width="428" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classControllerTutorial_a49939c938f098631d306872ba74b08cc_cgraph.svg" width="464" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a001bd15df26950808edaa8f8dc292e17" name="a001bd15df26950808edaa8f8dc292e17"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a001bd15df26950808edaa8f8dc292e17">&#9670;&#160;</a></span>leftTutorialCanvas</h2>
+<a id="a4fac356effbf9cb09588e34cc4901f1b" name="a4fac356effbf9cb09588e34cc4901f1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fac356effbf9cb09588e34cc4901f1b">&#9670;&#160;</a></span>leftTutorialCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -411,7 +439,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas ControllerTutorial::leftTutorialCanvas</td>
+          <td class="memname">Canvas ControllerTutorial.leftTutorialCanvas</td>
         </tr>
       </table>
   </td>
@@ -421,12 +449,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a73a9eab3908a30dd921472d4c715e4da">toggleTutorial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a31db6469895ae3002b623aa32fba3f8e">toggleTutorial()</a>.</p>
 
 </div>
 </div>
-<a id="a858823165a09d2876e92a0030d37f91e" name="a858823165a09d2876e92a0030d37f91e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a858823165a09d2876e92a0030d37f91e">&#9670;&#160;</a></span>rightTutorialCanvas</h2>
+<a id="abd2ca4f0ed3a9e520bdb9284b967032d" name="abd2ca4f0ed3a9e520bdb9284b967032d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd2ca4f0ed3a9e520bdb9284b967032d">&#9670;&#160;</a></span>rightTutorialCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -435,7 +463,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas ControllerTutorial::rightTutorialCanvas</td>
+          <td class="memname">Canvas ControllerTutorial.rightTutorialCanvas</td>
         </tr>
       </table>
   </td>
@@ -445,12 +473,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a73a9eab3908a30dd921472d4c715e4da">toggleTutorial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a31db6469895ae3002b623aa32fba3f8e">toggleTutorial()</a>.</p>
 
 </div>
 </div>
-<a id="afa4c12df5b70cf3615f35c9a247494bd" name="afa4c12df5b70cf3615f35c9a247494bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa4c12df5b70cf3615f35c9a247494bd">&#9670;&#160;</a></span>tutorialActive</h2>
+<a id="a88bb0bd71add40f22af65e210ba21e1a" name="a88bb0bd71add40f22af65e210ba21e1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88bb0bd71add40f22af65e210ba21e1a">&#9670;&#160;</a></span>tutorialActive</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -459,7 +487,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool ControllerTutorial::tutorialActive = false</td>
+          <td class="memname">bool ControllerTutorial.tutorialActive = false</td>
         </tr>
       </table>
   </td>
@@ -469,12 +497,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a73a9eab3908a30dd921472d4c715e4da">toggleTutorial()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a31db6469895ae3002b623aa32fba3f8e">toggleTutorial()</a>.</p>
 
 </div>
 </div>
-<a id="a7df2f18c8a77f5a3a02da7c92b79b14d" name="a7df2f18c8a77f5a3a02da7c92b79b14d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7df2f18c8a77f5a3a02da7c92b79b14d">&#9670;&#160;</a></span>buttonActive</h2>
+<a id="a48477eacd80292491eeddfef862c8934" name="a48477eacd80292491eeddfef862c8934"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48477eacd80292491eeddfef862c8934">&#9670;&#160;</a></span>buttonActive</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -483,7 +511,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool ControllerTutorial::buttonActive = true</td>
+          <td class="memname">bool ControllerTutorial.buttonActive = true</td>
         </tr>
       </table>
   </td>
@@ -493,12 +521,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a15d1f61f9f85449f7ff444de1bc17300">Debounce()</a>, and <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a39d3d876ed0a3c90c62eaee5b1c8aeb2">Debounce()</a>, and <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="a669d057cf947199db74d776069b0754d" name="a669d057cf947199db74d776069b0754d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a669d057cf947199db74d776069b0754d">&#9670;&#160;</a></span>leftController</h2>
+<a id="aabf8667543fc42f8adce5c4978f7098a" name="aabf8667543fc42f8adce5c4978f7098a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabf8667543fc42f8adce5c4978f7098a">&#9670;&#160;</a></span>leftController</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -507,7 +535,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">UnityEngine XR InputDevice ControllerTutorial::leftController</td>
+          <td class="memname">UnityEngine.XR.InputDevice ControllerTutorial.leftController</td>
         </tr>
       </table>
   </td>
@@ -517,221 +545,221 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a7f8cef608a03da78a6fb17b799d861a1">Start()</a>, and <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a2712526005feb42387116f1a4fbfb518">Start()</a>, and <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="adcf6e451bb60c7e80223a5383c7d2bea" name="adcf6e451bb60c7e80223a5383c7d2bea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adcf6e451bb60c7e80223a5383c7d2bea">&#9670;&#160;</a></span>tutorialEnabled</h2>
+<a id="a44aadfd4d008a41845538363dc1b3b6a" name="a44aadfd4d008a41845538363dc1b3b6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44aadfd4d008a41845538363dc1b3b6a">&#9670;&#160;</a></span>tutorialEnabled</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool ControllerTutorial::tutorialEnabled = true</td>
+          <td class="memname">bool ControllerTutorial.tutorialEnabled = true</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="aaaa250ad09d68a90b1ff33bd07e3aeb1" name="aaaa250ad09d68a90b1ff33bd07e3aeb1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaaa250ad09d68a90b1ff33bd07e3aeb1">&#9670;&#160;</a></span>walkthroughEnabled</h2>
+<a id="a241b8e46353c4494166b8ef3393d4291" name="a241b8e46353c4494166b8ef3393d4291"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a241b8e46353c4494166b8ef3393d4291">&#9670;&#160;</a></span>walkthroughEnabled</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool ControllerTutorial::walkthroughEnabled = true</td>
+          <td class="memname">bool ControllerTutorial.walkthroughEnabled = true</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a8bf60c025d9d285ac75466ec06a002d2">DisableWalkthrough()</a>, and <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a119b9fb71fe7f2382090288655807519">DisableWalkthrough()</a>, and <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="a6e0df9afbd6e4674f43320d6083ca3e6" name="a6e0df9afbd6e4674f43320d6083ca3e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6e0df9afbd6e4674f43320d6083ca3e6">&#9670;&#160;</a></span>walkthroughObjects</h2>
+<a id="a2a23b0463afc821027ef485c7570965d" name="a2a23b0463afc821027ef485c7570965d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a23b0463afc821027ef485c7570965d">&#9670;&#160;</a></span>walkthroughObjects</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject ControllerTutorial::walkthroughObjects</td>
+          <td class="memname">GameObject ControllerTutorial.walkthroughObjects</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a172d11fb5caf58d6f811651ffea98cdf">BeginWalkthrough()</a>, and <a class="el" href="classControllerTutorial.html#afa61ed0549ab32086a17f2fbe4050a71">FinishWalkthrough()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a71fb4c0c0fc827c5e75b81f578d9b6d0">BeginWalkthrough()</a>, and <a class="el" href="classControllerTutorial.html#a75618107fe732207d3c834f4fa226b45">FinishWalkthrough()</a>.</p>
 
 </div>
 </div>
-<a id="a1a8a702544855299824a4961a546a061" name="a1a8a702544855299824a4961a546a061"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1a8a702544855299824a4961a546a061">&#9670;&#160;</a></span>welcomeCanvas</h2>
+<a id="a07ffe2d65c1b8c5d20e8f712d87ee436" name="a07ffe2d65c1b8c5d20e8f712d87ee436"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07ffe2d65c1b8c5d20e8f712d87ee436">&#9670;&#160;</a></span>welcomeCanvas</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Canvas ControllerTutorial::welcomeCanvas</td>
+          <td class="memname">Canvas ControllerTutorial.welcomeCanvas</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a172d11fb5caf58d6f811651ffea98cdf">BeginWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#afa61ed0549ab32086a17f2fbe4050a71">FinishWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#a98066039761ea6252a908de1d117f976">FinishWelcome()</a>, <a class="el" href="classControllerTutorial.html#a7f8cef608a03da78a6fb17b799d861a1">Start()</a>, and <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a71fb4c0c0fc827c5e75b81f578d9b6d0">BeginWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#a75618107fe732207d3c834f4fa226b45">FinishWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#a49939c938f098631d306872ba74b08cc">FinishWelcome()</a>, <a class="el" href="classControllerTutorial.html#a2712526005feb42387116f1a4fbfb518">Start()</a>, and <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="ab6a69d123b74c3e2e550009b88629671" name="ab6a69d123b74c3e2e550009b88629671"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab6a69d123b74c3e2e550009b88629671">&#9670;&#160;</a></span>menuButton</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a> ControllerTutorial::menuButton</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="adc51c97f995fd3a389f7ae56e961394a" name="adc51c97f995fd3a389f7ae56e961394a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adc51c97f995fd3a389f7ae56e961394a">&#9670;&#160;</a></span>leftTrigger</h2>
+<a id="ac9579c9710ae22d6a9ee08fe3a69588a" name="ac9579c9710ae22d6a9ee08fe3a69588a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9579c9710ae22d6a9ee08fe3a69588a">&#9670;&#160;</a></span>menuButton</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a> ControllerTutorial::leftTrigger</td>
+          <td class="memname"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a> ControllerTutorial.menuButton</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a411f4803793d9bdb7e23d6b932132ac3" name="a411f4803793d9bdb7e23d6b932132ac3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a411f4803793d9bdb7e23d6b932132ac3">&#9670;&#160;</a></span>rightTrigger</h2>
+<a id="a77a53210ec5f3899bb96fd62dccc7bd6" name="a77a53210ec5f3899bb96fd62dccc7bd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77a53210ec5f3899bb96fd62dccc7bd6">&#9670;&#160;</a></span>leftTrigger</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a> ControllerTutorial::rightTrigger</td>
+          <td class="memname"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a> ControllerTutorial.leftTrigger</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a1caf75f8a090f230496cae9e81bfd158" name="a1caf75f8a090f230496cae9e81bfd158"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1caf75f8a090f230496cae9e81bfd158">&#9670;&#160;</a></span>clipboard</h2>
+<a id="a9744b333312ad97f70a23ed3f02b7c36" name="a9744b333312ad97f70a23ed3f02b7c36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9744b333312ad97f70a23ed3f02b7c36">&#9670;&#160;</a></span>rightTrigger</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject ControllerTutorial::clipboard</td>
+          <td class="memname"><a class="el" href="classButtonFlashing.html">ButtonFlashing</a> ControllerTutorial.rightTrigger</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a3795d7cc3f998802da964e7eeef79304" name="a3795d7cc3f998802da964e7eeef79304"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3795d7cc3f998802da964e7eeef79304">&#9670;&#160;</a></span>tutorialProps</h2>
+<a id="aef4a7a0be584528b4f92003cf95a5fa2" name="aef4a7a0be584528b4f92003cf95a5fa2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef4a7a0be584528b4f92003cf95a5fa2">&#9670;&#160;</a></span>clipboard</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject ControllerTutorial::tutorialProps</td>
+          <td class="memname">GameObject ControllerTutorial.clipboard</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a172d11fb5caf58d6f811651ffea98cdf">BeginWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#afa61ed0549ab32086a17f2fbe4050a71">FinishWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#a7f8cef608a03da78a6fb17b799d861a1">Start()</a>, and <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
-
 </div>
 </div>
-<a id="a7329c24cedfd681abbd00174edd6bf49" name="a7329c24cedfd681abbd00174edd6bf49"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7329c24cedfd681abbd00174edd6bf49">&#9670;&#160;</a></span>toyTable</h2>
+<a id="a1ad75566a02d2b171cdbde5a7d6804f8" name="a1ad75566a02d2b171cdbde5a7d6804f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ad75566a02d2b171cdbde5a7d6804f8">&#9670;&#160;</a></span>tutorialProps</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject ControllerTutorial::toyTable</td>
+          <td class="memname">GameObject ControllerTutorial.tutorialProps</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a71fb4c0c0fc827c5e75b81f578d9b6d0">BeginWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#a75618107fe732207d3c834f4fa226b45">FinishWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#a2712526005feb42387116f1a4fbfb518">Start()</a>, and <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="a111a0a53f81fc879fca7d1704f668f34" name="a111a0a53f81fc879fca7d1704f668f34"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a111a0a53f81fc879fca7d1704f668f34">&#9670;&#160;</a></span>toy</h2>
+<a id="a821262182a09782e66f50b7190d714aa" name="a821262182a09782e66f50b7190d714aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a821262182a09782e66f50b7190d714aa">&#9670;&#160;</a></span>toyTable</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">GameObject ControllerTutorial::toy</td>
+          <td class="memname">GameObject ControllerTutorial.toyTable</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="addca0455ad22f576dc734b94ef83c837" name="addca0455ad22f576dc734b94ef83c837"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#addca0455ad22f576dc734b94ef83c837">&#9670;&#160;</a></span>walkthroughActive</h2>
+<a id="a3a37e653868f92b948d49ba4605d166c" name="a3a37e653868f92b948d49ba4605d166c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a37e653868f92b948d49ba4605d166c">&#9670;&#160;</a></span>toy</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool ControllerTutorial::walkthroughActive = false</td>
+          <td class="memname">GameObject ControllerTutorial.toy</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a172d11fb5caf58d6f811651ffea98cdf">BeginWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#afa61ed0549ab32086a17f2fbe4050a71">FinishWalkthrough()</a>, and <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="ae56912a512c3471785fdb88b49b28391" name="ae56912a512c3471785fdb88b49b28391"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae56912a512c3471785fdb88b49b28391">&#9670;&#160;</a></span>modeManager</h2>
+<a id="a3d6defadb231b2b2f383eeb38875d5ca" name="a3d6defadb231b2b2f383eeb38875d5ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d6defadb231b2b2f383eeb38875d5ca">&#9670;&#160;</a></span>walkthroughActive</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classModeManager.html">ModeManager</a> ControllerTutorial::modeManager</td>
+          <td class="memname">bool ControllerTutorial.walkthroughActive = false</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a98066039761ea6252a908de1d117f976">FinishWelcome()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a71fb4c0c0fc827c5e75b81f578d9b6d0">BeginWalkthrough()</a>, <a class="el" href="classControllerTutorial.html#a75618107fe732207d3c834f4fa226b45">FinishWalkthrough()</a>, and <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>
-<a id="a789f1393d2fb182375dd541f1824fd81" name="a789f1393d2fb182375dd541f1824fd81"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a789f1393d2fb182375dd541f1824fd81">&#9670;&#160;</a></span>tutorialComplete</h2>
+<a id="a1c6fea25a690c0633517803ecbabf7b8" name="a1c6fea25a690c0633517803ecbabf7b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c6fea25a690c0633517803ecbabf7b8">&#9670;&#160;</a></span>modeManager</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool ControllerTutorial::tutorialComplete = false</td>
+          <td class="memname"><a class="el" href="classModeManager.html">ModeManager</a> ControllerTutorial.modeManager</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a9826a6b920e53cc1909210f0d10c5415">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#a49939c938f098631d306872ba74b08cc">FinishWelcome()</a>.</p>
+
+</div>
+</div>
+<a id="aa06128ded5b91495808853bc5b031fd2" name="aa06128ded5b91495808853bc5b031fd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa06128ded5b91495808853bc5b031fd2">&#9670;&#160;</a></span>tutorialComplete</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ControllerTutorial.tutorialComplete = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="classControllerTutorial.html#abf2fe5ba359ec02319fcf6a397f417ac">Update()</a>.</p>
 
 </div>
 </div>

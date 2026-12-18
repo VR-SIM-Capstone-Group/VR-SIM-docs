@@ -1,8 +1,8 @@
 var classControllerMain =
 [
-    [ "Start", "classControllerMain.html#ad37045914db144508581db3ec44ca752", null ],
-    [ "Update", "classControllerMain.html#a1e7bd95d62e6bbb52ddb380229dc5a11", null ],
-    [ "Debounce", "classControllerMain.html#a5f2f5ecb254bc4c0c9b48df2504a48ec", null ],
-    [ "leftController", "classControllerMain.html#a88fed9e9b2f5949e29788e85c79c6d64", null ],
-    [ "buttonActive", "classControllerMain.html#a1fcd703a23dec429683e1902031e181f", null ]
+    [ "Start", "classControllerMain.html#a90941c069ebaa894fdeec0e9f8d6258b", null ],
+    [ "Update", "classControllerMain.html#aea7faf702cfe22e8f27bb7b04922f45d", null ],
+    [ "Debounce", "classControllerMain.html#add5d57904df39a04f55151113ac65ab4", null ],
+    [ "leftController", "classControllerMain.html#ad9b4278259b114873a4d9fe82c5624ef", null ],
+    [ "buttonActive", "classControllerMain.html#a4848b46058b3b4e094f05850a2ebb6cd", null ]
 ];

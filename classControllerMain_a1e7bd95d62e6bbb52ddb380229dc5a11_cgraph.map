@@ -1,5 +1,0 @@
-<map id="ControllerMain::Update" name="ControllerMain::Update">
-<area shape="rect" id="Node000001" title="Checks the menu button each frame and debounces repeated presses." alt="" coords="5,5,179,31"/>
-<area shape="rect" id="Node000002" href="$classControllerMain.html#a5f2f5ecb254bc4c0c9b48df2504a48ec" title="Ignores the button for half a second after a press." alt="" coords="227,5,417,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,15,213,15,213,21,179,21"/>
-</map>

@@ -1,0 +1,5 @@
+<map id="SimulationManager.StartObservationTutorial" name="SimulationManager.StartObservationTutorial">
+<area shape="rect" id="Node000001" title="Shows the observation tutorial and blocks the toys in guided mode." alt="" coords="201,5,464,45"/>
+<area shape="rect" id="Node000002" href="$classToySocket.html#aa4e210b1571a685929b5389425326b52" title="Records a toy placed in this socket." alt="" coords="5,13,153,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,28,153,28,153,23,188,23"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="StageManager.OpenStageSelect" name="StageManager.OpenStageSelect">
+<area shape="rect" id="Node000001" title="Opens the stage menu." alt="" coords="220,29,451,55"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="379,20,376,15,369,12,335,8,309,10,295,15,292,20,299,27,296,31,287,21,291,11,308,5,335,3,370,7,380,11,384,17"/>
+<area shape="rect" id="Node000002" href="$classStageManager.html#ab183e58752540a7756cec867c4c53955" title="Opens the stage menu when the Y or B controller button is pressed." alt="" coords="5,29,172,55"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="206,45,172,45,172,39,206,39"/>
+</map>

@@ -1,7 +1,0 @@
-<map id="ObservationManager::ObserverCoroutine" name="ObservationManager::ObserverCoroutine">
-<area shape="rect" id="Node000001" title="Free operant observation loop: every interval, credits the selected toy with play time and logs the c..." alt="" coords="5,23,164,63"/>
-<area shape="rect" id="Node000002" href="$classLogData.html#a63a64c80e2ed10104a751a2247781f2c" title="Writes a simulator event." alt="" coords="212,5,395,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,31,198,27,199,33,165,37"/>
-<area shape="rect" id="Node000003" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="229,55,378,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="165,49,215,55,214,60,164,55"/>
-</map>

@@ -1,14 +1,14 @@
 var classLogData =
 [
-    [ "Awake", "classLogData.html#a8bca0e03e89a4a05fccf3c0ad408d5e8", null ],
-    [ "WriteSimulator", "classLogData.html#a63a64c80e2ed10104a751a2247781f2c", null ],
-    [ "WriteUser", "classLogData.html#a5571297e84e01bccde16be04b02a96b9", null ],
-    [ "WriteTimer", "classLogData.html#a9c2e4faf0c58acb8237a1c538538aa20", null ],
-    [ "OnDestroy", "classLogData.html#a8e2b7a8a5f4a177372f1ccdaa8c3edee", null ],
-    [ "OnApplicationQuit", "classLogData.html#a0ab712e0253ed7d74306b76e3f0e0aa2", null ],
-    [ "writer", "classLogData.html#a26438e501eac400a38fb6d198fb695a2", null ],
-    [ "ci", "classLogData.html#a86efcb97de5e6ecae797694982ab83a5", null ],
-    [ "instance", "classLogData.html#a016614b15f974fcf96c4e26590f777e1", null ],
-    [ "isDupe", "classLogData.html#aab155e26eec158cfbcb660d8e9c5a0d2", null ],
-    [ "enableHeader", "classLogData.html#a9bb2f935dc87f172d6054e2e2ed5159b", null ]
+    [ "Awake", "classLogData.html#a72c5272485d7b5a4e0ef4a3f5d0f6ee8", null ],
+    [ "WriteSimulator", "classLogData.html#a93af1a6b7b3f8e3f9ec5fa0bfbf608e2", null ],
+    [ "WriteUser", "classLogData.html#a3ca20f44b581c31b2317095360cd05fd", null ],
+    [ "WriteTimer", "classLogData.html#a0a5ce3c5714fc932c891a90915f9c7e2", null ],
+    [ "OnDestroy", "classLogData.html#acd1f028b8daade511ae3f5df9762cdff", null ],
+    [ "OnApplicationQuit", "classLogData.html#a2fd9154d795fd0b6daa0d3f06445a70a", null ],
+    [ "writer", "classLogData.html#a9315f41426c16b3236f6f4bf28de29a7", null ],
+    [ "ci", "classLogData.html#a537d9331656dab4eb6f6761b499dfa02", null ],
+    [ "instance", "classLogData.html#a89dc9c0af96c032bba595efbfff8c6c9", null ],
+    [ "isDupe", "classLogData.html#ad2b9580145b483930656d8f2a836bec7", null ],
+    [ "enableHeader", "classLogData.html#a8b5885c9c42b609fa9e3a74351e8a82c", null ]
 ];

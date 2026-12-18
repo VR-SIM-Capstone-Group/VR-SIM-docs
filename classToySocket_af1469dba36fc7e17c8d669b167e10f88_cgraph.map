@@ -1,0 +1,5 @@
+<map id="ToySocket.takeToy" name="ToySocket.takeToy">
+<area shape="rect" id="Node000001" title="Clears this socket when its toy is removed." alt="" coords="5,5,147,31"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="195,5,340,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,15,181,15,181,21,147,21"/>
+</map>

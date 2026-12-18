@@ -1,7 +1,7 @@
 <map id="LogData" name="LogData">
-<area shape="rect" id="Node000001" title="Singleton log writer." alt="" coords="87,93,163,119"/>
+<area shape="rect" id="Node000001" title="Singleton log writer." alt="" coords="87,123,163,148"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,41,119,91,114,94,80,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,42,121,121,117,124,77,44"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="154,5,213,31"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="170,44,135,94,131,91,165,41"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,44,133,124,128,121,169,42"/>
 </map>

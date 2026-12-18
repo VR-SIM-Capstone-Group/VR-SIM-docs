@@ -1,0 +1,7 @@
+<map id="ToySelectionManager.PresessionExposure" name="ToySelectionManager.PresessionExposure">
+<area shape="rect" id="Node000001" title="Starts pre&#45;session exposure, or skips it and enables the assessment props and clipboard." alt="" coords="239,23,473,63"/>
+<area shape="rect" id="Node000002" href="$classToySelectionManager.html#a01560b6d1aff8d21d15c4cf76e22236a" title="No to pre&#45;session exposure." alt="" coords="7,5,189,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,33,189,30,190,24,225,28"/>
+<area shape="rect" id="Node000003" href="$classToySelectionManager.html#a178d3ddcc8a2dc79d028641da2aded85" title="Yes to pre&#45;session exposure." alt="" coords="5,55,191,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,58,191,61,191,56,225,53"/>
+</map>

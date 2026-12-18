@@ -1,0 +1,14 @@
+<map id="ToySelectionManager.FinishPreExposure" name="ToySelectionManager.FinishPreExposure">
+<area shape="rect" id="Node000001" title="Ends pre&#45;session exposure, returns the toy and enables the assessment." alt="" coords="5,85,208,125"/>
+<area shape="rect" id="Node000002" href="$classBlockToys.html#a52b4e37170bab9015985dba7e5a31cbd" title="Makes every toy ungrabbable while a tutorial runs (if blocking is enabled)." alt="" coords="256,5,491,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,82,255,41,290,31,292,36,257,46,152,87"/>
+<area shape="rect" id="Node000004" href="$classDataSheetManager.html#a2c47d3439de4b41c7f4688c9cdcb10fb" title="Logs a mistake if the sheet was not filled out, then hides the data sheet." alt="" coords="263,55,484,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="208,91,249,86,249,92,208,96"/>
+<area shape="rect" id="Node000005" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="591,91,737,116"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="208,104,256,105,491,105,578,103,578,108,491,110,256,110,208,109"/>
+<area shape="rect" id="Node000006" href="$classSimulationManager.html#a59dbc6919f1e9f07f155e3cec0a2faa7" title="Enables or disables the Start button." alt="" coords="271,170,475,210"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="171,122,298,163,296,168,169,127"/>
+<area shape="rect" id="Node000003" href="$classBlockToys.html#a5676e853cbc12b8dc3976eda5963a7c2" title="Makes every toy grabbable again." alt="" coords="539,5,789,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="491,15,525,15,525,21,491,21"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="485,83,578,92,577,98,484,89"/>
+</map>

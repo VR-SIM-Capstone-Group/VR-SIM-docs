@@ -1,0 +1,36 @@
+<map id="PairedChoiceManager.OrbChanged" name="PairedChoiceManager.OrbChanged">
+<area shape="rect" id="Node000001" title="Called by OrbSocket when an orb gains or loses a toy." alt="" coords="5,107,252,132"/>
+<area shape="rect" id="Node000002" href="$classPairUtil.html#a7139cfe65fcc39fa4eaa8edd5220ea1a" title="Checks, in any order, whether the placed items are exactly the two target items." alt="" coords="327,49,474,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,104,326,75,327,80,190,109"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#aea817c3f2d1f8e4c5a71d82b9d35f458" title="Shows a message in the floating prompt above the orbs." alt="" coords="300,99,501,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="252,117,286,117,286,122,252,122"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceTrial.html#af38b3663f137627fb3faabd91f822b55" title="Starts a trial for the given pair." alt="" coords="303,209,498,235"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="165,130,354,202,352,207,163,135"/>
+<area shape="rect" id="Node000004" href="$classPairPromptDisplay.html#ae7899564434cb9b4fe78e65120acf0ed" title="Sets the prompt text and shows it." alt="" coords="571,17,749,43"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="462,97,500,83,610,45,611,50,502,89,463,102"/>
+<area shape="rect" id="Node000005" href="$classPairPromptDisplay.html#a83637f9e6384679b3491b1eefd9cd403" title="Places the prompt above the midpoint of the orbs and turns it to face the camera while staying uprigh..." alt="" coords="844,5,1023,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="749,23,830,20,830,25,750,29"/>
+<area shape="rect" id="Node000007" href="$classPairedChoiceChild.html#a65ed3847cdf6134b55ebc4cc5abc8fc7" title="Clears the previous trial&#39;s choice." alt="" coords="549,209,771,235"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="498,219,536,219,536,225,498,225"/>
+<area shape="rect" id="Node000008" href="$classPairedChoiceTrial.html#aae587aa88fb73115e69461bc912dac57" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="565,269,755,295"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="457,232,592,264,590,269,456,237"/>
+<area shape="rect" id="Node000009" href="$classCalculatorManager.html#a5cc305284adda9115d2305c210545805" title="Opens the counters for the paired choice assessment after all 15 trials, with a total of 15." alt="" coords="837,55,1029,95"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="731,267,751,257,769,244,782,227,789,211,792,176,795,141,803,123,817,105,824,99,827,103,821,109,807,126,800,142,797,177,794,212,786,230,773,248,754,262,733,272"/>
+<area shape="rect" id="Node000013" href="$classPairedChoiceTrial.html#a9363a204700e35445a0c89952fd03e17" title="Finds the clipboard timer text owned by SimulationManager." alt="" coords="819,120,1048,145"/>
+<area shape="poly" id="edge9_Node000008_Node000013" title=" " alt="" coords="726,267,749,257,769,244,785,223,792,201,799,178,817,156,827,149,830,154,820,160,803,180,797,202,790,225,772,248,751,262,728,272"/>
+<area shape="rect" id="Node000014" href="$classObservationManager.html#a5244001335b1d437be9d548aecda412f" title="Logs the user&#39;s answer for a paired choice trial and resets the clipboard for the next one." alt="" coords="828,170,1039,210"/>
+<area shape="poly" id="edge10_Node000008_Node000014" title=" " alt="" coords="700,267,770,243,818,226,859,212,861,217,820,231,772,249,702,272"/>
+<area shape="rect" id="Node000015" href="$classLogData.html#a3ca20f44b581c31b2317095360cd05fd" title="Writes a user action." alt="" coords="1096,207,1241,232"/>
+<area shape="poly" id="edge17_Node000008_Node000015" title=" " alt="" coords="754,268,1082,227,1083,233,755,273"/>
+<area shape="rect" id="Node000016" href="$classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54" title="Called by PairedChoiceTrial when a trial ends." alt="" coords="828,285,1039,325"/>
+<area shape="poly" id="edge12_Node000008_Node000016" title=" " alt="" coords="755,287,814,292,814,297,755,292"/>
+<area shape="rect" id="Node000027" href="$classPairedChoiceTrial.html#a604cc60041a63c600bef739613603eea" title="Writes every stored trial record to the debug log." alt="" coords="824,349,1043,375"/>
+<area shape="poly" id="edge13_Node000008_Node000027" title=" " alt="" coords="696,292,819,334,856,344,855,349,818,339,694,297"/>
+<area shape="rect" id="Node000029" href="$classPairedChoiceTrial.html#a6dab79b1e1df7cec6aa4301c04cd239e" title="Writes elapsed time to the timer as mm:ss." alt="" coords="835,399,1031,424"/>
+<area shape="poly" id="edge14_Node000008_Node000029" title=" " alt="" coords="678,293,738,337,777,362,820,384,845,393,843,398,818,388,775,367,735,342,675,297"/>
+<area shape="rect" id="Node000030" href="$classObservationManager.html#ae2647f48c3db67ecfb94dd42c6411598" title="Prepares the clipboard for a paired choice trial: only the two offered toys can be tapped,..." alt="" coords="834,449,1033,489"/>
+<area shape="poly" id="edge15_Node000008_Node000030" title=" " alt="" coords="673,293,730,360,772,399,820,433,835,441,833,446,817,438,769,403,726,363,669,297"/>
+<area shape="rect" id="Node000031" href="$classResultsList.html#a554a9e0cf5ce25314aaee036f8eb3560" title="Fills one row per record, in trial order, then shows the screen." alt="" coords="859,513,1008,539"/>
+<area shape="poly" id="edge16_Node000008_Node000031" title=" " alt="" coords="669,294,688,334,720,390,764,449,791,476,820,498,846,511,844,516,817,503,787,480,760,453,716,393,683,337,664,296"/>
+<area shape="poly" id="edge11_Node000014_Node000015" title=" " alt="" coords="1039,200,1083,206,1082,211,1038,206"/>
+</map>

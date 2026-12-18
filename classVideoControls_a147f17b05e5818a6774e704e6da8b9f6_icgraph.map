@@ -1,5 +1,0 @@
-<map id="VideoControls::ResumeBackgroundAudio" name="VideoControls::ResumeBackgroundAudio">
-<area shape="rect" id="Node000001" title="Fades the background noise back in." alt="" coords="303,5,553,45"/>
-<area shape="rect" id="Node000002" href="$classVideoControls.html#a18db89f1f2eb0706f1986f637997f7d8" title="Closes the video and resumes the background noise." alt="" coords="5,13,255,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,28,255,28,255,23,289,23"/>
-</map>

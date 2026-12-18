@@ -1,0 +1,5 @@
+<map id="SimulationManager.VariableToyTransition" name="SimulationManager.VariableToyTransition">
+<area shape="rect" id="Node000001" title="Varies the timing of the child&#39;s move to a new toy so it does not line up exactly with the intervals." alt="" coords="5,5,211,45"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#ac1997ac48778474dd190731e4c26aaac" title="Sets a child animation trigger unless the child is told to stay at the table." alt="" coords="259,5,465,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,23,245,23,245,28,211,28"/>
+</map>

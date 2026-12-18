@@ -1,15 +1,15 @@
 var searchData=
 [
-  ['waitingfornextpair_0',['waitingForNextPair',['../classPairedChoiceChild.html#a630a0bd186aea483a7409901c5f8629e',1,'PairedChoiceChild']]],
-  ['waitingfortoy_1',['waitingForToy',['../classToySelectionManager.html#a0c2a24f84fd5c5b750903a8c5fa147dd',1,'ToySelectionManager']]],
-  ['walkthroughactive_2',['walkthroughActive',['../classControllerTutorial.html#addca0455ad22f576dc734b94ef83c837',1,'ControllerTutorial']]],
-  ['walkthroughenabled_3',['walkthroughEnabled',['../classControllerTutorial.html#aaaa250ad09d68a90b1ff33bd07e3aeb1',1,'ControllerTutorial']]],
-  ['walkthroughobjects_4',['walkthroughObjects',['../classControllerTutorial.html#a6e0df9afbd6e4674f43320d6083ca3e6',1,'ControllerTutorial']]],
-  ['walkthroughprops_5',['walkthroughProps',['../classGrabbingWalkthrough.html#afd34fba6bb12974136c796c83c61603b',1,'GrabbingWalkthrough']]],
-  ['wasactive_6',['wasActive',['../classToggleActive.html#a5030d16604b509779aae8285fc6571d5',1,'ToggleActive']]],
-  ['welcomecanvas_7',['welcomecanvas',['../classControllerTutorial.html#a1a8a702544855299824a4961a546a061',1,'ControllerTutorial::welcomeCanvas'],['../classInterviewManager.html#ae3d3e18bf6d980c2fd019a879f101ab5',1,'InterviewManager::welcomeCanvas'],['../classGrabbingWalkthrough.html#a030a911c6323bceb71b7d5430607340d',1,'GrabbingWalkthrough::welcomeCanvas']]],
-  ['welcometutorial_8',['welcomeTutorial',['../classModeManager.html#a816a4af16beb2be9a88eebb0f5c99d0e',1,'ModeManager']]],
-  ['willswitch_9',['willSwitch',['../classSimulationManager.html#a77c5d22399523ce90f1ef8af66608ea4',1,'SimulationManager']]],
-  ['writer_10',['writer',['../classLogData.html#a26438e501eac400a38fb6d198fb695a2',1,'LogData']]],
-  ['wrongcolor_11',['WrongColor',['../classResultRow.html#ac59e6e2acbe0bd1b94d19347e1772683',1,'ResultRow']]]
+  ['waitingfornextpair_0',['waitingForNextPair',['../classPairedChoiceChild.html#acfa81eaf26aa8205bdafdfdf596e2f59',1,'PairedChoiceChild']]],
+  ['waitingfortoy_1',['waitingForToy',['../classToySelectionManager.html#a16dcb3cfc4eaccc334d1620e7d27e84c',1,'ToySelectionManager']]],
+  ['walkthroughactive_2',['walkthroughActive',['../classControllerTutorial.html#a3d6defadb231b2b2f383eeb38875d5ca',1,'ControllerTutorial']]],
+  ['walkthroughenabled_3',['walkthroughEnabled',['../classControllerTutorial.html#a241b8e46353c4494166b8ef3393d4291',1,'ControllerTutorial']]],
+  ['walkthroughobjects_4',['walkthroughObjects',['../classControllerTutorial.html#a2a23b0463afc821027ef485c7570965d',1,'ControllerTutorial']]],
+  ['walkthroughprops_5',['walkthroughProps',['../classGrabbingWalkthrough.html#aae58dcd306f8cad7a3e3ec69f88a8019',1,'GrabbingWalkthrough']]],
+  ['wasactive_6',['wasActive',['../classToggleActive.html#a120d5f7257c085801e19067a11f5e4d7',1,'ToggleActive']]],
+  ['welcomecanvas_7',['welcomecanvas',['../classControllerTutorial.html#a07ffe2d65c1b8c5d20e8f712d87ee436',1,'ControllerTutorial.welcomeCanvas'],['../classInterviewManager.html#a7d8871b65067d3976d694a928eb3ddaf',1,'InterviewManager.welcomeCanvas'],['../classGrabbingWalkthrough.html#a73e1910c305f7387246db3df8649c918',1,'GrabbingWalkthrough.welcomeCanvas']]],
+  ['welcometutorial_8',['welcomeTutorial',['../classModeManager.html#aa5802fd3829ccce8ede401735ba3c6c9',1,'ModeManager']]],
+  ['willswitch_9',['willSwitch',['../classSimulationManager.html#adc483f721dcb74e23e33747a7a62b718',1,'SimulationManager']]],
+  ['writer_10',['writer',['../classLogData.html#a9315f41426c16b3236f6f4bf28de29a7',1,'LogData']]],
+  ['wrongcolor_11',['WrongColor',['../classResultRow.html#a8b80b26111862860256d8a43a5e80b62',1,'ResultRow']]]
 ];

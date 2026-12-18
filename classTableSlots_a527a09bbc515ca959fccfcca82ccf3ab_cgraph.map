@@ -1,0 +1,5 @@
+<map id="TableSlots.IsFull" name="TableSlots.IsFull">
+<area shape="rect" id="Node000001" title="Checks whether all six slots hold a toy." alt="" coords="5,5,132,31"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#a8e87e6f645e2d5d539964a57ba434fb7" title="Counts the filled slots." alt="" coords="180,5,345,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,15,166,15,166,21,132,21"/>
+</map>

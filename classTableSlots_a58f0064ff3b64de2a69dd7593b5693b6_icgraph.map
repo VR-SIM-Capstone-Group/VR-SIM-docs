@@ -1,0 +1,9 @@
+<map id="TableSlots.ReturnRoutine" name="TableSlots.ReturnRoutine">
+<area shape="rect" id="Node000001" title="Moves a toy back into its slot with physics frozen, then toggles the socket so it re&#45;grabs the toy." alt="" coords="796,13,981,38"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#ad9fef87c1c0557a13b7159381a530b37" title="Releases one item from whichever orb holds it and moves it back to its table slot." alt="" coords="515,13,748,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="782,28,748,28,748,23,782,23"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html#a97c944f2405a6ba4b4fb1f0aa18570f2" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="264,5,467,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="501,28,467,28,467,23,501,23"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceManager.html#a2d194a82c599597ba4e37ff3fc4adb54" title="Called by PairedChoiceTrial when a trial ends." alt="" coords="5,5,216,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="250,28,216,28,216,23,250,23"/>
+</map>
