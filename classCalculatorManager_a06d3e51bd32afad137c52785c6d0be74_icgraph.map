@@ -1,0 +1,13 @@
+<map id="CalculatorManager::ResetCounts" name="CalculatorManager::ResetCounts">
+<area shape="rect" id="Node000001" title="Sets every counter to zero." alt="" coords="596,37,749,77"/>
+<area shape="rect" id="Node000002" href="$classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3" title="Opens the counters for the original free operant assessment." alt="" coords="389,5,543,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="582,46,542,40,543,35,583,41"/>
+<area shape="rect" id="Node000004" href="$classCalculatorManager.html#aee6570655d7f33bf11ba68b0dc82fe83" title="Opens the counters for the paired choice assessment after all 15 trials, with a total of 15." alt="" coords="384,69,548,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="583,74,549,79,548,74,582,69"/>
+<area shape="rect" id="Node000003" href="$classStageDetect.html#a0f6af2443b06c75b4964a84951aecd2a" title="This script is only used in the case that data analysis is selected from the main scene." alt="" coords="195,13,336,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="376,28,336,28,336,23,376,23"/>
+<area shape="rect" id="Node000005" href="$classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1" title="Runs the play window while updating the clipboard timer, waits for the child to finish,..." alt="" coords="195,69,336,109"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="370,92,337,92,337,87,370,87"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceTrial.html#ae171b1e303b6f5e2be9416c2a92ceb33" title="Starts a trial for the given pair." alt="" coords="5,69,147,109"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="181,92,147,92,147,87,181,87"/>
+</map>

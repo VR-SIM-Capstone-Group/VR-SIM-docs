@@ -1,0 +1,11 @@
+<map id="ToySocket::placeToy" name="ToySocket::placeToy">
+<area shape="rect" id="Node000001" title="Records a toy placed in this socket." alt="" coords="5,42,157,67"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#ae43321c3a7aff7776eca88b79b4c2219" title="Shows the observation tutorial and blocks the toys in guided mode." alt="" coords="205,5,385,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,42,191,37,192,42,158,47"/>
+<area shape="rect" id="Node000005" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="221,70,370,95"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="158,62,207,68,207,74,157,67"/>
+<area shape="rect" id="Node000003" href="$classBlockToys.html#acaa59aa8f9179397f938e2a933484c78" title="Makes every toy ungrabbable while a tutorial runs (if blocking is enabled)." alt="" coords="433,13,672,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="385,23,419,23,419,28,385,28"/>
+<area shape="rect" id="Node000004" href="$classBlockToys.html#a46b65a3c9e2ca155704c5ada76e73c17" title="Makes every toy grabbable again." alt="" coords="720,13,975,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="672,23,706,23,706,28,672,28"/>
+</map>

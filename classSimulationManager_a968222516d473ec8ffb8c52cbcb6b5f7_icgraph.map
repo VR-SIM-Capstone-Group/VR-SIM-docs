@@ -1,0 +1,5 @@
+<map id="SimulationManager::SetStartButton" name="SimulationManager::SetStartButton">
+<area shape="rect" id="Node000001" title="Enables or disables the Start button." alt="" coords="215,5,372,45"/>
+<area shape="rect" id="Node000002" href="$classToySelectionManager.html#af9d7a41bb24649dee9e39a3af95ebd49" title="Ends pre&#45;session exposure, returns the toy and enables the assessment." alt="" coords="5,5,167,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,28,167,28,167,23,201,23"/>
+</map>

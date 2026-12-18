@@ -1,0 +1,8 @@
+<map id="LogData::WriteTimer" name="LogData::WriteTimer">
+<area shape="rect" id="Node000001" title="Writes a timer event." alt="" coords="416,42,573,67"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#ae29fb1dd478bb2737e1a0cfdc9b422a4" title="Ends the session automatically if the user does not stop it in time." alt="" coords="211,5,368,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="402,44,368,39,369,34,403,39"/>
+<area shape="rect" id="Node000003" href="$classSimulationManager.html#aeb43acb2374c98b022c77afeef66d01d" title="Updates the clipboard timer while a session runs and logs every 10 seconds." alt="" coords="5,35,163,75"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="402,59,368,60,211,60,163,59,163,54,211,55,368,55,402,54"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="197,41,163,46,163,41,197,36"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="SimulationManager::Exit" name="SimulationManager::Exit">
+<area shape="rect" id="Node000001" title="Logs the end of the session and quits." alt="" coords="5,5,188,31"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a63a64c80e2ed10104a751a2247781f2c" title="Writes a simulator event." alt="" coords="236,5,419,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,15,222,15,222,21,188,21"/>
+</map>

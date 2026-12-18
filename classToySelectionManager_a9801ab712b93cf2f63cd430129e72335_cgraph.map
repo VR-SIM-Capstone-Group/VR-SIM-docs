@@ -1,0 +1,7 @@
+<map id="ToySelectionManager::PresessionExposure" name="ToySelectionManager::PresessionExposure">
+<area shape="rect" id="Node000001" title="Starts pre&#45;session exposure, or skips it and enables the assessment props and clipboard." alt="" coords="5,5,167,45"/>
+<area shape="rect" id="Node000002" href="$classDataSheetManager.html#a33e99f37b12b74cbe3d6b6de9593aeab" title="Logs a mistake if the sheet was not filled out, then hides the data sheet." alt="" coords="215,5,441,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,23,201,23,201,28,167,28"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="489,13,639,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="442,23,476,23,476,28,442,28"/>
+</map>

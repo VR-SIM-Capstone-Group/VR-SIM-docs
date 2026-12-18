@@ -1,0 +1,26 @@
+var classObservationManager =
+[
+    [ "Entry", "classObservationManager_1_1Entry.html", "classObservationManager_1_1Entry" ],
+    [ "Update", "classObservationManager.html#af3f6af2e61ecb3ce11561f0512389824", null ],
+    [ "SetupTrial", "classObservationManager.html#ade28f21df6e9e84ac268747563b0e43e", null ],
+    [ "setObservationIndex", "classObservationManager.html#a0f7587e7b05a36ddc70c9cd4aef7e7b9", null ],
+    [ "printResults", "classObservationManager.html#a0ea50f5ae0f47c4e2757fd7b9ab510ff", null ],
+    [ "ObserverCoroutine", "classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791", null ],
+    [ "LogTrialResult", "classObservationManager.html#ab7a99791d3ee73d7f61c699570421496", null ],
+    [ "calculator", "classObservationManager.html#a4dbdea6994b11d19c46b15cee134e70f", null ],
+    [ "entries", "classObservationManager.html#abedb50d2f27dfd2c97d25b8217685342", null ],
+    [ "observationIndex", "classObservationManager.html#af486416c241bf9373784a52a7666155a", null ],
+    [ "buttons", "classObservationManager.html#aaa8f4398247aaeebe742c4937007e31a", null ],
+    [ "lastButton", "classObservationManager.html#a745e7f6fc410ec6499fdbfbe0c4672c7", null ],
+    [ "obseredResults", "classObservationManager.html#a1207f60b4ef5c910532275bf6b3e3478", null ],
+    [ "pencilSound", "classObservationManager.html#af691d5766678d49afb6dd2ea42770a9c", null ],
+    [ "ding", "classObservationManager.html#af3df9745339562809c60f99fae935a61", null ],
+    [ "simulationManager", "classObservationManager.html#a5065b08eaa37f4999f0ee6db305c26a7", null ],
+    [ "recordedEntry", "classObservationManager.html#adedd81c56314f791763cf4ac7a927b4a", null ],
+    [ "currentIndex", "classObservationManager.html#a12af45a79f45107a434ad440606e4e5c", null ],
+    [ "persistentSelection", "classObservationManager.html#a2053bcc4289a3f46b065ab430f64fe16", null ],
+    [ "cyclesCount", "classObservationManager.html#a4719e0d18fb872fbfd3370f8b09a7d3d", null ],
+    [ "trialMode", "classObservationManager.html#ac602c059dc8a08dfbef9fbfffff717bb", null ],
+    [ "choiceLocked", "classObservationManager.html#a7ca8a717b712a92c83f57890bf9006de", null ],
+    [ "offered", "classObservationManager.html#a53b703ae6786ea6728f4c0b6f008b223", null ]
+];

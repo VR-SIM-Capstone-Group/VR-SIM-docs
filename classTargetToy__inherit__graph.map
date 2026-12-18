@@ -1,0 +1,5 @@
+<map id="TargetToy" name="TargetToy">
+<area shape="rect" id="Node000001" title="Holds the chosen toy, its orb and the child&#39;s hand, shared by the Walk, PickUp and PutDown animation ..." alt="" coords="25,79,109,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,44,70,79,65,79,65,44"/>
+</map>

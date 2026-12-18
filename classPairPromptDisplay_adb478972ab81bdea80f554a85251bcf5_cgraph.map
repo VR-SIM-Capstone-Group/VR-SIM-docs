@@ -1,0 +1,5 @@
+<map id="PairPromptDisplay::Show" name="PairPromptDisplay::Show">
+<area shape="rect" id="Node000001" title="Sets the prompt text and shows it." alt="" coords="5,13,189,38"/>
+<area shape="rect" id="Node000002" href="$classPairPromptDisplay.html#a8229f393e769cfe8fd025c42e94219e9" title="Places the prompt above the midpoint of the orbs and turns it to face the camera while staying uprigh..." alt="" coords="237,5,387,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,23,223,23,223,28,190,28"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="SimulationManager::AddEntry" name="SimulationManager::AddEntry">
+<area shape="rect" id="Node000001" title="Adds a toy to the weighted choice table." alt="" coords="216,5,373,45"/>
+<area shape="rect" id="Node000002" href="$classToyManager.html#a329e06b58a5c383f89d2bfd8635cd8e0" title="Adds every selected toy to the simulation with its selection weight, using empty placeholders for unu..." alt="" coords="5,13,168,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,28,168,28,168,23,202,23"/>
+</map>

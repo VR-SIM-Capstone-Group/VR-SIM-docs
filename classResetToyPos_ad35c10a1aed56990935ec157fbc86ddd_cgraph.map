@@ -1,0 +1,5 @@
+<map id="ResetToyPos::OnCollisionEnter" name="ResetToyPos::OnCollisionEnter">
+<area shape="rect" id="Node000001" title="Resets the toy if it hits a boundary." alt="" coords="5,5,192,45"/>
+<area shape="rect" id="Node000002" href="$classResetToyPos.html#a56e4bb498c90b019645fb90cdda06080" title="Moves the toy back to its starting position and rotation." alt="" coords="240,13,411,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,23,226,23,226,28,192,28"/>
+</map>

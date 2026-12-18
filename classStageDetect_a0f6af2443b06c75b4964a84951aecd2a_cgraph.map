@@ -1,0 +1,18 @@
+<map id="StageDetect::Start" name="StageDetect::Start">
+<area shape="rect" id="Node000001" title="This script is only used in the case that data analysis is selected from the main scene." alt="" coords="5,85,147,111"/>
+<area shape="rect" id="Node000002" href="$classBlockToys.html#acaa59aa8f9179397f938e2a933484c78" title="Makes every toy ungrabbable while a tutorial runs (if blocking is enabled)." alt="" coords="195,5,433,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,83,194,47,246,32,247,37,196,53,107,88"/>
+<area shape="rect" id="Node000003" href="$classBlockToys.html#a46b65a3c9e2ca155704c5ada76e73c17" title="Makes every toy grabbable again." alt="" coords="481,31,736,56"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="147,88,470,55,471,60,147,93"/>
+<area shape="rect" id="Node000004" href="$classCalculatorManager.html#a79e3f499c5799c270e3009fd8c96c2c3" title="Opens the counters for the original free operant assessment." alt="" coords="237,106,391,146"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="147,104,224,113,223,118,146,109"/>
+<area shape="rect" id="Node000008" href="$classToySelectionManager.html#aba8fbe6b80816a22bca36c6760d4dfc0" title="Shows the toy selection prompt." alt="" coords="233,170,395,210"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="100,108,144,132,196,156,221,164,219,169,194,160,141,137,97,113"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="434,26,468,29,468,34,433,31"/>
+<area shape="rect" id="Node000005" href="$classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74" title="Sets every counter to zero." alt="" coords="532,81,685,121"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="391,117,518,106,518,111,391,122"/>
+<area shape="rect" id="Node000007" href="$classCalculatorManager.html#a8c93b557d83502afc9cddfc2b3aa91bb" title="Sets the total shown under every counter." alt="" coords="532,145,685,185"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="391,133,518,150,518,155,391,139"/>
+<area shape="rect" id="Node000006" href="$classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22" title="Sets one counter and its label." alt="" coords="784,81,937,121"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="685,98,770,98,770,103,685,103"/>
+</map>

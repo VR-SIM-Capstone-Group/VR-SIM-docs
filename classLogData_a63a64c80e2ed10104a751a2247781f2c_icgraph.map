@@ -1,0 +1,36 @@
+<map id="LogData::WriteSimulator" name="LogData::WriteSimulator">
+<area shape="rect" id="Node000001" title="Writes a simulator event." alt="" coords="741,273,924,298"/>
+<area shape="rect" id="Node000002" href="$classInterviewManager.html#a8ca678ddd7689e881a31ed9ecfd72636" title="Starts the interview, playing the guided intro video first when in guided mode." alt="" coords="467,5,673,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="821,261,803,217,776,162,739,106,717,81,692,59,672,48,675,43,695,55,721,77,743,103,781,159,808,215,826,259"/>
+<area shape="rect" id="Node000003" href="$classSimulationManager.html#aed26858933c1c6d25a955fa858ab6bf4" title="Stops the session, hides the props and opens the calculator." alt="" coords="491,69,649,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="815,262,766,192,732,155,692,124,648,105,650,100,695,119,735,151,771,189,820,259"/>
+<area shape="rect" id="Node000007" href="$classSimulationManager.html#a83ead26b8e1572545adf9f876af09184" title="Logs the end of the session and quits." alt="" coords="479,134,661,159"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="809,265,759,217,727,193,692,173,661,162,663,157,694,168,730,189,762,213,813,261"/>
+<area shape="rect" id="Node000008" href="$classStageManager.html#ac7760f373a89adc999f42f9d66672a73" title="Logs the end of the session and quits." alt="" coords="495,183,645,209"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="795,269,747,245,692,224,644,211,646,206,694,219,749,241,797,264"/>
+<area shape="rect" id="Node000009" href="$classObservationManager.html#a57f0d6a5c74918b84de42caf46bab791" title="Free operant observation loop: every interval, credits the selected toy with play time and logs the c..." alt="" coords="491,233,649,273"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="727,275,649,266,650,260,728,270"/>
+<area shape="rect" id="Node000013" href="$classChildInteractionManager.html#afd2be4b524977735ed27ccdc805d0782" title="Logs the chosen option and shows feedback: options 0 and 1 are appropriate, 2 and 3 are not." alt="" coords="479,297,661,337"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="728,301,662,309,661,304,727,295"/>
+<area shape="rect" id="Node000014" href="$classInterviewManager.html#a97f247157e2c921b6356d4a88de69ef5" title="Checks the selected questions." alt="" coords="211,380,399,420"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="798,307,750,331,694,352,618,370,539,384,399,398,399,393,539,379,617,365,693,347,748,326,796,302"/>
+<area shape="rect" id="Node000015" href="$classInterviewManager.html#a187dc562fbfdffca8daf6138e60d004a" title="Shows the caregiver&#39;s answers, naming the child&#39;s preferred and non&#45;preferred toys from InterviewData..." alt="" coords="447,413,693,438"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="811,310,760,353,728,376,694,396,640,415,639,410,692,391,725,372,757,349,807,306"/>
+<area shape="rect" id="Node000016" href="$classChildInteractionManager.html#a4c74e7759e2075dfaa95715ab486d35b" title="Replaces the prompt with the list of interaction options." alt="" coords="479,463,661,503"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="820,312,771,382,736,421,695,453,663,468,661,463,692,448,732,417,767,379,815,309"/>
+<area shape="rect" id="Node000017" href="$classStageManager.html#a12edb2ed5e5688d2b8de9b9a27b278bc" title="Starts the selected stage, loading its scene and giving guided&#45;mode feedback when stages are taken ou..." alt="" coords="474,527,666,553"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="826,312,809,357,782,413,744,470,721,495,695,517,668,531,665,526,692,512,717,491,740,466,777,410,804,355,821,310"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html#a83ea6d2a012d7dc2ab5e657e8f26520f" title="Ends the session." alt="" coords="226,47,383,87"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="478,84,384,76,384,71,478,79"/>
+<area shape="rect" id="Node000005" href="$classSimulationManager.html#ae29fb1dd478bb2737e1a0cfdc9b422a4" title="Ends the session automatically if the user does not stop it in time." alt="" coords="226,111,383,151"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="478,106,384,121,383,116,477,101"/>
+<area shape="rect" id="Node000006" href="$classSimulationManager.html#aeb43acb2374c98b022c77afeef66d01d" title="Updates the clipboard timer while a session runs and logs every 10 seconds." alt="" coords="5,111,163,151"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="212,133,163,133,163,128,212,128"/>
+<area shape="rect" id="Node000010" href="$classSimulationManager.html#a02b535b507b519fda7196b6185e545f4" title="Hides the toy shelf, prepares the observer and starts the timer and child behaviour." alt="" coords="226,233,383,273"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="477,256,383,256,383,251,477,251"/>
+<area shape="rect" id="Node000011" href="$classSimulationManager.html#ad221dfa55069d6282987421a465d2bad" title="Starts the session after the observation tutorial." alt="" coords="5,192,163,232"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="212,239,162,229,163,224,213,234"/>
+<area shape="rect" id="Node000012" href="$classSimulationManager.html#aa09dbdbe0ffbe771ac4a1d2969a8450e" title="Start button handler." alt="" coords="5,256,163,296"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="213,265,163,271,163,265,212,260"/>
+<area shape="poly" id="edge15_Node000015_Node000014" title=" " alt="" coords="433,415,398,412,399,406,433,410"/>
+</map>

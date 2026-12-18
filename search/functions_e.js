@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['randomizepositions_0',['RandomizePositions',['../classStageManager.html#a703c3ebe08306623f717882ffca80901',1,'StageManager']]],
+  ['readstick_1',['ReadStick',['../classVRThumbstickLocomotion.html#abf1a4f1465a94ada13db2c1b2f26a04b',1,'VRThumbstickLocomotion']]],
+  ['recenter_2',['Recenter',['../classRecenterButton.html#a193077e6badfd10c225c8929fcddff66',1,'RecenterButton']]],
+  ['refreshselectedtoys_3',['RefreshSelectedToys',['../classToySelectionManager.html#acb5b3446d007cf0a04dee6d7bf52d63c',1,'ToySelectionManager']]],
+  ['releaseroutine_4',['ReleaseRoutine',['../classOrbSocket.html#ae9754959dd15e2278fe2bbcbdc70383a',1,'OrbSocket']]],
+  ['releasetoy_5',['ReleaseToy',['../classOrbSocket.html#a42415fb96809a7ddb5988ca7aa2dd674',1,'OrbSocket']]],
+  ['removetoy_6',['RemoveToy',['../classToySelectionManager.html#a21ce2c60e830419e0411fea6c79d63ad',1,'ToySelectionManager']]],
+  ['resetcounts_7',['ResetCounts',['../classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74',1,'CalculatorManager']]],
+  ['resetitem_8',['ResetItem',['../classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29',1,'PairedChoiceManager']]],
+  ['resetpos_9',['resetPos',['../classResetClipboardPos.html#a3cacca25fd8db8dcbad3b190e426cf30',1,'ResetClipboardPos']]],
+  ['resetroutine_10',['ResetRoutine',['../classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608',1,'PairedChoiceManager']]],
+  ['resetrow_11',['ResetRow',['../classResultRow.html#a8d2a75d4e9fb2d1910a33aa44e8bb16e',1,'ResultRow']]],
+  ['resetsocketposition_12',['resetSocketPosition',['../classToySocket.html#a18624cbbaec4fba7e456710488f96008',1,'ToySocket']]],
+  ['resettoy_13',['ResetToy',['../classResetToyPos.html#a56e4bb498c90b019645fb90cdda06080',1,'ResetToyPos']]],
+  ['resetvolume_14',['ResetVolume',['../classBackgroundNoise.html#ada4df6ab1dedd69876c034ecabcf2e54',1,'BackgroundNoise']]],
+  ['resetwalkthrough_15',['ResetWalkthrough',['../classButtonWalkthrough.html#a90358541d745e2115b4e1eecb889959d',1,'ButtonWalkthrough']]],
+  ['restart_16',['restart',['../classSimulationManager.html#a91a5ee4a0f93c6298b24ef4c550053ae',1,'SimulationManager::Restart()'],['../classStageManager.html#a467073660f83141b5173bc0257486669',1,'StageManager::Restart()']]],
+  ['restartvideo_17',['RestartVideo',['../classVideoControls.html#a38840618e3ce6cb86cd36be4cefff4c7',1,'VideoControls']]],
+  ['resumebackgroundaudio_18',['ResumeBackgroundAudio',['../classVideoControls.html#a147f17b05e5818a6774e704e6da8b9f6',1,'VideoControls']]],
+  ['returnposition_19',['returnPosition',['../classToySocket.html#a62a43a6267799a620f5d8e84e2c53766',1,'ToySocket']]],
+  ['returnroutine_20',['ReturnRoutine',['../classTableSlots.html#a47ac74a3e66d17401e3dc759d947385a',1,'TableSlots']]],
+  ['returntocounters_21',['ReturnToCounters',['../classCalculatorManager.html#ab968ce04dc6367988930056875d1fbb1',1,'CalculatorManager']]],
+  ['run_22',['Run',['../classBuildQuest.html#ae524231b535e71649fefd9cfa1ae845b',1,'BuildQuest']]],
+  ['runtrial_23',['RunTrial',['../classPairedChoiceTrial.html#abdc7ddc88bf0d3ea69438da757883bc1',1,'PairedChoiceTrial']]]
+];

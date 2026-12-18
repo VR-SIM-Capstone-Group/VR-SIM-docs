@@ -1,0 +1,5 @@
+<map id="InterviewData::delayedStart" name="InterviewData::delayedStart">
+<area shape="rect" id="Node000001" title="Waits two seconds for toy probabilities to be set, then builds both lists." alt="" coords="207,5,412,31"/>
+<area shape="rect" id="Node000002" href="$classInterviewData.html#abcf27f7877b2c93d898658a8b4e980fd" title="Keeps this object across scenes and builds the toy lists after a short delay." alt="" coords="5,5,159,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+</map>

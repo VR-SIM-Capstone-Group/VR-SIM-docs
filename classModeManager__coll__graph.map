@@ -1,0 +1,16 @@
+<map id="ModeManager" name="ModeManager">
+<area shape="rect" id="Node000001" title="Singleton holding the selected training mode and control scheme, and showing the matching menus." alt="" coords="164,93,279,119"/>
+<area shape="rect" id="Node000004" href="$classControllerTutorial.html" title="Drives the opening walkthrough and toggles the controller reference canvases from the menu button." alt="" coords="98,211,233,236"/>
+<area shape="poly" id="edge8_Node000004_Node000001" title=" " alt="" coords="268,124,284,141,292,165,290,176,284,188,261,208,234,219,232,214,259,203,280,185,285,175,287,165,279,144,264,128"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="18,5,142,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,35,204,91,201,95,109,40"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="52,41,34,57,18,76,10,96,11,118,20,140,30,156,63,184,88,198,114,208,112,213,85,203,60,189,26,160,15,143,6,119,4,95,14,73,30,53,49,37"/>
+<area shape="rect" id="Node000006" href="$classButtonFlashing.html" title="Blinks a mesh on and off to show the user which controller button to press." alt="" coords="20,93,140,119"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="83,45,83,93,78,93,78,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="192,5,251,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,45,224,93,219,93,219,45"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="158,197,157,169,165,141,177,127,192,117,195,121,180,131,169,144,162,170,163,197"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="390,93,491,119"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="435,133,420,163,395,189,367,201,326,210,233,221,233,215,325,204,365,196,392,184,415,160,430,131"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="73,132,69,159,70,173,76,185,89,199,107,208,104,213,86,203,71,188,65,174,63,159,68,131"/>
+</map>

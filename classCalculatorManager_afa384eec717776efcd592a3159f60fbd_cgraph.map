@@ -1,0 +1,7 @@
+<map id="CalculatorManager::IncrementCount" name="CalculatorManager::IncrementCount">
+<area shape="rect" id="Node000001" title="Adds one to a counter, up to the limit." alt="" coords="5,37,159,77"/>
+<area shape="rect" id="Node000002" href="$classCalculatorManager.html#ac7158b8b0b635f4f0e11a9a02332a397" title="Gets the highest value a counter may reach." alt="" coords="207,5,360,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,43,193,37,194,42,159,48"/>
+<area shape="rect" id="Node000003" href="$classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22" title="Sets one counter and its label." alt="" coords="207,69,360,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,67,194,72,193,78,159,72"/>
+</map>

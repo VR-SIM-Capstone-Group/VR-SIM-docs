@@ -1,0 +1,5 @@
+<map id="OrbSocket" name="OrbSocket">
+<area shape="rect" id="Node000001" title="Wraps an XR socket so the paired choice assessment knows which item is offered on each side." alt="" coords="23,79,111,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,44,70,79,65,79,65,44"/>
+</map>

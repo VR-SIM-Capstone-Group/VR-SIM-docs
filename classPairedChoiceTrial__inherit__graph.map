@@ -1,0 +1,5 @@
+<map id="PairedChoiceTrial" name="PairedChoiceTrial">
+<area shape="rect" id="Node000001" title="Times each trial, collects the child&#39;s choice and the user&#39;s answer, and shows the results after all ..." alt="" coords="5,79,139,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="10,5,134,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,44,75,79,69,79,69,44"/>
+</map>

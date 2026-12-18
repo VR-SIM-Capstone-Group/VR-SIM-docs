@@ -1,0 +1,5 @@
+<map id="ModeManager::SetGuidedMode" name="ModeManager::SetGuidedMode">
+<area shape="rect" id="Node000001" title="Selects guided or explore mode and highlights the matching button." alt="" coords="5,5,232,31"/>
+<area shape="rect" id="Node000002" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="280,5,429,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,15,266,15,266,21,232,21"/>
+</map>

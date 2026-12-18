@@ -1,0 +1,7 @@
+<map id="StageTracker" name="StageTracker">
+<area shape="rect" id="Node000001" title="Singleton that persists across scenes with the current stage and completion flags." alt="" coords="72,93,177,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,41,119,91,114,94,80,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="154,5,213,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="170,44,135,94,131,91,165,41"/>
+</map>

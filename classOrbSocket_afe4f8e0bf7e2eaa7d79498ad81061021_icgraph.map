@@ -1,0 +1,7 @@
+<map id="OrbSocket::OnItemExited" name="OrbSocket::OnItemExited">
+<area shape="rect" id="Node000001" title="Clears the held item when a toy leaves the orb and notifies the manager." alt="" coords="216,31,401,56"/>
+<area shape="rect" id="Node000002" href="$classOrbSocket.html#a7f35997e94e1f9b1f1d813b963891706" title="Unsubscribes from the socket events." alt="" coords="5,5,168,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,34,168,30,169,25,203,29"/>
+<area shape="rect" id="Node000003" href="$classOrbSocket.html#af770085fb2b62ecdd3d953e66287d82e" title="Subscribes to the socket&#39;s select enter and exit events." alt="" coords="7,55,166,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="202,58,166,61,166,56,202,52"/>
+</map>

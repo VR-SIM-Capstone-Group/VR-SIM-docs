@@ -1,0 +1,16 @@
+<map id="PutDown" name="PutDown">
+<area shape="rect" id="Node000001" title="Detaches the toy from the child&#39;s hand and puts it back on its orb." alt="" coords="75,271,155,296"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,183,183,208"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,221,115,269,110,271,98,222"/>
+<area shape="rect" id="Node000003" href="$classTargetToy.html" title="Holds the chosen toy, its orb and the child&#39;s hand, shared by the Walk, PickUp and PutDown animation ..." alt="" coords="207,183,291,208"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,218,135,273,132,268,218,213"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="321,5,445,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="353,40,304,78,280,103,260,130,252,157,251,182,245,182,247,157,256,128,276,99,300,74,350,36"/>
+<area shape="rect" id="Node000005" href="$classOrbSocket.html" title="Wraps an XR socket so the paired choice assessment knows which item is offered on each side." alt="" coords="339,80,427,105"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="386,45,386,80,381,80,381,45"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceManager.html" title="Central controller for the paired stimulus assessment: pair order, prompts, validation and reset." alt="" coords="367,183,530,208"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="417,36,465,74,487,99,504,128,509,144,504,160,493,174,478,185,475,180,489,170,500,157,504,144,500,130,483,102,461,78,413,40"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="327,109,306,119,286,131,266,157,255,183,250,181,262,154,283,127,303,114,325,104"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="378,119,376,139,382,157,394,171,410,180,407,185,391,175,377,160,371,139,373,118"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="438,171,417,131,395,107,399,104,422,128,442,168"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ModeManager::Continue" name="ModeManager::Continue">
+<area shape="rect" id="Node000001" title="Confirms the mode." alt="" coords="5,31,187,56"/>
+<area shape="rect" id="Node000002" href="$classModeManager.html#a8b260ad3942d506f8f6dca41e48f555e" title="Shows the welcome tutorial video." alt="" coords="235,5,467,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,32,221,28,221,34,187,37"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="276,55,425,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,49,263,56,262,62,187,55"/>
+</map>

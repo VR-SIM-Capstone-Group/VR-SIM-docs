@@ -1,0 +1,5 @@
+<map id="SimulationManager::StartObservationTutorial" name="SimulationManager::StartObservationTutorial">
+<area shape="rect" id="Node000001" title="Shows the observation tutorial and blocks the toys in guided mode." alt="" coords="205,5,385,45"/>
+<area shape="rect" id="Node000002" href="$classToySocket.html#ac3926a2fd3e15bed68b252d8cd870425" title="Records a toy placed in this socket." alt="" coords="5,13,157,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,28,158,28,158,23,192,23"/>
+</map>

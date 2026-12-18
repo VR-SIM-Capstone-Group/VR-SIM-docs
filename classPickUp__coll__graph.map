@@ -1,0 +1,5 @@
+<map id="PickUp" name="PickUp">
+<area shape="rect" id="Node000001" title="Attaches the chosen toy to the child&#39;s hand partway through the pick&#45;up animation." alt="" coords="61,79,127,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,44,97,79,91,79,91,44"/>
+</map>

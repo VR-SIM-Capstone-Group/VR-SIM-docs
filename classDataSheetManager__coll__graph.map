@@ -1,0 +1,7 @@
+<map id="DataSheetManager" name="DataSheetManager">
+<area shape="rect" id="Node000001" title="Shows the data sheet step and records whether the user filled it out before the session." alt="" coords="53,93,199,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,41,120,91,116,94,81,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="153,5,219,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,44,137,94,132,91,168,41"/>
+</map>

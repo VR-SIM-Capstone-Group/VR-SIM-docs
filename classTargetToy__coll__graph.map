@@ -1,0 +1,24 @@
+<map id="TargetToy" name="TargetToy">
+<area shape="rect" id="Node000001" title="Holds the chosen toy, its orb and the child&#39;s hand, shared by the Walk, PickUp and PutDown animation ..." alt="" coords="13,183,97,208"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="251,5,375,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="237,22,189,27,137,37,86,55,40,82,22,99,11,116,9,135,15,158,24,170,37,181,33,185,20,174,10,160,3,136,6,114,18,95,36,78,84,50,136,32,188,21,236,16"/>
+<area shape="rect" id="Node000003" href="$classOrbSocket.html" title="Wraps an XR socket so the paired choice assessment knows which item is offered on each side." alt="" coords="182,80,270,105"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="290,42,242,82,238,78,287,38"/>
+<area shape="rect" id="Node000004" href="$classPairedChoiceManager.html" title="Central controller for the paired stimulus assessment: pair order, prompts, validation and reset." alt="" coords="318,183,481,208"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="389,28,475,49,511,62,535,78,549,98,555,119,553,139,541,161,517,175,480,185,478,180,515,170,537,157,548,138,550,119,544,101,531,82,509,67,473,54,388,34"/>
+<area shape="rect" id="Node000005" href="$classTableSlots.html" title="Tracks which toy is in each of the six table slots and returns toys to their slots after each trial." alt="" coords="50,80,138,105"/>
+<area shape="poly" id="edge7_Node000005_Node000002" title=" " alt="" coords="266,37,129,83,128,77,264,32"/>
+<area shape="rect" id="Node000007" href="$classPairedChoiceTrial.html" title="Times each trial, collects the child&#39;s choice and the user&#39;s answer, and shows the results after all ..." alt="" coords="394,271,527,296"/>
+<area shape="poly" id="edge10_Node000007_Node000002" title=" " alt="" coords="389,24,492,43,536,59,552,68,563,78,576,102,582,125,581,146,574,167,549,207,512,249,482,273,479,268,508,245,544,204,569,165,575,145,576,125,571,104,559,82,549,72,534,63,491,49,388,30"/>
+<area shape="rect" id="Node000027" href="$classPairPromptDisplay.html" title="World&#45;space TextMeshPro label that follows the orbs and turns to face the user." alt="" coords="295,80,437,105"/>
+<area shape="poly" id="edge14_Node000027_Node000002" title=" " alt="" coords="332,41,360,78,355,81,327,44"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,112,130,132,114,145,100,161,72,185,68,180,96,157,111,141,127,127,169,107"/>
+<area shape="poly" id="edge8_Node000004_Node000003" title=" " alt="" coords="226,119,229,139,239,157,251,165,269,172,318,182,317,188,268,177,248,170,235,160,224,141,221,120"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="349,180,310,161,292,147,275,131,242,108,245,103,278,127,295,143,313,156,352,175"/>
+<area shape="poly" id="edge11_Node000007_Node000004" title=" " alt="" coords="422,217,434,230,457,269,453,272,429,234,418,220"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="43,114,26,131,20,145,25,157,38,164,63,170,139,179,318,189,318,195,138,185,62,175,36,169,21,160,15,145,21,128,39,110"/>
+<area shape="poly" id="edge9_Node000004_Node000007" title=" " alt="" coords="415,265,398,248,393,227,394,208,399,208,398,227,403,245,419,262"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="462,80,521,105"/>
+<area shape="poly" id="edge12_Node000004_Node000013" title=" " alt="" coords="479,119,447,161,418,185,415,181,443,157,475,115"/>
+<area shape="poly" id="edge13_Node000004_Node000027" title=" " alt="" coords="377,118,398,182,393,184,372,120"/>
+</map>

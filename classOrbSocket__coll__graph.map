@@ -1,0 +1,40 @@
+<map id="OrbSocket" name="OrbSocket">
+<area shape="rect" id="Node000001" title="Wraps an XR socket so the paired choice assessment knows which item is offered on each side." alt="" coords="76,93,164,119"/>
+<area shape="rect" id="Node000003" href="$classPairedChoiceManager.html" title="Central controller for the paired stimulus assessment: pair order, prompts, validation and reset." alt="" coords="183,196,345,221"/>
+<area shape="poly" id="edge7_Node000003_Node000001" title=" " alt="" coords="112,132,108,152,114,170,124,178,140,185,183,195,182,200,138,190,121,183,110,174,103,153,107,131"/>
+<area shape="rect" id="Node000023" href="$classPairedChoiceChild.html" title="Makes the child&#39;s choice for each trial and animates the interaction with the chosen toy." alt="" coords="5,284,144,309"/>
+<area shape="poly" id="edge16_Node000023_Node000001" title=" " alt="" coords="109,132,104,144,92,183,84,223,78,284,73,284,79,222,87,182,99,142,104,129"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="391,5,515,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="382,36,298,57,259,72,165,97,163,92,258,67,297,52,381,31"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="429,41,400,66,373,95,359,116,352,135,343,153,327,174,292,198,289,194,324,170,339,151,347,133,355,114,369,92,397,62,425,37"/>
+<area shape="rect" id="Node000004" href="$classTableSlots.html" title="Tracks which toy is in each of the six table slots and returns toys to their slots after each trial." alt="" coords="211,93,299,119"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="387,37,330,57,297,76,270,95,267,91,295,71,328,52,385,32"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceTrial.html" title="Times each trial, collects the child&#39;s choice and the user&#39;s answer, and shows the results after all ..." alt="" coords="388,372,521,397"/>
+<area shape="poly" id="edge9_Node000006_Node000002" title=" " alt="" coords="529,24,600,34,671,50,702,60,726,73,743,87,749,104,749,298,743,316,725,331,699,343,667,354,594,370,522,380,521,375,593,365,666,349,697,339,722,326,738,313,744,298,744,105,739,90,723,77,700,65,670,55,599,39,529,29"/>
+<area shape="rect" id="Node000007" href="$classObservationManager.html" title="Records the user&#39;s observations from the clipboard buttons." alt="" coords="550,284,709,309"/>
+<area shape="poly" id="edge12_Node000007_Node000002" title=" " alt="" coords="530,23,563,32,596,45,626,65,649,92,660,118,665,145,663,200,650,250,637,285,632,283,645,248,658,200,660,145,655,119,644,95,622,69,594,50,561,37,528,29"/>
+<area shape="poly" id="edge14_Node000023_Node000002" title=" " alt="" coords="378,31,188,59,107,77,80,87,66,95,53,118,46,143,44,170,47,197,58,247,72,283,67,285,53,249,41,198,39,170,41,142,48,116,62,91,77,82,105,72,187,54,377,26"/>
+<area shape="rect" id="Node000024" href="$classResultsList.html" title="Fills the 15 result rows from the trial records and shows the results screen." alt="" coords="520,196,613,221"/>
+<area shape="poly" id="edge18_Node000024_Node000002" title=" " alt="" coords="522,32,575,55,600,71,622,92,637,111,645,131,645,151,636,173,622,188,606,198,603,194,619,184,631,171,640,150,640,132,632,114,618,95,597,75,573,59,520,37"/>
+<area shape="rect" id="Node000021" href="$classCalculatorManager.html" title="Manages the six toy counters, the Calculate/Submit button and the paired choice summary screen." alt="" coords="517,460,662,485"/>
+<area shape="poly" id="edge21_Node000021_Node000002" title=" " alt="" coords="530,20,614,28,702,43,740,54,771,67,792,84,800,104,800,386,797,408,787,425,772,440,753,451,709,466,662,473,662,467,708,461,751,446,769,436,783,422,791,406,795,386,795,105,788,87,768,72,738,59,701,49,614,34,529,26"/>
+<area shape="rect" id="Node000026" href="$classPairPromptDisplay.html" title="World&#45;space TextMeshPro label that follows the orbs and turns to face the user." alt="" coords="382,93,525,119"/>
+<area shape="poly" id="edge26_Node000026_Node000002" title=" " alt="" coords="456,45,456,93,451,93,451,45"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="218,193,184,174,152,147,128,121,132,117,155,143,187,170,220,188"/>
+<area shape="poly" id="edge10_Node000006_Node000003" title=" " alt="" coords="264,235,265,272,270,291,279,308,302,330,329,348,359,361,388,370,387,375,357,366,327,352,299,334,275,311,265,293,260,273,258,235"/>
+<area shape="poly" id="edge15_Node000023_Node000003" title=" " alt="" coords="170,218,133,229,100,247,87,265,80,285,75,283,82,263,97,243,131,224,168,213"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="257,132,259,172,263,195,258,196,253,172,251,133"/>
+<area shape="rect" id="Node000005" href="$classTableSlots_1_1Slot.html" title="One numbered slot and its XR socket." alt="" coords="161,5,282,31"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="233,43,253,92,248,94,228,45"/>
+<area shape="poly" id="edge8_Node000003_Node000006" title=" " alt="" coords="430,364,275,223,278,219,433,360"/>
+<area shape="poly" id="edge23_Node000021_Node000006" title=" " alt="" coords="500,400,536,419,561,439,581,458,577,462,558,443,533,424,498,405"/>
+<area shape="poly" id="edge11_Node000006_Node000007" title=" " alt="" coords="584,316,539,336,473,374,471,369,536,331,582,312"/>
+<area shape="poly" id="edge22_Node000021_Node000007" title=" " alt="" coords="626,323,595,460,589,459,621,322"/>
+<area shape="poly" id="edge13_Node000006_Node000023" title=" " alt="" coords="114,312,160,330,210,345,303,364,388,375,387,380,302,369,209,351,158,335,112,317"/>
+<area shape="poly" id="edge17_Node000006_Node000024" title=" " alt="" coords="530,230,497,254,469,285,460,307,456,331,456,371,451,371,451,331,455,306,464,283,493,250,527,226"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="549,93,608,119"/>
+<area shape="poly" id="edge24_Node000003_Node000012" title=" " alt="" coords="538,126,496,145,470,161,442,174,394,189,346,199,345,194,393,184,440,170,467,156,493,140,536,121"/>
+<area shape="poly" id="edge19_Node000024_Node000012" title=" " alt="" coords="573,132,571,143,569,196,563,196,565,142,568,131"/>
+<area shape="poly" id="edge20_Node000006_Node000021" title=" " alt="" coords="503,463,482,453,463,438,453,418,451,398,457,397,459,416,467,434,484,448,505,458"/>
+<area shape="poly" id="edge25_Node000003_Node000026" title=" " alt="" coords="418,127,391,145,376,160,360,174,306,198,304,194,357,170,372,156,388,141,416,123"/>
+</map>

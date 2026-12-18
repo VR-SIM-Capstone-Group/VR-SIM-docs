@@ -1,0 +1,7 @@
+<map id="OrbSocket::OnEnable" name="OrbSocket::OnEnable">
+<area shape="rect" id="Node000001" title="Subscribes to the socket&#39;s select enter and exit events." alt="" coords="5,31,164,56"/>
+<area shape="rect" id="Node000002" href="$classOrbSocket.html#a8c720c711188023fbb49560f53fe6f05" title="Records the item placed in the orb and notifies the manager." alt="" coords="212,5,407,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,32,198,28,199,33,165,37"/>
+<area shape="rect" id="Node000003" href="$classOrbSocket.html#afe4f8e0bf7e2eaa7d79498ad81061021" title="Clears the held item when a toy leaves the orb and notifies the manager." alt="" coords="217,55,402,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="165,49,203,53,203,59,164,54"/>
+</map>

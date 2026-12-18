@@ -1,0 +1,24 @@
+<map id="PairedChoiceManager::ResetRoutine" name="PairedChoiceManager::ResetRoutine">
+<area shape="rect" id="Node000001" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="5,97,168,137"/>
+<area shape="rect" id="Node000002" href="$classOrbSocket.html#ade27dd59e6398226386ed08c28843820" title="Turns the socket back on after its toy has been moved away." alt="" coords="216,5,399,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,94,161,66,215,40,235,32,237,37,217,44,164,71,119,99"/>
+<area shape="rect" id="Node000003" href="$classTableSlots.html#a50ea0ad04a637be5d1d4ca21906ba3c6" title="Gets the toy in a slot." alt="" coords="237,55,378,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,96,236,80,237,86,169,101"/>
+<area shape="rect" id="Node000004" href="$classTableSlots.html#a2726fdaba3ecd9a5c3299c6096809564" title="Checks whether all six slots hold a toy." alt="" coords="242,104,373,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="169,114,228,114,228,119,169,119"/>
+<area shape="rect" id="Node000006" href="$classPairedChoiceManager.html#a6058d9925a6abb0fe8372c6f01005d29" title="Releases one item from whichever orb holds it and moves it back to its table slot." alt="" coords="226,154,389,194"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="165,134,217,148,216,153,164,139"/>
+<area shape="rect" id="Node000009" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="693,212,843,237"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="114,135,160,170,217,204,279,232,329,250,380,262,447,273,546,284,590,282,645,273,690,259,731,241,733,246,692,264,646,278,590,287,546,289,446,278,379,267,327,255,277,237,215,208,157,174,110,139"/>
+<area shape="rect" id="Node000005" href="$classTableSlots.html#acd52184474648f01f81b508ff822e955" title="Counts the filled slots." alt="" coords="461,21,631,47"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="363,101,397,89,421,73,445,57,468,48,470,53,448,62,424,77,400,94,365,106"/>
+<area shape="rect" id="Node000007" href="$classPairedChoiceManager.html#ab6ebfd9a11f15be7b8862b71c725f95c" title="Finds the toy whose ItemIdentity has the given number." alt="" coords="465,71,627,111"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="362,151,446,121,468,113,470,118,448,126,364,156"/>
+<area shape="rect" id="Node000008" href="$classOrbSocket.html#ae9754959dd15e2278fe2bbcbdc70383a" title="Turns the socket off, drops its toy and waits two physics steps so the release has taken effect." alt="" coords="447,136,645,161"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="389,163,433,158,433,163,390,168"/>
+<area shape="poly" id="edge11_Node000006_Node000009" title=" " alt="" coords="389,180,680,212,679,218,389,186"/>
+<area shape="rect" id="Node000010" href="$classTableSlots.html#a47ac74a3e66d17401e3dc759d947385a" title="Moves a toy back into its slot with physics frozen, then toggles the socket so it re&#45;grabs the toy." alt="" coords="451,237,641,263"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="372,192,493,231,491,236,370,197"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="588,159,646,178,721,205,719,210,644,183,587,164"/>
+<area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="641,237,679,232,680,237,641,242"/>
+</map>

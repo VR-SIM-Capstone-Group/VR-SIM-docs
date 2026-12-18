@@ -1,0 +1,53 @@
+<map id="ObservationManager" name="ObservationManager">
+<area shape="rect" id="Node000001" title="Records the user&#39;s observations from the clipboard buttons." alt="" coords="559,230,717,255"/>
+<area shape="rect" id="Node000004" href="$classSimulationManager.html" title="Runs the free operant session and its results screens." alt="" coords="897,517,1046,542"/>
+<area shape="poly" id="edge17_Node000004_Node000001" title=" " alt="" coords="731,242,812,251,846,259,870,270,887,305,916,377,968,515,963,517,911,379,883,307,866,274,844,264,811,256,731,248"/>
+<area shape="rect" id="Node000016" href="$classCalculatorManager.html" title="Manages the six toy counters, the Calculate/Submit button and the paired choice summary screen." alt="" coords="1280,199,1425,225"/>
+<area shape="poly" id="edge28_Node000016_Node000001" title=" " alt="" coords="726,226,741,224,891,214,1041,209,1280,208,1280,213,1041,214,891,219,742,229,727,231"/>
+<area shape="rect" id="Node000017" href="$classPairedChoiceTrial.html" title="Times each trial, collects the child&#39;s choice and the user&#39;s answer, and shows the results after all ..." alt="" coords="1561,137,1695,162"/>
+<area shape="poly" id="edge33_Node000017_Node000001" title=" " alt="" coords="678,222,741,201,783,194,816,192,892,189,1180,166,1468,149,1561,147,1561,152,1468,155,1180,172,892,195,816,197,783,199,742,207,680,227"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,454,129,479"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,440,102,400,137,351,182,303,208,283,236,266,276,249,318,237,404,224,487,222,559,228,558,233,487,228,405,229,319,242,278,254,239,270,211,287,186,307,141,354,107,403,83,443"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="143,474,407,505,573,520,741,529,896,529,896,535,741,535,573,525,407,511,143,480"/>
+<area shape="rect" id="Node000008" href="$classStageManager.html" title="Shows the stage menu, starts the chosen stage and handles Exit and Restart." alt="" coords="580,601,696,626"/>
+<area shape="poly" id="edge9_Node000008_Node000002" title=" " alt="" coords="102,484,154,508,210,526,259,537,343,549,428,558,535,579,600,598,599,603,534,584,427,563,342,554,258,542,209,531,152,513,100,489"/>
+<area shape="rect" id="Node000009" href="$classModeManager.html" title="Singleton holding the selected training mode and control scheme, and showing the matching menus." alt="" coords="259,587,374,613"/>
+<area shape="poly" id="edge11_Node000009_Node000002" title=" " alt="" coords="87,489,116,524,155,555,207,578,260,591,258,596,205,583,152,560,113,528,83,493"/>
+<area shape="rect" id="Node000013" href="$classStageTracker.html" title="Singleton that persists across scenes with the current stage and completion flags." alt="" coords="264,663,369,689"/>
+<area shape="poly" id="edge14_Node000013_Node000002" title=" " alt="" coords="77,492,86,525,102,565,124,604,155,637,180,652,208,663,264,673,263,678,207,668,178,657,152,641,120,607,97,567,81,527,71,493"/>
+<area shape="rect" id="Node000014" href="$classToyManager.html" title="Passes the selected toys and their probabilities to SimulationManager." alt="" coords="1302,711,1403,737"/>
+<area shape="poly" id="edge19_Node000014_Node000002" title=" " alt="" coords="73,493,78,541,92,601,117,664,134,693,155,718,193,753,229,780,264,799,299,812,336,819,377,824,476,825,973,825,1024,823,1076,815,1176,790,1262,760,1323,734,1326,739,1264,765,1178,795,1077,820,1025,828,973,831,476,831,377,829,335,825,297,817,261,804,226,784,190,757,151,722,130,696,112,666,87,603,73,542,67,494"/>
+<area shape="rect" id="Node000015" href="$classChildInteractionManager.html" title="Shows the interaction prompt and options, and gives positive or corrective feedback on the user&#39;s cho..." alt="" coords="1261,495,1444,521"/>
+<area shape="poly" id="edge23_Node000015_Node000002" title=" " alt="" coords="71,440,93,353,112,297,137,241,170,189,210,145,233,128,258,115,286,107,315,104,806,104,852,109,908,124,970,146,1035,173,1155,236,1204,268,1239,298,1280,350,1313,406,1336,458,1350,494,1345,496,1331,460,1308,409,1276,353,1235,302,1200,272,1152,240,1032,178,968,151,907,129,851,115,806,109,315,109,287,112,260,120,236,133,213,149,174,192,142,244,117,299,98,354,76,441"/>
+<area shape="poly" id="edge27_Node000016_Node000002" title=" " alt="" coords="68,440,74,386,89,314,113,236,130,198,151,163,185,115,218,81,238,69,260,60,315,53,806,53,879,57,935,71,988,95,1052,133,1064,144,1076,155,1156,175,1280,197,1279,203,1155,180,1073,160,1061,148,1049,137,986,100,933,76,878,63,806,59,315,59,261,65,240,74,222,85,189,119,156,165,135,201,118,238,94,316,80,387,73,441"/>
+<area shape="poly" id="edge32_Node000017_Node000002" title=" " alt="" coords="66,440,70,377,83,291,108,197,127,151,151,108,184,61,218,28,238,17,260,9,315,3,1354,3,1396,7,1437,18,1477,35,1513,55,1575,99,1616,135,1612,139,1572,103,1511,60,1474,40,1436,23,1395,12,1354,8,315,8,261,14,240,22,221,33,188,65,156,111,132,153,113,199,88,293,76,378,72,441"/>
+<area shape="rect" id="Node000026" href="$classBlockToys.html" title="Switches the toys&#39; interaction layers off and back on." alt="" coords="434,446,521,471"/>
+<area shape="poly" id="edge36_Node000026_Node000002" title=" " alt="" coords="143,463,434,457,434,462,143,468"/>
+<area shape="rect" id="Node000003" href="$classObservationManager_1_1Entry.html" title="Observed play time for one toy (free operant assessment)." alt="" coords="237,280,396,320"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="409,291,471,284,534,273,603,253,604,258,535,279,472,290,410,297"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="957,506,922,438,897,401,866,367,835,344,807,331,777,320,740,304,659,258,662,253,743,299,779,316,809,326,838,339,870,363,901,398,927,436,962,503"/>
+<area shape="poly" id="edge21_Node000014_Node000004" title=" " alt="" coords="1034,543,1157,578,1239,606,1273,630,1303,659,1344,709,1340,713,1299,663,1269,635,1236,610,1155,583,1033,548"/>
+<area shape="poly" id="edge24_Node000015_Node000004" title=" " alt="" coords="1060,529,1075,529,1156,532,1237,529,1301,518,1302,523,1238,535,1156,538,1075,535,1060,534"/>
+<area shape="poly" id="edge29_Node000016_Node000004" title=" " alt="" coords="1015,509,1074,484,1122,468,1160,459,1196,446,1236,418,1258,395,1278,369,1310,314,1332,262,1345,224,1350,226,1337,264,1315,316,1282,372,1262,398,1239,422,1199,451,1162,464,1123,474,1076,489,1017,514"/>
+<area shape="rect" id="Node000005" href="$classSimulationManager_1_1Entry.html" title="A toy in the session with its cumulative selection weight and play time." alt="" coords="559,423,717,463"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="697,465,742,481,822,501,897,516,896,521,821,507,741,487,695,470"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="605,326,671,351"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="662,360,698,392,743,422,776,434,805,437,834,441,869,452,920,483,958,514,954,518,916,487,867,457,833,446,804,443,775,439,740,426,695,396,659,364"/>
+<area shape="poly" id="edge30_Node000016_Node000006" title=" " alt="" coords="683,320,741,303,848,282,996,259,1279,219,1280,224,997,264,849,287,742,308,685,325"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="38,723,97,749"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="111,743,247,767,340,777,444,781,552,776,662,759,716,745,769,727,819,705,866,678,902,646,930,608,950,571,963,541,968,543,955,573,935,611,906,650,870,682,821,710,771,732,718,750,663,764,553,781,444,786,340,782,247,772,110,749"/>
+<area shape="poly" id="edge12_Node000009_Node000007" title=" " alt="" coords="97,713,152,679,286,611,289,615,155,684,100,718"/>
+<area shape="poly" id="edge15_Node000013_Node000007" title=" " alt="" coords="110,723,263,686,264,691,111,728"/>
+<area shape="poly" id="edge20_Node000014_Node000007" title=" " alt="" coords="90,758,127,797,181,842,211,861,245,877,279,888,315,892,973,892,1050,893,1110,890,1168,876,1236,844,1271,820,1301,789,1341,735,1346,739,1305,793,1274,824,1239,849,1169,881,1111,895,1050,898,973,897,315,897,278,893,243,882,209,866,177,846,124,801,86,761"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="710,614,787,610,828,604,867,594,916,568,954,540,957,545,919,573,869,598,829,609,788,616,710,620"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="388,598,535,603,580,606,579,611,535,608,388,603"/>
+<area shape="poly" id="edge25_Node000015_Node000009" title=" " alt="" coords="352,617,385,632,421,644,478,652,574,660,831,672,966,674,1088,673,1182,667,1215,661,1236,655,1257,642,1276,626,1307,588,1330,550,1344,520,1349,522,1335,552,1311,591,1280,630,1260,646,1238,660,1216,667,1183,672,1088,678,966,680,831,677,573,665,477,657,419,649,383,637,350,622"/>
+<area shape="poly" id="edge16_Node000004_Node000013" title=" " alt="" coords="383,673,501,669,642,661,775,645,828,633,867,619,895,601,920,580,958,541,962,544,924,584,898,606,869,624,829,638,775,650,642,666,501,675,383,678"/>
+<area shape="poly" id="edge13_Node000008_Node000013" title=" " alt="" coords="382,661,579,622,580,627,383,666"/>
+<area shape="poly" id="edge18_Node000004_Node000014" title=" " alt="" coords="1288,711,1184,678,1128,654,1073,625,1020,584,982,544,986,541,1024,580,1076,620,1130,649,1186,673,1290,706"/>
+<area shape="poly" id="edge22_Node000004_Node000015" title=" " alt="" coords="1247,510,1075,517,1046,520,1046,515,1074,512,1247,505"/>
+<area shape="poly" id="edge26_Node000004_Node000016" title=" " alt="" coords="1333,237,1291,279,1239,322,1194,347,1156,361,1118,375,1076,402,1046,431,1019,463,982,518,978,515,1015,460,1042,428,1073,398,1116,370,1154,356,1192,342,1236,318,1288,275,1329,233"/>
+<area shape="poly" id="edge34_Node000017_Node000016" title=" " alt="" coords="1422,194,1571,160,1572,165,1423,199"/>
+<area shape="poly" id="edge31_Node000016_Node000017" title=" " alt="" coords="1605,174,1575,196,1538,213,1481,223,1426,224,1426,218,1481,218,1537,208,1572,191,1601,169"/>
+<area shape="poly" id="edge35_Node000004_Node000026" title=" " alt="" coords="523,474,559,487,649,505,740,516,897,526,896,531,740,521,648,510,558,492,521,479"/>
+</map>

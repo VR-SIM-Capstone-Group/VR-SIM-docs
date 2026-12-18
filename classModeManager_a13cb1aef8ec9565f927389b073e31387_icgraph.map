@@ -1,0 +1,7 @@
+<map id="ModeManager::ShowModeSelect" name="ModeManager::ShowModeSelect">
+<area shape="rect" id="Node000001" title="Shows the guided/explore mode menu." alt="" coords="287,42,521,67"/>
+<area shape="rect" id="Node000002" href="$classControllerTutorial.html#a98066039761ea6252a908de1d117f976" title="Closes the welcome screen and shows the guided/explore mode menu." alt="" coords="55,5,189,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,44,189,35,190,30,274,38"/>
+<area shape="rect" id="Node000003" href="$classModeManager.html#a9481feb8a462f76072e72c52e115299d" title="Selects desktop or VR controls, shows the matching objects and starts the controller tutorial." alt="" coords="5,70,239,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="274,70,239,74,239,68,273,65"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="PickUp::OnStateUpdate" name="PickUp::OnStateUpdate">
+<area shape="rect" id="Node000001" title="About a third of the way through the animation, releases the toy from its orb and attaches it to the ..." alt="" coords="5,5,180,31"/>
+<area shape="rect" id="Node000002" href="$classOrbSocket.html#a42415fb96809a7ddb5988ca7aa2dd674" title="Turns the socket off and forces it to drop its toy, so the orb cannot grab the toy back from the chil..." alt="" coords="228,5,399,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,15,215,15,215,21,180,21"/>
+</map>

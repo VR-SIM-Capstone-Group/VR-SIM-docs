@@ -1,0 +1,9 @@
+<map id="CalculatorManager::EnableCalculator" name="CalculatorManager::EnableCalculator">
+<area shape="rect" id="Node000001" title="Opens the counters for the original free operant assessment." alt="" coords="5,37,159,77"/>
+<area shape="rect" id="Node000002" href="$classCalculatorManager.html#a06d3e51bd32afad137c52785c6d0be74" title="Sets every counter to zero." alt="" coords="207,5,360,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,43,193,37,194,42,159,48"/>
+<area shape="rect" id="Node000004" href="$classCalculatorManager.html#a8c93b557d83502afc9cddfc2b3aa91bb" title="Sets the total shown under every counter." alt="" coords="207,69,360,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="159,67,194,72,193,78,159,72"/>
+<area shape="rect" id="Node000003" href="$classCalculatorManager.html#a878bb7a4fd5edeb33700d0b1cf459e22" title="Sets one counter and its label." alt="" coords="408,5,561,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="360,23,394,23,394,28,360,28"/>
+</map>

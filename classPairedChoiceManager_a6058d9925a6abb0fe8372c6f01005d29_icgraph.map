@@ -1,0 +1,5 @@
+<map id="PairedChoiceManager::ResetItem" name="PairedChoiceManager::ResetItem">
+<area shape="rect" id="Node000001" title="Releases one item from whichever orb holds it and moves it back to its table slot." alt="" coords="216,5,379,45"/>
+<area shape="rect" id="Node000002" href="$classPairedChoiceManager.html#a01d22c9c4359ebf2c29ef62445625608" title="Waits for the child to put the toy down, returns both toys to their slots, re&#45;enables the orbs and pr..." alt="" coords="5,5,168,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,28,168,28,168,23,202,23"/>
+</map>

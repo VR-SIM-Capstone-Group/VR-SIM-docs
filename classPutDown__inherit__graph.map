@@ -1,0 +1,5 @@
+<map id="PutDown" name="PutDown">
+<area shape="rect" id="Node000001" title="Detaches the toy from the child&#39;s hand and puts it back on its orb." alt="" coords="54,79,134,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,44,97,79,91,79,91,44"/>
+</map>

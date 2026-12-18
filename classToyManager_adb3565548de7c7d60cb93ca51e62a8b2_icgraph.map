@@ -1,0 +1,5 @@
+<map id="ToyManager::DisableUnsusedSockets" name="ToyManager::DisableUnsusedSockets">
+<area shape="rect" id="Node000001" title="Hides sockets that have no toy." alt="" coords="211,5,425,45"/>
+<area shape="rect" id="Node000002" href="$classSimulationManager.html#aa09dbdbe0ffbe771ac4a1d2969a8450e" title="Start button handler." alt="" coords="5,5,163,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,28,163,28,163,23,197,23"/>
+</map>

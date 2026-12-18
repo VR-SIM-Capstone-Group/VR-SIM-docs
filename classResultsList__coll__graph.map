@@ -1,0 +1,11 @@
+<map id="ResultsList" name="ResultsList">
+<area shape="rect" id="Node000001" title="Fills the 15 result rows from the trial records and shows the results screen." alt="" coords="87,225,181,251"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,44,67,100,71,131,79,162,100,197,123,223,119,227,95,200,74,164,66,132,62,100,62,44"/>
+<area shape="rect" id="Node000003" href="$classResultRow.html" title="Colors six cells for one trial: white for the offered items, green for the child&#39;s choice and red for..." alt="" coords="89,137,179,163"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="78,43,91,76,108,112,125,135,121,138,104,115,86,79,73,45"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="137,177,137,225,131,225,131,177"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="179,5,238,31"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="220,43,222,54,226,84,222,114,206,162,177,203,152,227,148,223,173,200,201,159,217,113,220,84,217,55,214,44"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="167,32,150,42,136,56,128,76,127,98,133,137,128,138,121,99,123,75,132,53,147,38,165,28"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="RotateChildRight" name="RotateChildRight">
+<area shape="rect" id="Node000001" title="Rotates the child 90 degrees right when the turn animation ends." alt="" coords="28,79,160,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,44,97,79,91,79,91,44"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="TableSlots::Awake" name="TableSlots::Awake">
+<area shape="rect" id="Node000001" title="Subscribes to every slot socket&#39;s select enter and exit events." alt="" coords="5,31,144,56"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#ad0b73b85502dee2002eb4b132aa5ac37" title="Records a toy in a slot and gives it that slot&#39;s item number." alt="" coords="192,5,379,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,32,178,28,179,33,144,38"/>
+<area shape="rect" id="Node000004" href="$classTableSlots.html#a61e8d43a6d45007d8aa056229a746941" title="Clears a slot when the recorded toy leaves it." alt="" coords="197,55,374,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="144,49,183,53,182,58,144,54"/>
+<area shape="rect" id="Node000003" href="$classLogData.html#a5571297e84e01bccde16be04b02a96b9" title="Writes a user action." alt="" coords="427,31,576,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="379,26,413,30,412,36,379,32"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="374,55,413,50,413,56,374,60"/>
+</map>

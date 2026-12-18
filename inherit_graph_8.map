@@ -1,0 +1,15 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,129,183,155"/>
+<area shape="rect" id="Node000001" href="$classPickUp.html" title="Attaches the chosen toy to the child&#39;s hand partway through the pick&#45;up animation." alt="" coords="263,5,330,31"/>
+<area shape="poly" id="edge50_Node000000_Node000001" title=" " alt="" coords="119,118,168,79,229,40,262,26,264,30,232,44,171,83,122,122"/>
+<area shape="rect" id="Node000002" href="$classPutDown.html" title="Detaches the toy from the child&#39;s hand and puts it back on its orb." alt="" coords="257,55,337,80"/>
+<area shape="poly" id="edge51_Node000000_Node000002" title=" " alt="" coords="141,122,230,89,260,78,262,83,232,94,143,127"/>
+<area shape="rect" id="Node000003" href="$classRotateChildLeft.html" title="Rotates the child 90 degrees left when the turn animation ends." alt="" coords="235,104,358,129"/>
+<area shape="poly" id="edge52_Node000000_Node000003" title=" " alt="" coords="196,127,235,122,236,127,197,132"/>
+<area shape="rect" id="Node000004" href="$classRotateChildRight.html" title="Rotates the child 90 degrees right when the turn animation ends." alt="" coords="231,153,363,179"/>
+<area shape="poly" id="edge53_Node000000_Node000004" title=" " alt="" coords="197,152,231,156,230,161,196,157"/>
+<area shape="rect" id="Node000005" href="$classSetInspect.html" title="Randomly picks between the inspecting and gaming play animations." alt="" coords="251,203,342,228"/>
+<area shape="poly" id="edge54_Node000000_Node000005" title=" " alt="" coords="144,157,261,200,260,205,142,162"/>
+<area shape="rect" id="Node000006" href="$classWalk.html" title="Moves the child toward the orb holding the chosen toy while the walk animation plays." alt="" coords="269,252,324,277"/>
+<area shape="poly" id="edge55_Node000000_Node000006" title=" " alt="" coords="122,161,172,199,232,237,270,254,268,258,229,242,169,203,119,165"/>
+</map>

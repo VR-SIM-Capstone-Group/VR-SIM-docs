@@ -1,0 +1,7 @@
+<map id="ToySelectionManager::RefreshSelectedToys" name="ToySelectionManager::RefreshSelectedToys">
+<area shape="rect" id="Node000001" title="Rebuilds the selection from the table slots and updates the count." alt="" coords="5,27,171,67"/>
+<area shape="rect" id="Node000002" href="$classTableSlots.html#acd52184474648f01f81b508ff822e955" title="Counts the filled slots." alt="" coords="221,5,390,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,34,207,29,207,34,171,39"/>
+<area shape="rect" id="Node000003" href="$classTableSlots.html#ab804a7fab9f7da7be94fd5791202fe94" title="Lists the toys in slot order." alt="" coords="219,55,392,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,55,206,60,205,65,171,61"/>
+</map>

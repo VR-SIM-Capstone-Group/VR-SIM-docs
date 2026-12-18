@@ -1,0 +1,7 @@
+<map id="InterviewData::delayedStart" name="InterviewData::delayedStart">
+<area shape="rect" id="Node000001" title="Waits two seconds for toy probabilities to be set, then builds both lists." alt="" coords="5,31,211,56"/>
+<area shape="rect" id="Node000002" href="$classInterviewData.html#a898f2187ffe6df5102bfde35901ee4ba" title="Sorts toys from least to most likely to be chosen." alt="" coords="259,5,517,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,31,245,28,245,34,211,37"/>
+<area shape="rect" id="Node000003" href="$classInterviewData.html#a41083e25d54269572ee31d9858bf8eb4" title="Sorts toys from most to least likely to be chosen." alt="" coords="272,55,504,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,49,259,54,258,59,211,55"/>
+</map>

@@ -1,0 +1,23 @@
+<map id="StageManager" name="StageManager">
+<area shape="rect" id="Node000001" title="Shows the stage menu, starts the chosen stage and handles Exit and Restart." alt="" coords="148,211,264,236"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="280,5,404,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="318,41,271,85,247,113,227,144,214,180,209,211,204,210,209,178,222,141,243,110,267,82,314,37"/>
+<area shape="rect" id="Node000003" href="$classModeManager.html" title="Singleton holding the selected training mode and control scheme, and showing the matching menus." alt="" coords="284,93,399,119"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="344,45,344,93,339,93,339,45"/>
+<area shape="rect" id="Node000005" href="$classControllerTutorial.html" title="Drives the opening walkthrough and toggles the controller reference canvases from the menu button." alt="" coords="586,211,721,236"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="418,24,498,34,586,49,664,68,695,79,718,91,741,112,755,135,758,161,747,188,732,203,714,213,712,208,729,199,742,185,753,160,750,137,737,115,715,96,693,84,663,73,584,54,497,40,417,29"/>
+<area shape="rect" id="Node000007" href="$classButtonFlashing.html" title="Blinks a mesh on and off to show the user which controller button to press." alt="" coords="800,93,920,119"/>
+<area shape="poly" id="edge9_Node000007_Node000002" title=" " alt="" coords="418,18,616,28,713,38,783,52,820,70,849,91,845,95,817,75,781,57,712,43,615,33,418,24"/>
+<area shape="rect" id="Node000008" href="$classStageTracker.html" title="Singleton that persists across scenes with the current stage and completion flags." alt="" coords="34,93,140,119"/>
+<area shape="poly" id="edge12_Node000008_Node000002" title=" " alt="" coords="266,25,173,35,133,44,107,57,96,74,91,94,85,93,91,72,104,53,132,39,172,30,266,20"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="284,126,253,145,233,174,214,211,209,209,228,171,249,141,281,121"/>
+<area shape="poly" id="edge10_Node000005_Node000003" title=" " alt="" coords="352,131,364,163,377,185,412,199,466,209,586,218,586,224,465,215,411,205,373,189,359,165,347,133"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="40,5,99,31"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="113,30,306,91,304,96,112,35"/>
+<area shape="poly" id="edge13_Node000008_Node000004" title=" " alt="" coords="30,37,11,52,8,60,11,68,24,81,40,91,38,96,20,86,6,71,3,59,7,49,27,33"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="585,209,533,189,516,178,505,166,494,155,478,145,438,129,398,119,400,114,440,124,480,140,497,151,508,163,519,174,535,184,587,204"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="603,93,704,119"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="656,132,656,211,651,211,651,132"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="846,131,819,161,783,189,753,203,721,213,719,208,751,198,780,184,815,157,842,128"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="88,132,91,160,103,185,123,201,148,212,146,217,120,206,98,188,85,161,82,133"/>
+</map>
